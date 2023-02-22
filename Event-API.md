@@ -14,7 +14,7 @@ Argument | Name | Description
 ### Data structure
 Key | Type | Description
 ---|---|---
-units | Array of [Unit](https://github.com/Pax1601/DCSOlympus/wiki/) | List of all selected units
+units | object literal | List of all selected units, the key is their object ID, the value is a [Unit](https://github.com/Pax1601/DCSOlympus/wiki/).
 
 
 ## Sample Code
