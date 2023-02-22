@@ -1,6 +1,6 @@
 # unitSelection
 
-Trigger: When a unit or units is selected.
+Trigger: When a unit or units are selected.
 
 ## Returned data
 
@@ -9,6 +9,7 @@ Trigger: When a unit or units is selected.
 Argument | Name | Description
 ---|---|---
 0 | data | Information on all units in the selection.  See _Data structure_.
+
 
 ### Data structure
 Key | Type | Description
