@@ -1,3 +1,12 @@
+# clearSelection
+
+Trigger: When all selections have been "cleared"
+
+## Returned data
+
+None.
+
+
 # unitSelection
 
 Trigger: When a unit or units are selected.
@@ -20,6 +29,8 @@ units | object literal | List of all selected units, the key is their object ID,
 ## Sample Code
 ```
 document.addEventListener( "unitSelection", ( data ) => {
-    console.log( data.units );
+    Object.keys( data.units ).forEach( id => {
+        console.log( data.units[ id ] );
+    });
 });
 ```
