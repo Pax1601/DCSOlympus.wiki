@@ -6,6 +6,12 @@ Trigger: When all selections have been "cleared"
 
 None.
 
+## Sample Code
+```
+document.addEventListener( "clearSelection", () => {
+    //  Do something like un-highlight units
+});
+```
 
 # unitSelection
 
