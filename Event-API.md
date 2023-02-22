@@ -10,6 +10,11 @@ Argument | Name | Description
 ---|---|---
 0 | data | Information on all units in the selection
 
+### Data points
+Key | Type | Description
+---|---
+units | Array of [Unit](https://github.com/Pax1601/DCSOlympus/wiki/) | List of all selected units
+
 
 ## Sample Code
 ```
