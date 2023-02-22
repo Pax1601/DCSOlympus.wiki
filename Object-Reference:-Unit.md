@@ -1,3 +1,5 @@
+**This document is in a draft state.**
+
 Key | Value type | Description
 ---|---|---
 alive | numeric | 1=alive, 0=dead
