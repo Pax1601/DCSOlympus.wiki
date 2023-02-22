@@ -50,7 +50,7 @@ Key | Type | Description
 units | object literal | List of all deselected units, the key is their object ID, the value is a [Unit](https://github.com/Pax1601/DCSOlympus/wiki/Object-Reference:-Unit).
 
 
-## Sample Code
+### Sample Code
 ```
 document.addEventListener( "unitDeselection", ( data ) => {
     Object.keys( data.units ).forEach( id => {
