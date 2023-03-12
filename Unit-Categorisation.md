@@ -2,6 +2,7 @@
   * Air unit
     * Aircraft
     * Helicopter
+  * Building
   * Ground unit
     * Air defence
     * Ground attack
