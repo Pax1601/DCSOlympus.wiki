@@ -7,3 +7,4 @@
 | Shortcut | Action |
 |---|---|
 | l (L) | Toggle unit labels |
+| ' (Apostrophe) | Toggle unit list |
