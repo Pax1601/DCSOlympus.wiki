@@ -1,18 +1,20 @@
-<p class="c7"><span class="c9"><a class="c0" href="#h.2g9dbv9p60zz">Contents</a></span></p>
-<p class="c7"><span class="c9"><a class="c0" href="#h.8g9twrmgp8z5">Introduction</a></span></p>
-<p class="c7 c25"><span class="c9"><a class="c0" href="#h.1g9uxf4d8up5">What is Olympus?</a></span></p>
-<p class="c7"><span class="c9"><a class="c0" href="#h.o1xwmb0kirr">Basics</a></span></p>
-<p class="c7 c25"><span class="c9"><a class="c0" href="#h.5lt2ev23qty3">Installing Olympus</a></span></p>
-<p class="c7 c25"><span class="c9"><a class="c0" href="#h.mw9xlsdvulo1">Running Olympus</a></span></p>
-<p class="c7"><span class="c9"><a class="c0" href="#h.s9sp4qrqh6vx">User Interface</a></span></p>
-<p class="c7 c25"><span class="c9"><a class="c0" href="#h.leaska7pf04d">Overview</a></span></p>
-<p class="c7 c25"><span class="c9"><a class="c0" href="#h.7shmhu1ulmga">Selected unit Information</a></span></p>
-<p class="c7 c25"><span class="c9"><a class="c0" href="#h.yv8jl1alnn1m">Selected Units Window</a></span></p>
-<p class="c7 c25"><span class="c9"><a class="c0" href="#h.2pugfzw5l478">Unit Status Window</a></span></p>
-<p class="c7 c25"><span class="c9"><a class="c0" href="#h.xl91bkoxfl5">Selected Unit</a></span></p>
-<p class="c7"><span class="c9"><a class="c0" href="#h.r9oflzi5nrn2">Spawning Units</a></span></p>
+<p><a href="#h.2g9dbv9p60zz">Contents</a></p>
+<p><a href="#h.8g9twrmgp8z5"><strong>Introduction</a></p>
+<p><span><a href="#h.1g9uxf4d8up5">&emsp;What is Olympus?</a></span></p>
+<p class="c7"><span class="c9"><a class="c0" href="#h.o1xwmb0kirr"><strong>Basics</a></span></p>
+<p class="c7 c25"><span class="c9"><a class="c0" href="#h.5lt2ev23qty3">&emsp;Installing Olympus</a></span></p>
+<p class="c7 c25"><span class="c9"><a class="c0" href="#h.mw9xlsdvulo1">&emsp;Running Olympus</a></span></p>
+<p class="c7"><span class="c9"><a class="c0" href="#h.s9sp4qrqh6vx"><strong>User Interface</a></span></p>
+<p class="c7 c25"><span class="c9"><a class="c0" href="#h.leaska7pf04d">&emsp;Overview</a></span></p>
+<p class="c7 c25"><span class="c9"><a class="c0" href="#h.7shmhu1ulmga">&emsp;Selected unit Information</a></span></p>
+<p class="c7 c25"><span class="c9"><a class="c0" href="#h.yv8jl1alnn1m">&emsp;Selected Units Window</a></span></p>
+<p class="c7 c25"><span class="c9"><a class="c0" href="#h.2pugfzw5l478">&emsp;Unit Status Window</a></span></p>
+<p class="c7 c25"><span class="c9"><a class="c0" href="#h.xl91bkoxfl5">&emsp;Selected Unit</a></span></p>
+<p class="c7"><span class="c9"><a class="c0" href="#h.r9oflzi5nrn2"><strong>Spawning Units</a></span></p>
 <hr style="page-break-before:always;display:none;"><p class="c1 c10"><span class="c4"></span></p>
-<h1 class="c13" id="h.8g9twrmgp8z5"><span class="c21">Introduction</span></h1><h2 class="c6" id="h.1g9uxf4d8up5"><span class="c5">What is Olympus?</span></h2>
+
+<h1 id="h.8g9twrmgp8z5">Introduction</h1>
+<h2 class="c6" id="h.1g9uxf4d8up5"><span class="c5">What is Olympus?</span></h2>
 <p class="c1"><span class="c4">Olympus is a program designed and created by a small group of people who love DCS. We felt there are ways of playing DCS that could be more fluid, and involve less use of Lua, to open up mission making to a greater group of people.</span></p>
 <p><span>This led to the creation of the Olympus program. A web based app that does a lot of the thinking for a mission, then simplifies it and tells DCS what to do. Thus removing the mission editor (almost) entirely from the process.<br>The user interface is key to this experience and we have done our best to make it clear and fun to use. Leveraging the conventions many of you may have gotten used to via other real time strategy games. As Olympus does turn DCS into a real time strategy. One in which a Game Master can create as complex a mission as they like, however they like, completely on the fly.</span></p>
 <p class="c1 c10"><span class="c4"></span></p>
