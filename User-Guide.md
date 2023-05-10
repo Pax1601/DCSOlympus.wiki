@@ -3,9 +3,6 @@
 <p class="c7 c25"><span class="c9"><a class="c0" href="#h.1g9uxf4d8up5">What is Olympus?</a></span></p>
 <p class="c7"><span class="c9"><a class="c0" href="#h.o1xwmb0kirr">Basics</a></span></p>
 <p class="c7 c25"><span class="c9"><a class="c0" href="#h.5lt2ev23qty3">Installing Olympus</a></span></p>
-<p class="c7 c24"><span class="c9"><a class="c0" href="#h.710j10dolp09">Client</a></span></p>
-<p class="c7 c24"><span class="c9"><a class="c0" href="#h.y13nno4h9gs6">Run the installer</a></span></p>
-<p class="c7 c24"><span class="c9"><a class="c0" href="#h.92929of9utei">Server</a></span></p>
 <p class="c7 c25"><span class="c9"><a class="c0" href="#h.mw9xlsdvulo1">Running Olympus</a></span></p>
 <p class="c7"><span class="c9"><a class="c0" href="#h.s9sp4qrqh6vx">User Interface</a></span></p>
 <p class="c7 c25"><span class="c9"><a class="c0" href="#h.leaska7pf04d">Overview</a></span></p>
