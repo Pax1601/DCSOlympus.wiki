@@ -52,5 +52,5 @@ The Aircraft roles are CAS, CAP, AWACS, Transport, Reconnaissance, Strike, Tanke
 <p>Once you are happy, press the Deploy Units button. The next chance Olympus gets it will place the unit as instructed.</P>
 <p><strong>Tips</p>
 <p>The spawn menu will remember the last unit spawned so to spawn another, or make minor changes, right click again.</p>
-<p> Selecting a unit/s and pressing ctrl+c then ctrl+v will copy and paste that unit where the cursor is positioned. This will work with multiple units as well but they do not keep their spacing, they will spawn very close to each other. Currently some ground units will result in a generic flanker airspawn when pasted.
+<p> Selecting a unit/s and pressing ctrl+c then ctrl+v will copy and paste that unit/s where the cursor is positioned. This will work with multiple units as well but they do not keep their spacing, they will spawn very close to each other. Currently some ground units will result in a generic flanker airspawn when pasted.
 </div></body></html>
