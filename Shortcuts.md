@@ -4,7 +4,22 @@
 | CTRL-click | On map | Enable measuring tool |
 
 # Keyboard shortcuts
-| Shortcut | Action |
+
+## Map navigation
+| Action | Shortcut |
 |---|---|
-| l (L) | Toggle unit labels |
-| ' (Apostrophe) | Toggle unit list |
+| Scroll map down | s |
+| Scroll map left | a |
+| Scroll map right | d |
+| Scroll map up | w |
+
+## Visibility
+| Action | Shortcut |
+|---|---|
+| Delete unit(s) | delete |
+
+## Visibility
+| Action | Shortcut |
+|---|---|
+| Toggle unit labels | l (L) |
+| Toggle unit list | ' (Apostrophe) |
