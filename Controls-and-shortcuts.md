@@ -26,7 +26,7 @@
 ## Unit controls
 | Action | Shortcut |
 |---|---|
-| Delete unit(s) | delete |
+| Delete selected unit(s) | delete |
 | Toggle suspend updates (stop units moving) | spacebar |
 
 ## Visibility
