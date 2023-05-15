@@ -27,6 +27,7 @@
 | Action | Shortcut |
 |---|---|
 | Delete unit(s) | delete |
+| Suspend updates (stop units moving) | spacebar |
 
 ## Visibility
 | Action | Shortcut |
