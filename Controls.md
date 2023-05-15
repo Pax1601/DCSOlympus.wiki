@@ -6,10 +6,10 @@
 | Select unit | mouse1 | On unit |
 | Select units | shift + mouse1 + drag | On unit |
 
-# Keyboard shortcuts
+# Keyboard controls
 
 ## Map navigation
-| Action | Shortcut |
+| Action | Key |
 |---|---|
 | Pan map down | s |
 | Pan map left | a |
@@ -17,20 +17,20 @@
 | Pan map up | w |
 
 ## Group controls
-| Action | Shortcut |
+| Action | Key |
 |---|---|
 | Append to group | ctrl + shift + [num 1-0] |
 | Select group | [num 1-0] |
 | Set group | ctrl + [num 1-0] |
 
 ## Unit controls
-| Action | Shortcut |
+| Action | Key |
 |---|---|
 | Delete selected unit(s) | delete |
 | Toggle suspend updates (stop units moving) | spacebar |
 
 ## Visibility
-| Action | Shortcut |
+| Action | Key |
 |---|---|
 | Toggle unit labels | l (L) |
 | Toggle unit list | ' (Apostrophe) |
