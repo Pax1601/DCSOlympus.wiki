@@ -13,13 +13,13 @@ Content coming soon.  This is planning/placeholder text.
 1. Install DCS Olympus via executable
 1. Fork Olympus
 1. Clone your fork to a location where you will work on the code (outside of DCS folders)
-1. Open ~/client/ folder in VS Code (ctrl+k, ctrl+o; select folder)
-2. Open a new terminal to ~/client/ (ctrl+shift+')
-3. Type: npm install
-4. Start a DCS mission (local or multiplayer)
-5. Verify you have "package.json" in the root folder within VS Code, if not present, you have opened the wrong directory.
-6. Press F5, wait for Chrome to load
-7. Log in using credentials in ~/olympus.json
+1. Open **~/client/** folder in VS Code (ctrl+k, ctrl+o; select folder)
+1. Verify you have "package.json" in the root folder within VS Code, if not present, you have opened the wrong directory (~/client/ needs to be your root folder.)
+1. Open a new terminal to ~/client/ (ctrl+shift+')
+1. Type: npm install
+1. Start a DCS mission (local or multiplayer)
+1. Press F5, wait for Chrome to load
+1. Log in using credentials in ~/olympus.json
 
 # How to create a plugin
 Type code.
