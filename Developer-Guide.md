@@ -18,7 +18,7 @@ Content coming soon.  This is planning/placeholder text.
 1. Open a new terminal to ~/client/ (ctrl+shift+')
 1. Type: npm install
 1. Start a DCS mission (local or multiplayer)
-1. Press F5, wait for Chrome to load
+1. In VS Code, in the Run menu, choose Start Debugging (or press F5), wait for Chrome to load
 1. Log in using credentials in ~/olympus.json
 
 # How to create a plugin
