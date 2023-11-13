@@ -11,8 +11,8 @@ Content coming soon.  This is planning/placeholder text.
 
 ## The steps
 1. Install DCS Olympus via executable
-1. Fork Olympus repo
-1. Clone your fork
+1. Fork Olympus
+1. Clone your fork to a location where you will work on the code (outside of DCS folders)
 1. Open ~/client/ folder in VS Code (ctrl+k, ctrl+o; select folder)
 2. Open a new terminal to ~/client/ (ctrl+shift+')
 3. Type: npm install
