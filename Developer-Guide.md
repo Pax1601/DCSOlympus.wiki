@@ -14,7 +14,7 @@ Content coming soon.  This is planning/placeholder text.
 1. Fork Olympus
 1. Clone your fork to a location where you will work on the code (outside of DCS folders)
 1. Open **~/client/** folder in VS Code (ctrl+k, ctrl+o; select folder)
-1. Verify you have "package.json" in the root folder within VS Code, if not present, you have opened the wrong directory (~/client/ needs to be your root folder.)
+1. Verify you have "package.json" in the _root folder_ within VS Code, if not present, you have opened the wrong directory (~/client/ needs to be your root folder.)
 1. Open a new terminal to ~/client/ (ctrl+shift+')
 1. Type: npm install
 1. Start a DCS mission (local or multiplayer)
