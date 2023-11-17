@@ -40,80 +40,108 @@
 	<tr><td><p><strong>Lovo</p></td>
 		<td><p>Dog's Body</p></td></tr></table>
 		
-<h1 class="c13" id="h.o1xwmb0kirr"><span class="c21">Basics</span></h1>
-<h2 class="c6" id="h.5lt2ev23qty3"><span class="c5">Installing Olympus</span></h2>
+<h1 id="h.o1xwmb0kirr">Basics</h1>
+<h2 id="h.5lt2ev23qty3">Installing Olympus</h2>
 <a id="t.e22a6bb5b4cf375c1c28348ea301ccf4af81753c"></a><a id="t.0"></a>
 <table><tr>
-	<td><p><strong>Client</p></td>
-		<td><p><strong>Server</p></td></tr>
-<tr><td><p>Run the installer</p></td>
-		<td><p>Run the installer on the server</p></td></tr></table>
-<h2 class="c6" id="h.mw9xlsdvulo1"><span class="c5">Running Olympus</span></h2><p class="c1"><span class="c4">Once you have installed Olympus it will run whenever you are playing a single player mission, or hosting a server via the DCS client.<br> To control the action, open the Olympus client via the icon on your desktop</span></p><p class="c8"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 119.00px; height: 166.00px;"><img alt="Icon as seen on a desktop" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/4c8496ce-f97f-4746-8e9b-b1fb8566f32b" style="width: 119.00px; height: 166.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title="DCS Olympus Icon"></span></p><p class="c1"><span class="c4">This will open the client and it will automatically connect to your game.<br> If you are playing on a dedicated server, open a browser of your choice (except Internet Explorer) and in the URL bar enter the IP of the server followed by &ldquo;:3000&rdquo;. For example 192.168.1.1:3000<br>You will see the same user interface as you would see if you had started the Olympus client, and be able to control the game on the dedicated server.</p>
-<h1 class="c13" id="h.s9sp4qrqh6vx"><span class="c21">User Interface</span></h1>
+	<td><p><center><strong>Client</p></td>
+		<td><p><center><strong>Server</p></td></tr>
+<tr><td><ol><li>Download the latest release from the <a href="https://github.com/Pax1601/DCSOlympus/releases"> Github releases page </a></li>
+				<li>Run the installer on your PC</li>
+				<li>Configure the options via the installer</li></td>
+		<td><li>Download the latest release from the <a href="https://github.com/Pax1601/DCSOlympus/releases"> Github releases page </a></li>
+		<li>Run the installer on the server PC</li>
+		<li>Configure the options via the installer</li>
+		<li> Set the client passwords by editing the olympus.json* file located within the install folder</li>
+		<li>Ensure you have port forwarded 3000 and 30000 TCP & UDP, or alter the olypmus.json* and forward those ports</li>
+		<small> *Any changes to the olympus.json requires a restart of olympus and any mission running on the DCS server</small>
+		</td></tr></table>
+
+
+<h2 id="h.mw9xlsdvulo1">Running Olympus</span></h2>
+	<p>Once you have installed Olympus it will run whenever you are playing a DCS local mission, or hosting a multiplayer server.
+	<br> To control the action open the Olympus client via the icon on your desktop or start menu</br> </p>
+	<p>For a server, Olympus will run whenever the DCS server client is running a mission.
+	<br> To control the action open the Olympus client via the icon on the server's desktop or start menu, or open a browser from any PC and input into the URL bar the server IP followed by the client port (default :3000)</br>
+		</p>
+		<p><img alt="Icon as seen on a desktop" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/4c8496ce-f97f-4746-8e9b-b1fb8566f32b" title="DCS Olympus Icon"></p>
+<p>This will open the client/connect to the server and load the login page.</p>
+
+<h2>Logging into Olympus</h2>
+<p>For both local and server instances the default password is "password". If you plan to run Olympus on a server you should ensure you change the passwords via the olympus.json file in the install folder, then restart the Olympus client and DCS mission.
+<br> The username field allows the logs to show which user is performing which commands, there is no entry control. </br></p>
+<p> You may notice there are redCommander and blueCommander passwords in the olympus.json also. This is for missions where you would like to pit human olympus players against one another. More details on this in the PvP mode section.</p>
+
+<h1 id="h.s9sp4qrqh6vx">User Interface</h1>
 	<p>We have done our best to make the user interface (UI) as easy to understand as possible. Let&rsquo;s take a look at the overview.</p>
-	<h2 class="c6" id="h.leaska7pf04d"><span class="c5">Overview</span></h2>
-		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/2713737b-9720-4c8a-860c-4aa790e29493" style="width: 1026.94px; height: 516.88px; "></p>
-		<p><strong>Map Source</strong>&nbsp; - Allows you to change how the map tiles look. Like switching between satellite and map mode in Google Maps. Different map sources have different looks and max zoom levels, so see what works best for you.</span></p>
-		<p class="c1 c3"><span class="c14"><strong>Show/hide options</strong>&nbsp;- Allows you to select what is displayed on the map. You can toggle air units, ground units, air defence units, threat rings, naval units, and the 3 coalitions via these options.</span></p>
-		<p <span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 611.09px; height: 47.88px;"<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/c2814dda-c6c0-4fc1-9eb9-b668e9b4eb06" style="width: 620.56px; height: 47.88px; margin-left: -4.74px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span></p>
-		<p <span class="c14"><strong>Airfields</strong> </span><span class="c4">- Every airfield in the area is shown with an airfield symbol, the colour of the symbol shows you which side the field belongs to, grey for neutral, blue for blue, and red for red. This is live and will change if the field is overtaken in DCS.</span></p>
-		<p class="c8 c3"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 67.76px; height: 75.62px;"<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/21485789-7464-44ee-bc01-a90f17ffc721" style="width: 68.05px; height: 75.62px; margin-left: -0.15px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 70.00px; height: 75.00px;">
-		<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/c2a94450-e5f5-45f1-8757-2e23b039ad8c" style="width: 70.00px; height: 75.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 70.93px; height: 74.31px;">
-		<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/c61b41a8-3680-4d67-b576-a75509b6dbe5" style="width: 70.93px; height: 74.31px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span></p>
-		<p class="c1 c3"><span class="c14"><strong>Cursor Location Info</span><span class="c4">&nbsp;- This shows the location information of the mouse cursor in a variety of formats. From top to bottom we see the bearing/range from the place marker you have set (ctrl+LMB). Bearing/range from the selected unit to cursor. Bearing/Range from blue and then red bullseye to cursor. And finally the lat/long coordinates of the cursor in DD&deg;MM&rsquo;SS.SS format.</span></p>
-		<p class="c8 c3"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 143.15px; height: 201.38px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/a169dbab-4aa7-494f-957a-8920fb8b4721" style="width: 143.15px; height: 201.45px; margin-left: 0.00px; margin-top: -0.03px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span></p>
-		<p class="c1 c3"><span class="c14"><strong>Connection Status</strong> </span><span class="c4">- This will show whether or not you have successfully connected to the server in question. This will work even if the server is paused, however, you cannot affect the game while it is paused.</span></p>
-		<p>		<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/09e03cd2-eae8-4b5b-ace8-808d093bb0b1" style="width: 247.00px; height: 56.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 242.00px; height: 55.00px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c" style="width: 242.00px; height: 55.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span></p><p class="c1 c3 c10"><span class="c4"></span></p><p class="c1 c3 c10"><span class="c4"></span></p><h2 class="c6 c3" id="h.7shmhu1ulmga"><span class="c5">Selected unit Information</span></h2><p class="c1 c3"><span class="c4">When we select a unit we will see further information and options</span></p><p class="c1 c3"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 1070.03px; height: 534.30px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/468405ac-7615-4345-9a84-5a7ed29eb064" style="width: 1070.03px; height: 534.30px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span></p><h2 class="c6 c3" id="h.ppp37ry04hug"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 1070.00px; height: 532.00px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/468405ac-7615-4345-9a84-5a7ed29eb064.png" style="width: 1070.00px; height: 532.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span><span class="c5">Selected Units Window</span></h2>
-<p class="c1"><span class="c4">This window allows you to control the unit&rsquo;s parameters and settings</span></p>
-<p class="c1 c10"><span class="c4"></span></p>
+	<h2 id="h.leaska7pf04d">Overview</h2>
+	<p> <img alt="overview image" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/2713737b-9720-4c8a-860c-4aa790e29493" title="Olympus overview image"> </p>
+		<p><strong>Map Source</strong> - Allows you to change how the map tiles look. Like switching between satellite and map mode in Google Maps. Different map sources have different looks and max zoom levels, so see what works best for you.</span></p>
+		<p><strong>Show/hide options</strong> - Allows you to select what is displayed on the map. You can toggle air units, ground units, air defence units, threat rings, naval units, and the 3 coalitions via these options.</p>
+		<p> <img src="https://github.com/Pax1601/DCSOlympus/assets/91024799/c2814dda-c6c0-4fc1-9eb9-b668e9b4eb06" title="info bar"></p>
+		<p> <strong>Airfields</strong> - Every airfield in the area is shown with an airfield symbol, the colour of the symbol shows you which side the field belongs to, grey for neutral, blue for blue, and red for red. This is live and will change if the field is overtaken in DCS.</p>
+		<p> <img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/21485789-7464-44ee-bc01-a90f17ffc721" title="Neutral base icon">
+		<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/c2a94450-e5f5-45f1-8757-2e23b039ad8c" title="Blue base icon">
+		<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/c61b41a8-3680-4d67-b576-a75509b6dbe5" title="Red base icon"></p>
+		<p><strong>Cursor Location Info</strong> - This shows the location information of the mouse cursor in a variety of formats. From top to bottom we see the bearing/range from the place marker you have set (ctrl+LMB). Bearing/range from the selected unit to cursor. Bearing/Range from blue and then red bullseye to cursor. And finally the lat/long coordinates of the cursor in DD&deg;MM&rsquo;SS.SS format.</p>
+		<p><<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/a169dbab-4aa7-494f-957a-8920fb8b4721" title="Cursor Location Info"></p>
+		<p><strong>Connection Status</strong> - This will show whether or not you have successfully connected to the server in question. This will work even if the server is paused, however, you cannot affect the game while it is paused.</p>
+		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/09e03cd2-eae8-4b5b-ace8-808d093bb0b1" title="Connected status"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c" title="No Connection Status"></p>
+		<p><h2 id="h.7shmhu1ulmga">Selected unit Information</h2>
+			<p>When we select a unit we will see further information and options</p>
+			<p><<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/468405ac-7615-4345-9a84-5a7ed29eb064" title="Selected Unit Example"></p>
+			<img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/468405ac-7615-4345-9a84-5a7ed29eb064.png" title="Selected Unit's Name"> 
+			<h2>Selected Units Window</h2>
+			<p>This window allows you to control the unit's parameters and settings</p>
 <a id="t.864f4107c4e214d37610545038a6650cf7afbe8a"></a><a id="t.1"></a>
-<table class="c11">
-<tr class="c17">
-	<td class="c23" colspan="1" rowspan="1">
-		<p class="c15"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 302.00px; height: 104.00px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/84804452-b9f5-4e26-9e93-e0ffd8f85e50" style="width: 302.00px; height: 104.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></td>
-	<td class="c16" colspan="1" rowspan="1">
-		<p class="c2"><span class="c14"><strong>Selected Unit/s Name</strong></span></p></td></tr>
-<tr class="c17">
-	<td class="c23" colspan="1" rowspan="1">
-		<p class="c15"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 302.00px; height: 104.00px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/62612627-0d64-4137-9d6c-043364019dc5" style="width: 302.00px; height: 104.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></td>
-	<td class="c16" colspan="1" rowspan="1">
-		<p class="c2"><span class="c14"><strong>Flight Controls</strong></span></p>
+<table>
+<tr>
+	<td colspan="1" rowspan="1">
+		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/84804452-b9f5-4e26-9e93-e0ffd8f85e50" title=""></td>
+	<td colspan="1" rowspan="1">
+		<p><strong>Selected Unit/s Name</strong></p></td></tr>
+<tr>
+	<td colspan="1" rowspan="1">
+		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/62612627-0d64-4137-9d6c-043364019dc5" title=""></td>
+	<td colspan="1" rowspan="1">
+		<p><strong>Flight Controls</strong></span></p>
 		<p>Shows the instructed ground speed and above sea level altitude for the selected unit.<br>Note this may be different to the unit/s actual speed and altitude.
 		<br>This will grey out if multiple units are selected with differing instructed parameters</p></td></tr>
-<tr class="c17">
-	<td class="c23" colspan="1" rowspan="1">
-		<p class="c15"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 302.00px; height: 104.00px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e" style="width: 302.00px; height: 104.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></td>
-	<td class="c16" colspan="1" rowspan="1">
+<tr>
+	<td colspan="1" rowspan="1">
+		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e" title=""></td>
+	<td colspan="1" rowspan="1">
 		<p><strong>Rules of Engagement(RoE)</strong></p>
 		<p>Shows the ways in which the unit will attack other units. The RoE options are:</p>
-		<p>Hold&nbsp;- Never fire<br>
-		Return&nbsp;- Attack if attacked<br>
-		Designated&nbsp;(default)- Attack only unit designated by user<br>
-		Free&nbsp;- Attack opposing coalition units at will</p></td></tr>
-<tr class="c17">
-	<td class="c23" colspan="1" rowspan="1">
-		<p class="c15"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 302.00px; height: 104.00px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/e9028164-d68b-43db-ae49-3186ec1086a1" style="width: 302.00px; height: 104.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></td>
-	<td class="c16" colspan="1" rowspan="1">
-		<p class="c2"><strong><span class="c19 c14">Reaction to Threat</span></strong></p>
-		<p class="c2"><span class="c4">Shows the ways in which the unit will behave when threatened.The options are:</span></p>
-		<p>None&nbsp;- No reaction to threat<br>
-		Passive&nbsp;- Unit will not deviate, and will attempt to use countermeasures to defeat missiles. Unit may make last ditch evasion attempts.<br>
-		Evade&nbsp;(default) - Unit will attempt to evade missiles as soon as it detects them</p></td></tr>
-<tr class="c17">
-	<td class="c23" colspan="1" rowspan="1">
-		<p class="c15"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 302.00px; height: 104.00px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/b74727d0-5472-46d3-8b8a-64be62293bc2" style="width: 302.00px; height: 104.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></td><td class="c16" colspan="1" rowspan="1">
-		<p class="c2"><strong><span class="c19 c14">Delete Unit</span></strong></p>
-		<p class="c2"><span class="c4">Will delete the selected Unit from the game</span></p>
-		<p class="c2"><span style="color:blue"><strong><em>Caution: using this on human or non-Olympus created units will cause units to explode.</em></span></p></td></tr>
-<tr class="c17">
-	<td class="c23" colspan="1" rowspan="1">
-		<p class="c15"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 302.00px; height: 104.00px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/4c4f5bdc-9420-4207-a70c-eb75ba9c4e2b" style="width: 302.00px; height: 104.00px; margin-left: 0.00px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span></p>
-		<p class="c15"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 280.87px; height: 224.69px;"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/3bf3a9ae-64cf-414a-aa5d-42dc43efbfea" style="width: 289.44px; height: 224.69px; margin-left: -4.28px; margin-top: 0.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);" title=""></span></p></td>
-	<td class="c16" colspan="1" rowspan="1">
-		<p class="c2"><strong><span class="c14 c19">Further settings</span></strong></p>
-		<p class="c2"><span class="c4">Further settings allow you to set an A/A (air to air) TACAN, Radio frequency, and change the unit&rsquo;s callsign.</span></p>
-		<p class="c2 c10"><span class="c4"></span></p>
-		<p class="c2"><span class="c14">If</span><span class="c4">&nbsp;the unit is tanker capable you will see a checkbox for &ldquo;operate of AAR tanker&rdquo;. If this box is ticked then this unit will be available for human and AI AAR (air to air refuelling). More info on this later.</span></p></td></tr></table>
+		<p>Hold - Never fire<br>
+		Return - Attack if attacked<br>
+		Designated (default) - Attack only unit designated by user<br>
+		Free - Attack opposing coalition units at will</p></td></tr>
+<tr>
+	<td colspan="1" rowspan="1">
+		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/e9028164-d68b-43db-ae49-3186ec1086a1" title=""></td>
+	<td colspan="1" rowspan="1">
+		<p><strong>Reaction to Threat</strong></p>
+		<p>Shows the ways in which the unit will behave when threatened. The options are:</p>
+		<p>None - No reaction to threat<br>
+		Passive - Unit will not deviate, and will attempt to use countermeasures to defeat missiles. Unit may make last ditch evasion attempts.<br>
+		Evade (default) - Unit will attempt to evade missiles as soon as it detects them</p></td></tr>
+<tr>
+	<td colspan="1" rowspan="1">
+		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/b74727d0-5472-46d3-8b8a-64be62293bc2" title=""></td>
+		<td colspan="1" rowspan="1">
+		<p><strong>Delete Unit</strong></p>
+		<p>Will delete the selected Unit from the game</p>
+		<p><strong><em>Caution: using this on human or non-Olympus created units will cause units to explode.</em></p></td></tr>
+<tr>
+	<td colspan="1" rowspan="1">
+		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/4c4f5bdc-9420-4207-a70c-eb75ba9c4e2b" title=""></p>
+		<p><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/3bf3a9ae-64cf-414a-aa5d-42dc43efbfea" title=""></p></td>
+	<td>
+		<p><strong>Further settings</strong></p>
+		<p>Further settings allow you to set an A/A (air to air) TACAN, Radio frequency, and change the unit's callsign.</p>
+		<p>If the unit is tanker capable you will see a checkbox for "operate as AAR tanker". If this box is ticked then this unit will 					be available for human and AI AAR (air to air refuelling). More info on this later.
+		</p></td></tr></table>
 
 <p class="c1 c3 c10"><span class="c4"></span></p>
 <h2 class="c6 c3" id="h.2pugfzw5l478"><span class="c5">Unit Status Window</span></h2>
