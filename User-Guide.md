@@ -1,6 +1,8 @@
+
 <p><a href="#h.2g9dbv9p60zz">Contents</a></p>
 <p><a href="#h.8g9twrmgp8z5"><strong>Introduction</a></p>
 <p><span><a href="#h.1g9uxf4d8up5">&emsp;What is Olympus?</a></span></p>
+<p><span><a href="#h.zdfvds">&emsp;The Team</a></span></p>
 <p class="c7"><span class="c9"><a class="c0" href="#h.o1xwmb0kirr"><strong>Basics</a></span></p>
 <p class="c7 c25"><span class="c9"><a class="c0" href="#h.5lt2ev23qty3">&emsp;Installing Olympus</a></span></p>
 <p class="c7 c25"><span class="c9"><a class="c0" href="#h.mw9xlsdvulo1">&emsp;Running Olympus</a></span></p>
@@ -16,9 +18,28 @@
 
 <h1 id="h.8g9twrmgp8z5">Introduction</h1>
 <h2 class="c6" id="h.1g9uxf4d8up5"><span class="c5">What is Olympus?</span></h2>
-<p class="c1"><span class="c4">Olympus is a program designed and created by a small group of people who love DCS. We felt there are ways of playing DCS that could be more fluid, and involve less use of Lua, to open up mission making to a greater group of people.</span></p>
-<p>This led to the creation of the Olympus program. A web based app that does a lot of the thinking for a mission, then simplifies it and tells DCS what to do. Thus removing the mission editor (almost) entirely from the process.<br>The user interface is key to this experience and we have done our best to make it clear and fun to use. We have leveraged the conventions many of you may have gotten used to via other real time strategy games as Olympus does turn DCS into a real time strategy. One in which a Game Master can create as complex a mission as they like, however they like, completely on the fly.<br> Using Olympus requires a human to play it "live" like a game master, it is not a tool for pre-game mission creation or planning. However it will work alongside any premade mission.</p>
+<p class="c1"><span class="c4">Olympus is a program designed and created by a small group of people who love DCS. We felt there are ways of playing DCS that could be more fluid, and involve less use of Lua, and to open up mission making to a greater group of people.</span></p>
+<p>This led to the creation of the Olympus program. A web based app that does a lot of the thinking for a mission, then simplifies it and tells DCS what to do. Thus removing the mission editor (almost) entirely from the process.<p>The user interface is key to this experience and we have done our best to make it clear and fun to use. We have leveraged the conventions many of you may have gotten used to via other real time strategy games as Olympus does turn DCS into a real time strategy. One in which a Game Master can create as complex a mission as they like, however they like, completely on the fly.<p> Using Olympus requires a human to play it "live" like a game master, it is not a tool for pre-game mission creation or planning. However it will work alongside any premade mission.</p>
 <p class="c1 c10"><span class="c4"></span></p>
+<h1 class="c13" id="h.zdfvds"><span class="c21">The Team</span></h1>
+<table><tr>
+	<td><p><strong>Veltro</p></td>
+		<td><p>Project originator and lead programmer</p></td></tr>
+	<td><p><strong>El Tonio</p></td>
+		<td><p>Concept originator and programmer</p></td> </tr> 
+	<tr><td><p><strong>Dogma</p></td>
+		<td><p>Upside down UI Wizard</p></td></tr>
+	<tr><td><p><strong>Peekaboo</p></td>
+		<td><p>Programmer</p></td></tr>
+	<tr><td><p><strong>Wirt</p></td>
+		<td><p>Lua Consultant</p></td></tr>
+	<tr><td><p><strong>Woods</p></td>
+		<td><p>Programmer</p></td></tr>
+	<tr><td><p><strong>Shredmetal</p></td>
+		<td><p>Legal Eagle</p></td></tr>
+	<tr><td><p><strong>Lovo</p></td>
+		<td><p>Dog's Body</p></td></tr></table>
+		
 <h1 class="c13" id="h.o1xwmb0kirr"><span class="c21">Basics</span></h1>
 <h2 class="c6" id="h.5lt2ev23qty3"><span class="c5">Installing Olympus</span></h2>
 <a id="t.e22a6bb5b4cf375c1c28348ea301ccf4af81753c"></a><a id="t.0"></a>
