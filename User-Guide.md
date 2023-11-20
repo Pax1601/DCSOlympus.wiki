@@ -105,8 +105,8 @@
 		<img width="153" alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/c61b41a8-3680-4d67-b576-a75509b6dbe5" title="Red base icon"></p>
 		
 <p><h3>Cursor Location Info</h3>This shows the location information of the mouse cursor in a variety of formats. From top to bottom we see:
-<ul><li> The bearing/range from the place marker you have set (ctrl+LMB). <li>The bearing/range from the selected unit to cursor. <li> The bearing/Range from blue and then red bullseye to cursor. <li> And finally the lat/long/elevation  of the cursor in DD&deg;MM&rsquo;SS.SS format.<br>You can click this to cycle between MGRS and DD.DD</p>
-<img width="420" alt="image" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/6931b4a8-9b2f-4a17-a69b-029e28e7bc7b">
+<ul><li> The bearing/range from the place marker you have set (ctrl+LMB). <li>The bearing/range from the selected unit to cursor. <li> The bearing/Range from blue and then red bullseye to cursor. <li> And finally the lat/long/elevation  of the cursor in DD&deg;MM&rsquo;SS.SS format.<br>You can click this to cycle between MGRS and DD.DD</p> <p>
+<img width="420" alt="image" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/6931b4a8-9b2f-4a17-a69b-029e28e7bc7b"> </p>
 
 <p><h3>Connection Status</h3>This will show whether or not you have successfully connected to the server in question. This will work even if the server is paused, however, you cannot affect the game while it is paused.<br> You will also see the Elapsed Time of the mission, which is how long the mission has been running.<br>You can click this to swap to Mission Time.</p>
 		<p><img width="250" alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/e798e9d8-959a-4ffd-b720-b29e0003d9d1" title="Connected status"><img alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c" title="No Connection Status"></p>
@@ -179,7 +179,7 @@
 
 <h1 id="h.r9oflzi5nrn3">Using the Map</h1>
 	<p>Interacting with the map can be done in the following ways:</p>
-	<p>The keyboard arrow keys - scroll the map in 2 axis<br>Mouse movement with left mouse button hold - scroll the map in 2 axis<br>Mouse movement with middle mouse button hold - scroll the map in 2 axis<br>Left mouse button click on the mini map - Snap to that location<br>Mouse scroll wheel forward/backwards - Increase/decrease map zoom<br>keyboard or numpad +/- - Increase/decrease map zoom level</p>
+	<p><ul><li>The keyboard arrow keys - scroll the map in 2 axis<li>Mouse movement with left mouse button hold - scroll the map in 2 axis<li>Mouse movement with middle mouse button hold - scroll the map in 2 axis<li>Left mouse button click on the mini map - Snap to that location<li>Mouse scroll wheel forward/backwards - Increase/decrease map zoom<li>keyboard or numpad +/- - Increase/decrease map zoom level</ul></p>
 <h1 id="h.r9oflzi5nrn2">Spawning Units</h1>
 	<p>Spawning units in Olympus is quite simple. Perform a right click in an empty space to bring up the spawn menu. A aircraft spawned this way will be an airstart.</p>
 	<p> You can also right click on an airfield and select "spawn" to open the spawn menu that will start an aircraft from parking hot.</p>
