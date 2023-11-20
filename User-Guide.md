@@ -97,7 +97,7 @@
 		<p> <img width="800" alt="image" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/034d17aa-fca1-4f0c-b525-47057cc0785c"></p>
 
 <p> <h3> Game Master Options </h3> This shows the status and options for Olympus game master and coalition commander modes. These are intended for two or more people to compete using DCS Olympus, and limit each side's visibility and ability so spawn certain units. More info in the PvP section</p>	
-<img width="720" alt="image" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/3962589e-949e-4d9c-877b-95ff0f715c5e">		
+<p><img width="720" alt="image" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/3962589e-949e-4d9c-877b-95ff0f715c5e"></p>		
 
 <p> <h3>Airfields</h3> Every airfield in the area is shown with an airfield symbol, the colour of the symbol shows you which side the field belongs to, grey for neutral, blue for blue, and red for red. This is live and will change if the field is overtaken in DCS.</p>
 <p> <img width="145" alt="" src="https://github.com/Pax1601/DCSOlympus/assets/91024799/21485789-7464-44ee-bc01-a90f17ffc721" title="Neutral base icon">
