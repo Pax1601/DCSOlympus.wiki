@@ -1,6 +1,6 @@
 # Contents
-
-- [Introduction](#introduction)
+See GitHub Contents on the right of the page.
+<!--- [Introduction](#introduction)
   - [What is Olympus?](#what-is-olympus)
   - [The Team](#the-team)
 - [Basics](#basics)
@@ -18,7 +18,7 @@
     - [Selected Units Window](#selected-units-window)
     - [Selected Unit](#selected-unit)
 - [Using the Map](#using-the-map)
-- [Spawning Units](#spawning-units)
+- [Spawning Units](#spawning-units)-->
 
 # Introduction
 
