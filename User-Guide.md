@@ -120,43 +120,15 @@ When we select a unit, we will see further information and options.
 ### Selected Units Window
 This window allows you to control the unit's parameters and settings.
 
-|                                                                           |
-|---------------------------------------------------------------------------|
-| ![Selected Unit/s Name](https://github.com/Pax1601/DCSOlympus/assets/91024799/8dc319e6-5c8a-4078-b746-dc5bc10f8618) |
-| **Selected Unit/s Name**                                                 |
-| The type is also displayed.                                              |
 
-|                                                                           |
-|---------------------------------------------------------------------------|
-| ![Flight Controls](https://github.com/Pax1601/DCSOlympus/assets/91024799/5e2f7f9e-0221-452d-81bb-8cfb5dd9e69a) |
-| **Flight Controls**                                                      |
-| Shows the instructed speed and altitude for the selected unit. You can toggle between ASL and AGL, as well as CAS and GS. This will grey out if multiple units are selected with differing instructed parameters. You can also see the upper and lower limits of the speed and altitude scales. |
-
-|                                                                           |
-|---------------------------------------------------------------------------|
-| ![Rules of Engagement(RoE)](https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e) |
-| **Rules of Engagement(RoE)**                                             |
-| Shows the ways in which the unit will attack other units. The RoE options are: Hold (Never fire), Return (Attack if attacked), Designated (default - Attack only unit designated by user), Free (Attack opposing coalition units at will). |
-
-|                                                                           |
-|---------------------------------------------------------------------------|
-| ![Reaction to Threat](https://github.com/Pax1601/DCSOlympus/assets/91024799/20794ba3-116f-485f-ab84-0c18e04f618f) |
-| **Reaction to Threat**                                                   |
-| Shows the ways in which the unit will behave when threatened. The options are: None (No reaction to threat), Maneuver (Unit will not use countermeasures, and will only attempt to kinematically avoid the threat), Passive (Unit will not deviate, and will attempt to use countermeasures to defeat missiles. Unit may make last-ditch evasion attempts), Evade (default - Unit will use all methods available to it to attempt to evade missiles as soon as it detects them). |
-
-|                                                                           |
-|---------------------------------------------------------------------------|
-| ![Delete Unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/1efad12a-de6f-4f54-ad9f-ebfad0bb0738) |
-| **Delete Unit**                                                          |
-| Will open a drop-down with options for removing the selected Unit from the game. Delete here will disappear the unit. The remaining options will destroy the unit in an explosion(s) to create an effect. *Caution: You CAN do this to human players; they may not appreciate this.* |
-
-|                                                                           |
-|---------------------------------------------------------------------------|
-| ![Further settings](https://github.com/Pax1601/DCSOlympus/assets/91024799/3e881631-f3c7-40e5-83b6-0a9e920a9cb9) |
-| ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/89d9cd2e-bb69-4a53-84f4-0ec7567eeaa5) |
-| ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/570ecb95-9f8a-40f7-bdd6-6d58c26a13f9) |
-| **Further settings**                                                     |
-| Further settings allow you to set an A/A (air-to-air) TACAN, Radio frequency, and change the unit's callsign. If the unit is a tanker or AEW capable, you will see a slider for "Enable Tanker" or "Enable Airborne Early Warning". If this is set to on, then this unit will be available for human and AI AAR (air-to-air refueling) or AI AEW. More info on this later. |
+|     |     |
+|---------------------------------------------------------------------------|-----|
+| ![Selected Unit/s Name](https://github.com/Pax1601/DCSOlympus/assets/91024799/8dc319e6-5c8a-4078-b746-dc5bc10f8618)   |   **Selected Unit/s name** <br> The type is also displayed. |
+| ![Flight Controls](https://github.com/Pax1601/DCSOlympus/assets/91024799/5e2f7f9e-0221-452d-81bb-8cfb5dd9e69a) | **Flight Controls** <br> Shows the instructed speed and altitude for the selected unit. You can toggle between ASL and AGL, as well as CAS and GS. This will grey out if multiple units are selected with differing instructed parameters. You can also see the upper and lower limits of the speed and altitude scales. |
+| ![Rules of Engagement(RoE)](https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e) | **Rules of Engagement(RoE)**                                             <br> Shows the ways in which the unit will attack other units. The RoE options are: Hold (Never fire), Return (Attack if attacked), Designated (default - Attack only unit designated by user), Free (Attack opposing coalition units at will). 
+| ![Reaction to Threat](https://github.com/Pax1601/DCSOlympus/assets/91024799/20794ba3-116f-485f-ab84-0c18e04f618f) | **Reaction to Threat**  <br> Shows the ways in which the unit will behave when threatened. The options are: None (No reaction to threat), Maneuver (Unit will not use countermeasures, and will only attempt to kinematically avoid the threat), Passive (Unit will not deviate, and will attempt to use countermeasures to defeat missiles. Unit may make last-ditch evasion attempts), Evade (default - Unit will use all methods available to it to attempt to evade missiles as soon as it detects them). |
+| ![Delete Unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/1efad12a-de6f-4f54-ad9f-ebfad0bb0738) | **Delete Unit** <br> Will open a drop-down with options for removing the selected Unit from the game. Delete here will disappear the unit. The remaining options will destroy the unit in an explosion(s) to create an effect. <BR> *Caution: You CAN do this to human players; they may not appreciate this.* |
+| ![Further settings](https://github.com/Pax1601/DCSOlympus/assets/91024799/3e881631-f3c7-40e5-83b6-0a9e920a9cb9) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/89d9cd2e-bb69-4a53-84f4-0ec7567eeaa5) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/570ecb95-9f8a-40f7-bdd6-6d58c26a13f9) | **Further settings** <br> Further settings allow you to set an A/A (air-to-air) TACAN, Radio frequency, and change the unit's callsign. If the unit is a tanker or AEW capable, you will see a slider for "Enable Tanker" or "Enable Airborne Early Warning". If this is set to on, then this unit will be available for human and AI AAR (air-to-air refueling) or AI AEW. More info on this later. |
 
 
 ### Selected Unit
