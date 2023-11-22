@@ -94,28 +94,38 @@ We have done our best to make the user interface (UI) as easy to understand as p
 
 ![Map Options](https://github.com/Pax1601/DCSOlympus/assets/91024799/09f83f57-9d91-4850-8972-1dd782a71516)
 
-- **Show/hide options:** Allows you to select what is displayed on the map. You can toggle human unit, DCS controlled units (as opposed to human or Olympus controlled), fixed-wing air units, rotary-wing air units, air defense units, naval units, ground units, airfield icons, and the 3 coalitions via these options.
+### Show/hide options:
+ Allows you to select what is displayed on the map. You can toggle human unit, DCS controlled units (as opposed to human or Olympus controlled), fixed-wing air units, rotary-wing air units, air defense units, naval units, ground units, airfield icons, and the 3 coalitions via these options.
 
 ![Show/Hide Options](https://github.com/Pax1601/DCSOlympus/assets/91024799/034d17aa-fca1-4f0c-b525-47057cc0785c)
 
-- **Game Master Options:** This shows the status and options for Olympus game master and coalition commander modes. These are intended for two or more people to compete using DCS Olympus and limit each side's visibility and ability to spawn certain units. More info in the PvP section.
+### Game Master Options:
+This shows the status and options for Olympus game master and coalition commander modes. These are intended for two or more people to compete using DCS Olympus and limit each side's visibility and ability to spawn certain units. More info in the PvP section.
 
 ![Game Master Options](https://github.com/Pax1601/DCSOlympus/assets/91024799/3962589e-949e-4d9c-877b-95ff0f715c5e)
 
-- **Airfields:** Every airfield in the area is shown with an airfield symbol, the color of the symbol shows you which side the field belongs to, grey for neutral, blue for blue, and red for red. This is live and will change if the field is overtaken in DCS.
+### Minimap:
+This shows the overall theatre, an overview of units, and an orange box to represent the main map's field of view. You can click the minimap to snap to that location. 
+
+![Minimap](https://github.com/Pax1601/DCSOlympus/assets/91024799/a21d16e4-4ccd-4ccf-9638-0600c7d99d5e)
+
+### Airfields:
+Every airfield in the area is shown with an airfield symbol, the color of the symbol shows you which side the field belongs to, grey for neutral, blue for blue, and red for red. This is live and will change if the field is overtaken in DCS.
 
 ![Airfields](https://github.com/Pax1601/DCSOlympus/assets/91024799/21485789-7464-44ee-bc01-a90f17ffc721)
 
-- **Cursor Location Info:** This shows the location information of the mouse cursor in a variety of formats.
+### Cursor Location Info:
+This shows the location information of the mouse cursor in a variety of formats.
 
 ![Cursor Location Info](https://github.com/Pax1601/DCSOlympus/assets/91024799/6931b4a8-9b2f-4a17-a69b-029e28e7bc7b)
 
-- **Connection Status:** This will show whether or not you have successfully connected to the server in question. This will work even if the server is paused, however, you cannot affect the game while it is paused. You will also see the Elapsed Time of the mission, which is how long the mission has been running. You can click this to swap to Mission Time.
+### Connection Status:
+This will show whether or not you have successfully connected to the server in question. This will work even if the server is paused, however, you cannot affect the game while it is paused. You will also see the Elapsed Time of the mission, which is how long the mission has been running. You can click this to swap to Mission Time.
 
 ![Connected Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/e798e9d8-959a-4ffd-b720-b29e0003d9d1)
 ![No Connection Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c)
 
-### Selected unit Information
+## Selected unit Information
 
 When we select a unit, we will see further information and options.
 
@@ -136,7 +146,7 @@ This window allows you to control the unit's parameters and settings.
 | ![Further settings](https://github.com/Pax1601/DCSOlympus/assets/91024799/3e881631-f3c7-40e5-83b6-0a9e920a9cb9) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/89d9cd2e-bb69-4a53-84f4-0ec7567eeaa5) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/570ecb95-9f8a-40f7-bdd6-6d58c26a13f9) | **Further settings** <br> Further settings allow you to set an A/A (air-to-air) TACAN, Radio frequency, and change the unit's callsign. If the unit is a tanker or AEW capable, you will see a slider for "Enable Tanker" or "Enable Airborne Early Warning". If this is set to on, then this unit will be available for human and AI AAR (air-to-air refueling) or AI AEW. More info on this later. |
 
 
-### Selected Unit
+## Selected Unit
 The selected unit will have a pale halo around it to show that it has been selected. You will see useful information around the icon, some of which will appear on non-selected units as well.
 The Unit name appears to the left of the icon, and the unit type is seen within the icon.
 The color scheme reflects the coalition of the unit.
@@ -180,11 +190,11 @@ You can also right-click on an airfield and select "spawn" to open the spawn men
 |Fixed Wing|<ul><li>AWACS</li><li>Antiship Strike</li><li> CAP</li><li> CAS</li><li> Escourt</li><li> FAC-A</li><li> No Task</li><li> Reconnaissance</li><li> Runway Attack</li><li> SEAD</li><li> Strike</li><li> Tanker</li><li>Transport</li></ul>|Rotary Wing|<ul><li>Antiship</li><li> Strike</li><li> CAS</li><li> Escourt </li><li>FAC-A </li><li>No task</li><li> Strike</li><li> Transport</li></ul>|
 |Air Defence|<ul><li>AAA </li><li>SAM Site</li><li> SAM Site Parts</li></ul>|Ground Unit|<ul><li>APC</li><li> Artillery</li><li> Infantry</li><li> RADAR (EWR)</li><li> Tactical Vehicle </li><li>Tank</li><li> Unarmed</li></ul>|
 
-  -  ***Unit Label:*** Clicking on the Unit Label box will open a menu to select the specific unit. The units exist in multiple roles. Think of the roles as filters for unit and loadout
-  -  ***Unit Loadout:***  Clicking on the Unit Loadout box will open a menu to select a loadout for the unit. If you can't see the one you want the consider trying a different role.
-  -  ***Unit Group Size:*** Clicking on the Unit Group Size box will open a menu to select the group size for the unit. You can create a group up to 4 units in strength. 
-  -  ***Advanced Options:*** Clicking on the Advanced Options arrow will expand the menu with advanced spawn option for the unit. These may consist of: County of Origin, Livery, and spawn altitude
-  -  ***Info:*** Clicking on the Info arrow will expand the menu with information for the unit. This may be useful for times when you aren't sure on the specifics of a unit, or what it can do.
+  -  **Unit Label:** Clicking on the Unit Label box will open a menu to select the specific unit. The units exist in multiple roles. Think of the roles as filters for unit and loadout
+  -  **Unit Loadout:**  Clicking on the Unit Loadout box will open a menu to select a loadout for the unit. If you can't see the one you want the consider trying a different role.
+  -  **Unit Group Size:** Clicking on the Unit Group Size box will open a menu to select the group size for the unit. You can create a group up to 4 units in strength. 
+  -  **Advanced Options:** Clicking on the Advanced Options arrow will expand the menu with advanced spawn option for the unit. These may consist of: County of Origin, Livery, and spawn altitude
+  -  **Info:** Clicking on the Info arrow will expand the menu with information for the unit. This may be useful for times when you aren't sure on the specifics of a unit, or what it can do.
   - **Deploy Unit**: Once you are happy, press the Deploy Units button. The next chance Olympus gets it will place the unit as instructed.
   - **Tips**: The spawn menu will remember the last unit spawned so to spawn another or make minor changes, right-click again.
   <BR> Selecting a unit/s and pressing Ctrl+C then Ctrl+V will copy and paste that unit where the cursor is positioned. This will also work with multiple units selected.
