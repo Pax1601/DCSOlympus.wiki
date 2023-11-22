@@ -49,6 +49,11 @@ The user interface is key to this experience, and we have done our best to make 
 |-------------|-------------------------------------------|
 | <ul> <li> Download the latest release from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases) </li> <li> Run the installer on your PC </li> <li> Configure the options via the installer   | <ul> <li> Download the latest release from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases) </li> <li> Run the installer on the server PC </li> <li> Configure the options via the installer </li> <li> Set the client passwords by editing the `olympus.json` file located within the install folder </li> <li> Ensure you have port forwarded 3000 and 30000 TCP & UDP, or alter the `olympus.json` and forward those ports <br> (*Any changes to the `olympus.json` requires a restart of Olympus and any mission running on the DCS server*)
 
+
+
+
+
+
 ## Running Olympus
 
 Once you have installed Olympus, it will run whenever you are playing a DCS local mission or hosting a multiplayer server.
