@@ -122,7 +122,7 @@ This window allows you to control the unit's parameters and settings.
 
 
 |     |     |
-|---------------------------------------------------------------------------|-----|
+|:---------------------------------------------------------------------------:|-----|
 | ![Selected Unit/s Name](https://github.com/Pax1601/DCSOlympus/assets/91024799/8dc319e6-5c8a-4078-b746-dc5bc10f8618)   |   **Selected Unit/s name** <br> The type is also displayed. |
 | ![Flight Controls](https://github.com/Pax1601/DCSOlympus/assets/91024799/5e2f7f9e-0221-452d-81bb-8cfb5dd9e69a) | **Flight Controls** <br> Shows the instructed speed and altitude for the selected unit. You can toggle between ASL and AGL, as well as CAS and GS. This will grey out if multiple units are selected with differing instructed parameters. You can also see the upper and lower limits of the speed and altitude scales. |
 | ![Rules of Engagement(RoE)](https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e) | **Rules of Engagement(RoE)**                                             <br> Shows the ways in which the unit will attack other units. The RoE options are: Hold (Never fire), Return (Attack if attacked), Designated (default - Attack only unit designated by user), Free (Attack opposing coalition units at will). 
@@ -161,12 +161,25 @@ Interacting with the map can be done in the following ways:
 Spawning units in Olympus is quite simple. Perform a right-click in an empty space to bring up the spawn menu. An aircraft spawned this way will be an airstart.
 You can also right-click on an airfield and select "spawn" to open the spawn menu that will start an aircraft from parking hot.
 
-![Spawn Menu](https://github.com/Pax1601/DCSOlympus/assets/91024799/8ba7ccb2-221c-4c8d-a7e3-46456c8993c5)
+![Spawn Menu](https://github.com/Pax1601/DCSOlympus/assets/91024799/0d76d69d-d15a-43e4-949b-7e2216b6f450)
 
-- **Coalition**: This is a three-way toggle switch that will cycle between Red, Blue, and Neutral. While in one of those states, the units you spawn will be in that coalition. By default, the unit options are the same regardless of what coalition you choose.
-- **Aircraft/Land Unit/Effect**: Selecting one of these options will allow the choices from those domains. E.g., click Land Unit, and the drop-down menus will consist of land units. The Effects menu is for options such as smoke.
-- **Aircraft Role/Type/Loadout**: These are the three drop-down menus that will allow you to specify what exactly you want to spawn. The Aircraft roles are CAS, CAP, AWACS, Transport, Reconnaissance, Strike, Tanker, and Drone. The Ground unit roles are Howitzer, IFV, MLRS, Radar, SAM, Structure, Tank, and Unarmed.
-  Selecting a role will then populate the Type drop-down with the units we think match that role. Selecting a Type will populate the Loadout drop-down with a simple selection of common loadouts we have prepared for that unit.
-- **Deploy Unit**: Once you are happy, press the Deploy Units button. The next chance Olympus gets it will place the unit as instructed.
-- **Tips**: The spawn menu will remember the last unit spawned so to spawn another or make minor changes, right-click again.
-  Selecting a unit/s and pressing Ctrl+C then Ctrl+V will copy and paste that unit where the cursor is positioned. This will work with multiple units as well, but they do not keep their spacing; they will spawn very close to each other. Currently, some ground units will result in a generic flanker airspawn when pasted.
+- **Coalition**: This is a three-way toggle switch that will cycle between Red and Blue. Right click this to select Neutral. While in one of those states, the units you spawn will be in that coalition. By default, the unit options are the same regardless of what coalition you choose (you can select a MiG-31 to be blue).
+- **Fixed Wing/Rotary Wing/Air Defence/Land Unit/Effect**: Selecting one of these options will allow the choices from those domains. E.g., click Land Unit, and the drop-down menus will consist of land units. The Effects menu is for naval units, smoke, explosions, and drawing.
+
+![Spawn Menu](https://github.com/Pax1601/DCSOlympus/assets/91024799/ea6787f7-b6f1-4e23-a6a3-e68079ba5774)
+- **Aircraft Role/Type/Loadout**: These are a series of drop-down menus that will allow you to specify what exactly you want to spawn. 
+  - ***Roles***
+
+|Domain     |Roles:|Domain|Roles|
+|------|------|------|-----|
+|Fixed Wing|<ul><li>AWACS</li><li>Antiship Strike</li><li> CAP</li><li> CAS</li><li> Escourt</li><li> FAC-A</li><li> No Task</li><li> Reconnaissance</li><li> Runway Attack</li><li> SEAD</li><li> Strike</li><li> Tanker</li><li>Transport</li></ul>|Rotary Wing|<ul><li>Antiship</li><li> Strike</li><li> CAS</li><li> Escourt </li><li>FAC-A </li><li>No task</li><li> Strike</li><li> Transport</li></ul>|
+|Air Defence|<ul><li>AAA </li><li>SAM Site</li><li> SAM Site Parts</li></ul>|Ground Unit|<ul><li>APC</li><li> Artillery</li><li> Infantry</li><li> RADAR (EWR)</li><li> Tactical Vehicle </li><li>Tank</li><li> Unarmed</li></ul>|
+
+  -  ***Unit Label:*** Clicking on the Unit Label box will open a menu to select the specific unit. The units exist in multiple roles. Think of the roles as filters for unit and loadout
+  -  ***Unit Loadout:***  Clicking on the Unit Loadout box will open a menu to select a loadout for the unit. If you can't see the one you want the consider trying a different role.
+  -  ***Unit Group Size:*** Clicking on the Unit Group Size box will open a menu to select the group size for the unit. You can create a group up to 4 units in strength. 
+  -  ***Advanced Options:*** Clicking on the Advanced Options arrow will expand the menu with advanced spawn option for the unit. These may consist of: County of Origin, Livery, and spawn altitude
+  -  ***Info:*** Clicking on the Info arrow will expand the menu with information for the unit. This may be useful for times when you aren't sure on the specifics of a unit, or what it can do.
+  - **Deploy Unit**: Once you are happy, press the Deploy Units button. The next chance Olympus gets it will place the unit as instructed.
+  - **Tips**: The spawn menu will remember the last unit spawned so to spawn another or make minor changes, right-click again.
+  <BR> Selecting a unit/s and pressing Ctrl+C then Ctrl+V will copy and paste that unit where the cursor is positioned. This will also work with multiple units selected.
