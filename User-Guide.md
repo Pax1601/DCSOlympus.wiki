@@ -198,3 +198,76 @@ You can also right-click on an airfield and select "spawn" to open the spawn men
   - **Deploy Unit**: Once you are happy, press the Deploy Units button. The next chance Olympus gets it will place the unit as instructed.
   - **Tips**: The spawn menu will remember the last unit spawned so to spawn another or make minor changes, right-click again.
   <BR> Selecting a unit/s and pressing Ctrl+C then Ctrl+V will copy and paste that unit where the cursor is positioned. This will also work with multiple units selected.
+
+# Selecting Units
+## Single Unit
+You can move your mouse cursor over a unit's icon and left click the mouse to select it. You will notice the unit that will be selected gets a white border while you hover your cursor.
+## Multiple Units
+You can hold left shit and left mouse button, then drag a box over the map. This will select any units within the box.
+## Hot Groups
+You can select unit(s) and create a hot group with them by pressing left ctrl and a number along the top of your keyboard. You will then notice that number above the unit, and at the bottom of the screen, with the unit count in the hotgroup.
+
+You can now press the number on your keyboard, or click the hotgroup icon at the bottom of the screen, to select the hotgroup units collectively.
+
+You can create up to 9 hotgroups (1-9).
+## Unit type
+You can double left click a unit to select all units of that type visible on screen.
+
+# Moving Units
+In it's simplist state, moving a unit is done by selecting the unit, then right clicking somewhere on the map to set a waypoint. You will then see a location marker icon appear, with a line connecting the icon to the unit.
+
+![Moving unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/d47bcb36-5f2d-458e-9102-9fcd49dcbb26)
+
+At any time you can right click again and set another waypoint
+## Multiple Waypoints
+If you hold left ctrl and then right click in multiple locations you will see that you can create a series of waypoints. This creates a route for the unit.
+![Multiple waypoints](https://github.com/Pax1601/DCSOlympus/assets/91024799/459862ee-c12d-4c20-8183-1e425dd7bae6)
+
+## Changing Speed and Altitude
+If you wish for the unit to change speed or altitude you can do so with the sliders in the unit info panel on the left. The unit will attempt to reach those parameters by the next waypoint, so if you want a quick change then include a waypoint close to the unit. 
+
+You can also use the incremental change icons next to the unit info panel. 
+
+![Incremental changes](https://github.com/Pax1601/DCSOlympus/assets/91024799/c64f9ec4-3e45-42ca-9bd2-bacf364598e3)
+
+## Halt
+The halt button, below the incremental speed and altitude buttons, will remove any orders the unit has and return it to an idle state as per the unit info panel
+
+## AAR/RTB
+The final button, below the halt button, is the AAR/RTB button. This will instruct the unit to proceed to the nearest AAR tanker, and if none are available the unit will return to the nearest friendly airbase.
+
+## Follow Roads
+For ground units you have the option to instruct them to follow roads. This is a toggle switch on the unit information panel. Without this on, the unit will attempt to move in a straight line to the waypoint given. With this on the unit will proceed to the nearest road and follow a route via roadways, then exit the road if necessary to reach the waypoint given.
+
+![Follow roads](https://github.com/Pax1601/DCSOlympus/assets/91024799/4d451440-197a-4088-99a8-7b23614dfb45)
+
+## Move in Formation
+If you select several units and then hold the left shift key, you will see waypoint setting icons appear to match the formation of the units as they currently are. If you then right click you can set a move command in this formation.
+
+The units will not attempt to maintain formation, this will just set waypoints that are arranged in the same shape the units currently are. Should one unit encounter an obstical or otherwise be delayed, the other units will not wait and the delayed unit will not attempt to catch up.
+
+Additionally you can rotate this formation around it's centre by holding left shift and moving the mouse where you want them to go, then holding right click and dragging the pivot arm out. You can then move the mouse around the clicked point to pivot the formation of the final waypoints. Releasing right click will set the waypoints
+
+![Move in formation](https://github.com/Pax1601/DCSOlympus/assets/91024799/a511f94c-d547-4140-8bd7-3456cbcf8761)
+![Move in formation2](https://github.com/Pax1601/DCSOlympus/assets/91024799/609c7118-d505-42a8-9f09-029eb1b3ac0e)
+![Pivot formation](https://github.com/Pax1601/DCSOlympus/assets/91024799/b432ad38-ea47-49e4-8888-ff7554074309)
+
+## Following
+Following instructs the unit to move with another unit at a set distance and angle. This currently only works for air units.
+
+You can access the follow command by selecting the unit you want to perform the follow. Then holding right ctrl and right clicking on the unit you wish to be followed. This will bring up the unit action menu. Select **Follow unit.**
+
+![Unit action menu](https://github.com/Pax1601/DCSOlympus/assets/91024799/9b605a51-58e2-43d6-9e52-c66bf0e7a83b)
+
+You will then see the follow menu. You can select on the premade options or create a custom one. The unit will do it's best to get in that position. Bare in mind the relative performance of the aircraft, whether the follow aircraft can catch up etc. This may take longer to arrange than you think.
+
+![Follow options](https://github.com/Pax1601/DCSOlympus/assets/91024799/46f06b34-e962-4658-bab9-8004601ed07c)
+
+## Land
+The land command works two ways. A rotary wing aircraft can be told to attempt to land anywhere. With interesting results. You can do this by selecting such a unit and long right clicking somewhere. You will see a menu pop up with one option being **land here**. Click this and the unit will attempt to land at that location.
+
+![land here](https://github.com/Pax1601/DCSOlympus/assets/91024799/86f9b17e-c9ed-40eb-9808-c798d720f372)
+
+All air units can be instructed to land at an airbase provided the airbase is either friendly or neutral to them. <br> Select the unit and right click on an airfield to bring up it's menu. Select **Land here**. The unit will commit to landing there as per the DCS AI rules. Usually this means flying to the airfield, then away for a distance, then making an approach.
+
+![land here](https://github.com/Pax1601/DCSOlympus/assets/91024799/31296851-ce92-4cad-8971-623e9e34460a)
