@@ -30,7 +30,7 @@
 Plugins created outside of the Olympus team are designed to be comiled and injected into the ```~/client/public/plugins``` folder, where Olympus will scan when the browser is loaded.  This means two key things:
 
 1. Your plugin can be stored in its own Git repo
-2. To uninstall a plugin, you only need to delete the plugin directory
+2. To uninstall a plugin, you only need to delete the plugin's directory
 
 ![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/49a06f13-84f7-46f9-a35c-6be2ce1dd884)
 
