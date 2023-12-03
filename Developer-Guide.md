@@ -20,12 +20,5 @@ Content coming soon.  This is planning/placeholder text.
 1. Start a DCS mission (local or multiplayer)
 1. In VS Code, in the Run menu, choose Start Debugging (or press F5), wait for Chrome to load
 1. If you get an alert from within VS Code, choose "Debug anyway"
-1. Log in using credentials in ~/olympus.json
-
-# How to create a plugin
-Type code.
-
-# Custom events
-## Events you can listen for
-* unitdeselection - when units are deselected
-* unitselection - when units are selected
+1. Log in using credentials as set when using the configurator
+1. If you are getting "incorrect password" message, copy and paste [DCS Openbeta]/Mods/Services/Olympus/olympus.json into your forked code in the root folder (this should overwrite the pre-existing file.)
