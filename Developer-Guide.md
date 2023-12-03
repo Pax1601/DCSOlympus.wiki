@@ -48,7 +48,7 @@ A boilerplate plugin is available so that you can get started easily.  These ins
       1. name
       2. version
    3. ~/plugin.json: all values as required
-   4. ~/src/boilerplate.js
+   4. ~/src/boilerplate.ts
       1. filename
       2. exported class name
       3. returned string from ```getName()``` method
