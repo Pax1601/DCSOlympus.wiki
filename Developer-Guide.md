@@ -43,7 +43,7 @@ A boilerplate plugin is available so that you can get started easily.  These ins
 3. Rename the copied plugin directory as desired
 4. Open your plugin folder in VS Code
 5. Change the files' contents as follows:
-   1. ~/copy.bat: open the file, change directories to the required name which will be used when copied to Olympus
+   1. ~/copy.bat: open the file, change "boilerplateplugin" to the name of the directory which will appear in the plugins folder
    2. ~/package.json
       1. name
       2. version
