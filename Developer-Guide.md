@@ -16,7 +16,7 @@
 1. Open **~/client/** folder in VS Code (ctrl+k, ctrl+o; select folder)
 1. Verify you have "package.json" in the _root folder_ within VS Code, if not present, you have opened the wrong directory (~/client/ needs to be your root folder.)
 1. Open a new terminal to ~/client/ (ctrl+shift+')
-1. Type: npm install
+1. Type: ```npm install```
 1. Start a DCS mission (local or multiplayer)
 1. In VS Code, in the Run menu, choose Start Debugging (or press F5), wait for Chrome to load
 1. If you get an alert from within VS Code, choose "Debug anyway"
@@ -56,8 +56,8 @@ A boilerplate plugin is available so that you can get started easily.  These ins
       1. ```import``` statement
       2. returned ```new``` object declaration
 6. In a terminal:
-   1. type ```npm install```
-   2. type ```npm run build```
+   1. type: ```npm install```
+   2. type: ```npm run build```
 7. Verify plugin has been transpiled into ~/../DCSOlympus/client/public/plugins
 8. Run Olympus in the browser, check console to see that the confirmation messages appear
 
