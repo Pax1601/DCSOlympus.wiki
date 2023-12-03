@@ -1,5 +1,3 @@
-Content coming soon.  This is planning/placeholder text.
-
 # How to develop for Olympus
 
 ## Basic setup
