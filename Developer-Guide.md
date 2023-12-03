@@ -32,7 +32,7 @@ Plugins created outside of the Olympus team are designed to be comiled and injec
 1. Your plugin can be stored in its own Git repo
 2. To uninstall a plugin, you only need to delete the plugin directory
 
-![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/6b169cf8-41fb-46d8-819d-49702eec0d2f)
+![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/49a06f13-84f7-46f9-a35c-6be2ce1dd884)
 
 ### Creating a plugin
 
