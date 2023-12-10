@@ -79,7 +79,7 @@ We have done our best to make the user interface (UI) as easy to understand as p
 
 ## Overview
 
-![Olympus Overview](https://github.com/Pax1601/DCSOlympus/assets/91024799/f154431f-0c5e-4ca4-a637-7c4b3729d2d1)
+![Olympus Overview](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/963e9685-8e92-4e6a-8c37-37e6b90a8c14))
 
 ### Map Options
 
@@ -94,7 +94,7 @@ We have done our best to make the user interface (UI) as easy to understand as p
 ### Show/hide options:
  Allows you to select what is displayed on the map. You can toggle human unit, DCS controlled units (as opposed to human or Olympus controlled), fixed-wing air units, rotary-wing air units, air defense units, naval units, ground units, airfield icons, and the 3 coalitions via these options.
 
-![Show/Hide Options](https://github.com/Pax1601/DCSOlympus/assets/91024799/034d17aa-fca1-4f0c-b525-47057cc0785c)
+![Show/Hide Options](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/6dd601eb-7c04-4f5a-9643-5545ee233972))
 
 ### Game Master Options:
 This shows the status and options for Olympus game master and coalition commander modes. These are intended for two or more people to compete using DCS Olympus and limit each side's visibility and ability to spawn certain units. More info in the PvP section.
@@ -189,95 +189,277 @@ Think of the roles as filters for unit and loadout. One unit may exist within mu
 |------|------|------|-----|
 |Fixed Wing|<ul><li>AWACS</li><li>Antiship Strike</li><li> CAP</li><li> CAS</li><li> Escourt</li><li> FAC-A</li><li> No Task</li><li> Reconnaissance</li><li> Runway Attack</li><li> SEAD</li><li> Strike</li><li> Tanker</li><li>Transport</li></ul>|Rotary Wing|<ul><li>Antiship</li><li> Strike</li><li> CAS</li><li> Escourt </li><li>FAC-A </li><li>No task</li><li> Strike</li><li> Transport</li></ul>|
 |Air Defence|<ul><li>AAA </li><li>SAM Site</li><li> SAM Site Parts</li></ul>|Ground Unit|<ul><li>APC</li><li> Artillery</li><li> Infantry</li><li> RADAR (EWR)</li><li> Tactical Vehicle </li><li>Tank</li><li> Unarmed</li></ul>|
+|Naval Unit|<ul><li>Aircraft Carrier</li><li>Cargo/Transport</li><li>Combatants</li><li>Fast Attack Craft</li><li>Submarine</li></ul>
 
 ## Unit Label
-Clicking on the Unit Label box will open a menu to select the specific unit. Like an AH-64, or a Challanger 2.
+Clicking on the Unit Label box will open a menu to select the specific unit. 
+Like an AH-64, or a Challanger 2.
 ## Unit Loadout
-Clicking on the Unit Loadout box will open a menu to select a loadout for the unit. If you can't see the one you want the consider trying a different role.
+Clicking on the Unit Loadout box will open a menu to select a loadout for the unit. 
+If you can't see the one you want the consider trying a different role.
 ## Unit Group Size
-Clicking on the Unit Group Size box will open a menu to select the group size for the unit. You can create a group up to 4 units in strength. 
+Clicking on the Unit Group Size box will open a menu to select the group size for the unit. 
+You can create a group up to 4 units in strength. 
 ## Advanced Options
-Clicking on the Advanced Options arrow will expand the menu with advanced spawn option for the unit. These may consist of: 
+Clicking on the Advanced Options arrow will expand the menu with advanced 
+spawn option for the unit. These may consist of: 
 - County of Origin
 - Livery
 - Spawn altitude
 ## Info
-Clicking on the Info arrow will expand the menu with information for the unit. This may be useful for times when you aren't sure on the specifics of a unit, or what it can do.
+Clicking on the Info arrow will expand the menu with information for the unit. 
+This may be useful for times when you aren't sure on the specifics of a unit, or what it can do.
 ## Deploy Unit
-Once you are happy, press the Deploy Units button. The next chance Olympus gets it will place the unit as instructed.
+Once you are happy, press the Deploy Units button. The next chance Olympus gets 
+it will place the unit as instructed.
 ## Tips
-The spawn menu will remember the last unit spawned so to spawn another or make minor changes, right-click again.
-  <BR> Selecting a unit/s and pressing Ctrl+C then Ctrl+V will copy and paste that unit where the cursor is positioned. This will also work with multiple units selected.
+The spawn menu will remember the last unit spawned so to spawn another or make 
+minor changes, right-click again.
+Selecting a unit/s and pressing Ctrl+C then Ctrl+V will copy and paste that unit 
+where the cursor is positioned. This will also work with multiple units selected.
 
 # Selecting Units
 ## Single Unit
-You can move your mouse cursor over a unit's icon and left click the mouse to select it. You will notice the unit that will be selected gets a white border while you hover your cursor.
+You can move your mouse cursor over a unit's icon and left click the mouse to select it. 
+You will notice the unit that will be selected gets a white border while you hover your cursor.
 ## Multiple Units
-You can hold left shit and left mouse button, then drag a box over the map. This will select any units within the box.
+You can hold left shit and left mouse button, then drag a box over the map. 
+This will select any units within the box.
 ## Hot Groups
-You can select unit(s) and create a hot group with them by pressing left ctrl and a number along the top of your keyboard. You will then notice that number above the unit, and at the bottom of the screen, with the unit count in the hotgroup.
+You can select unit(s) and create a hot group with them by pressing left ctrl 
+and a number along the top of your keyboard. You will then notice that number above the unit, 
+and at the bottom of the screen, with the unit count in the hotgroup.
 
-You can now press the number on your keyboard, or click the hotgroup icon at the bottom of the screen, to select the hotgroup units collectively.
+You can now press the number on your keyboard, or click the hotgroup icon at the 
+bottom of the screen, to select the hotgroup units collectively.
 
 You can create up to 9 hotgroups (1-9).
 ## Unit type
 You can double left click a unit to select all units of that type visible on screen.
 
 # Moving Units
-In it's simplist state, moving a unit is done by selecting the unit, then right clicking somewhere on the map to set a waypoint. You will then see a location marker icon appear, with a line connecting the icon to the unit.
+In it's simplist state, moving a unit is done by selecting the unit, 
+then right clicking somewhere on the map to set a waypoint. 
+You will then see a location marker icon appear, with a line connecting the icon to the unit.
 
 ![Moving unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/d47bcb36-5f2d-458e-9102-9fcd49dcbb26)
 
 At any time you can right click again and set another waypoint
 ## Multiple Waypoints
-If you hold left ctrl and then right click in multiple locations you will see that you can create a series of waypoints. This creates a route for the unit.
+If you hold left ctrl and then right click in multiple locations you will see 
+that you can create a series of waypoints. This creates a route for the unit.
 ![Multiple waypoints](https://github.com/Pax1601/DCSOlympus/assets/91024799/459862ee-c12d-4c20-8183-1e425dd7bae6)
 
 ## Changing Speed and Altitude
-If you wish for the unit to change speed or altitude you can do so with the sliders in the unit info panel on the left. The unit will attempt to reach those parameters by the next waypoint, so if you want a quick change then include a waypoint close to the unit. 
+If you wish for the unit to change speed or altitude you can do so with the sliders 
+in the unit info panel on the left. The unit will attempt to reach those parameters 
+by the next waypoint, so if you want a quick change then include a waypoint close to the unit. 
 
 You can also use the incremental change icons next to the unit info panel. 
 
 ![Incremental changes](https://github.com/Pax1601/DCSOlympus/assets/91024799/c64f9ec4-3e45-42ca-9bd2-bacf364598e3)
 
 ## Halt
-The halt button, below the incremental speed and altitude buttons, will remove any orders the unit has and return it to an idle state as per the unit info panel
+The halt button, below the incremental speed and altitude buttons, 
+will remove any orders the unit has and return it to an idle state as per the unit info panel
 
 ## AAR/RTB
-The final button, below the halt button, is the AAR/RTB button. This will instruct the unit to proceed to the nearest AAR tanker, and if none are available the unit will return to the nearest friendly airbase.
+The final button, below the halt button, is the AAR/RTB button. 
+This will instruct the unit to proceed to the nearest AAR tanker, 
+and if none are available the unit will return to the nearest friendly airbase.
 
 ## Follow Roads
-For ground units you have the option to instruct them to follow roads. This is a toggle switch on the unit information panel. Without this on, the unit will attempt to move in a straight line to the waypoint given. With this on the unit will proceed to the nearest road and follow a route via roadways, then exit the road if necessary to reach the waypoint given.
+For ground units you have the option to instruct them to follow roads. 
+This is a toggle switch on the unit information panel. Without this on, 
+the unit will attempt to move in a straight line to the waypoint given. 
+With this on the unit will proceed to the nearest road and follow a route via roadways, 
+then exit the road if necessary to reach the waypoint given.
+
+This function might cause issues in-game and might not work all the time.
+The issues can include lag that can cause the server to crash.
 
 ![Follow roads](https://github.com/Pax1601/DCSOlympus/assets/91024799/4d451440-197a-4088-99a8-7b23614dfb45)
 
 ## Move in Formation
-If you select several units and then hold the left shift key, you will see waypoint setting icons appear to match the formation of the units as they currently are. If you then right click you can set a move command in this formation.
+If you select several units and then hold the left shift key, 
+you will see waypoint setting icons appear to match the formation of the 
+units as they currently are. If you then right click you can set a move command in this formation.
 
-The units will not attempt to maintain formation, this will just set waypoints that are arranged in the same shape the units currently are. Should one unit encounter an obstical or otherwise be delayed, the other units will not wait and the delayed unit will not attempt to catch up.
+The units will not attempt to maintain formation, this will just set waypoints 
+that are arranged in the same shape the units currently are. Should one 
+unit encounter an obstical or otherwise be delayed, the other units will 
+not wait and the delayed unit will not attempt to catch up.
 
-Additionally you can rotate this formation around it's centre by holding left shift and moving the mouse where you want them to go, then holding right click and dragging the pivot arm out. You can then move the mouse around the clicked point to pivot the formation of the final waypoints. Releasing right click will set the waypoints
+Additionally you can rotate this formation around it's centre by holding 
+left shift and moving the mouse where you want them to go, then holding 
+right click and dragging the pivot arm out. You can then move the mouse around 
+the clicked point to pivot the formation of the final waypoints. Releasing right 
+click will set the waypoints
 
 ![Move in formation](https://github.com/Pax1601/DCSOlympus/assets/91024799/a511f94c-d547-4140-8bd7-3456cbcf8761)
 ![Move in formation2](https://github.com/Pax1601/DCSOlympus/assets/91024799/609c7118-d505-42a8-9f09-029eb1b3ac0e)
 ![Pivot formation](https://github.com/Pax1601/DCSOlympus/assets/91024799/b432ad38-ea47-49e4-8888-ff7554074309)
 
 ## Following
-Following instructs the unit to move with another unit at a set distance and angle. This currently only works for air units.
+Following instructs the unit to move with another unit at a set distance and angle. 
+This currently only works for air units.
 
-You can access the follow command by selecting the unit you want to perform the follow. Then holding right ctrl and right clicking on the unit you wish to be followed. This will bring up the unit action menu. Select **Follow unit.**
+You can access the follow command by selecting the unit you want to perform the follow. 
+Then holding right ctrl and right clicking on the unit you wish to be followed. 
+This will bring up the unit action menu. Select **Follow unit.**
 
 ![Unit action menu](https://github.com/Pax1601/DCSOlympus/assets/91024799/9b605a51-58e2-43d6-9e52-c66bf0e7a83b)
 
-You will then see the follow menu. You can select on the premade options or create a custom one. The unit will do it's best to get in that position. Bare in mind the relative performance of the aircraft, whether the follow aircraft can catch up etc. This may take longer to arrange than you think.
+You will then see the follow menu. You can select on the premade options or create a custom one. 
+The unit will do it's best to get in that position. Bare in mind the relative performance 
+of the aircraft, whether the follow aircraft can catch up etc. This may take longer to arrange than you think.
 
 ![Follow options](https://github.com/Pax1601/DCSOlympus/assets/91024799/46f06b34-e962-4658-bab9-8004601ed07c)
 
 ## Land
-The land command works two ways. A rotary wing aircraft can be told to attempt to land anywhere. With interesting results. You can do this by selecting such a unit and long right clicking somewhere. You will see a menu pop up with one option being **land here**. Click this and the unit will attempt to land at that location.
+The land command works two ways. A rotary wing aircraft can be told to attempt to land anywhere. 
+With interesting results. You can do this by selecting such a unit and long right clicking somewhere. 
+You will see a menu pop up with one option being **land here**. 
+Click this and the unit will attempt to land at that location.
 
 ![land here](https://github.com/Pax1601/DCSOlympus/assets/91024799/86f9b17e-c9ed-40eb-9808-c798d720f372)
 
-All air units can be instructed to land at an airbase provided the airbase is either friendly or neutral to them. <br> Select the unit and right click on an airfield to bring up it's menu. Select **Land here**. The unit will commit to landing there as per the DCS AI rules. Usually this means flying to the airfield, then away for a distance, then making an approach.
+All air units can be instructed to land at an airbase provided the airbase is either 
+friendly or neutral to them. <br> Select the unit and right click on an airfield to 
+bring up it's menu. Select **Land here**. The unit will commit to landing there as per 
+the DCS AI rules. Usually this means flying to the airfield, then away for a distance, 
+then making an approach.
 
 ![land here](https://github.com/Pax1601/DCSOlympus/assets/91024799/31296851-ce92-4cad-8971-623e9e34460a)
+
+
+## Air to Air Refueling
+
+An important feature of Olympus is the AAR (Air-to-Air Refueling), and this has 
+been made easy.
+
+
+1. To refuel an aircraft, we first need a tanker. 
+You can spawn it using the default spawn menu. After spawning a tanker, 
+enable "Enable Tanker."
+
+![Unit Menu](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/84e0bf57-511b-450c-9eb8-9039fb4c5e4f))
+
+2. Click on settings, and change the TACAN, Radio Frequency, 
+and the Callsign as desired. (The Callsign doesn't work yet V1.0)
+
+![Tanker Option](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/595fe748-b663-4887-b72e-2f217e3baa1b))
+
+3. Now, you can either use the F-10 commands if a player wants to refuel or
+instruct an AI to refuel with the "Send to tanker" option in Olympus.
+
+![Flight Options](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/36c270ce-8919-456b-be00-54329d70fdfc))
+
+When the tanker is acting as a tanker, its icon will be displayed as a fuel 
+nozzle. The AI aircraft that wants to refuel will have the icon of a fuel pump. 
+
+![AAR Icons](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/eb9c2dc7-9f59-4541-99ff-f72e3ccc8109))
+
+### Know AAR Issues
+
+The AAR is still not perfect and has issues due to DCS limitations.
+
+When giving the tanker new tasks such as:
+
+- Setting a new waypoint
+- Changing speed
+- Changing altitude
+- Landing
+
+While refueling, the tanker will momentarily reset its task. 
+This will cause it to reject any AI or player attempting to refuel at that 
+moment. 
+Additionally, this means that the Inbound F-10 command needs to be executed 
+again. 
+Alternatively, you would also have to instruct the tanker to resume its role 
+as a tanker in Olympus.
+
+When talking to the tanker via the F-10 commands, it can cause that the tanker
+becomes unresponsive for a short period. 
+
+# Firing and Combat
+
+## Combat Ranges
+
+Ground units have preset ranges defined, these ranges can be found in 
+the Database Manager and serve different purposes.
+
+**Acquisition range:**
+
+The range within which the unit detects hostiles.
+
+
+**Engagement range:**
+
+The range within which the unit utilizes our simple Olympus targeting logic.
+Uses DCS fire at point. 
+(Low Probability of Kill).
+
+**Aim method range:**
+
+The range within which the unit engages hostiles using a improved and 
+loger range DCS targeting system (Medium Probability of Kill).
+
+**Targeting range**
+
+The range within which the unit utilizes the normal DCS engagement logic,
+only when using the small scatter option. 
+(High Probability of Kill).
+ 
+## Attacking
+
+There are multiple ways in which a unit can attack or engage units. In this section, 
+we'll take a look at the ground units and aircraft attack modes.
+
+### Ground Units
+
+When a ground unit is selected, you can drag the cursor to a location or point you'd like to 
+target and then click the "Right-Mouse Button."
+
+You'll then be able to see the three options when not selecting a unit target:
+
+
+#### Targeting a point or area
+
+![Targeting Area](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/5c0cdfb3-05d6-43b6-84e9-0df26034bfa8))
+
+- **Group ground units:** Groups the units in Olympus. When grouped, you can give a command to only one unit, 
+and the rest will follow it.
+
+- **Fire at area:** Fires at an area or, rather, fires at a point using the DCS logic to hit the designated point.
+
+- **Simulate fire fight:** Uses Olympus logic to simulate a firefight, where the unit shoots small arms fire within the two brackets.
+
+![Simulate Fire Fight](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/b4842456-ed10-40de-b552-bcf1d3635f22))
+
+For the **Simulate fire fight**, additional options can be selected.
+
+![Simulate Fire Fight scatter](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/ddb9b02a-db60-4dda-862a-603a5508ff6a))
+
+The **Shots scatter** dictates how big the angle within the brackets should be, and the  **Shots intensity** dictates how 
+many times the unit fires within a given time period.
+
+#### Targeting a unit 
+
+When targeting another unit, additional options become available.
+
+![Target Options](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/2f715ab0-48f4-4d4a-8c1e-bc4282641114))
+
+Group ground units is the same as above.
+
+- **Attack unit:** Utilizes DCS targeting logic to engage the target.
+
+Both AAA options are only available with units that can act as AAA, and these two options only work for neutral units. 
+A neutral unit can act as part of the red or blue coalition.
+
+- **Scenic AAA:**  Fires into the air when no target aircraft is present and will start to aim if the aircraft approaches. 
+(Used for cinematic effects)
+
+- **Dynamic accuracy AAA:** Fires at the closest hostile aircraft but doesn't aim precisely.
+
+- **Center map:** Centers the target in the middle of the screen/Olympus client.
