@@ -79,7 +79,7 @@ We have done our best to make the user interface (UI) as easy to understand as p
 
 ## Overview
 
-![Olympus Overview](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/963e9685-8e92-4e6a-8c37-37e6b90a8c14))
+![Olympus Overview](https://github.com/Pax1601/DCSOlympus/assets/55553527/0bc2a99a-3e8d-4a8e-b2c1-6589a0d1ed16)
 
 ### Map Options
 
@@ -94,7 +94,7 @@ We have done our best to make the user interface (UI) as easy to understand as p
 ### Show/hide options:
  Allows you to select what is displayed on the map. You can toggle human unit, DCS controlled units (as opposed to human or Olympus controlled), fixed-wing air units, rotary-wing air units, air defense units, naval units, ground units, airfield icons, and the 3 coalitions via these options.
 
-![Show/Hide Options](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/6dd601eb-7c04-4f5a-9643-5545ee233972))
+![Show/Hide Options](https://github.com/Pax1601/DCSOlympus/assets/55553527/aad714b6-7413-490c-8ef5-4385dced14ac)
 
 ### Game Master Options:
 This shows the status and options for Olympus game master and coalition commander modes. These are intended for two or more people to compete using DCS Olympus and limit each side's visibility and ability to spawn certain units. More info in the PvP section.
@@ -343,22 +343,22 @@ been made easy.
 You can spawn it using the default spawn menu. After spawning a tanker, 
 enable "Enable Tanker."
 
-![Unit Menu](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/84e0bf57-511b-450c-9eb8-9039fb4c5e4f))
+![Unit Menu](https://github.com/Pax1601/DCSOlympus/assets/55553527/bc0626dd-f016-4fb5-9678-6fd6632edceb)
 
 2. Click on settings, and change the TACAN, Radio Frequency, 
 and the Callsign as desired. (The Callsign doesn't work yet V1.0)
 
-![Tanker Option](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/595fe748-b663-4887-b72e-2f217e3baa1b))
+![Tanker Option](https://github.com/Pax1601/DCSOlympus/assets/55553527/99a2ad02-229b-4c99-905f-7e1c454cfd76)
 
 3. Now, you can either use the F-10 commands if a player wants to refuel or
 instruct an AI to refuel with the "Send to tanker" option in Olympus.
 
-![Flight Options](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/36c270ce-8919-456b-be00-54329d70fdfc))
+![Flight Options](https://github.com/Pax1601/DCSOlympus/assets/55553527/1009be0b-0d6c-49b5-b68e-504fb0863c74)
 
 When the tanker is acting as a tanker, its icon will be displayed as a fuel 
 nozzle. The AI aircraft that wants to refuel will have the icon of a fuel pump. 
 
-![AAR Icons](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/eb9c2dc7-9f59-4541-99ff-f72e3ccc8109))
+![AAR Icons](https://github.com/Pax1601/DCSOlympus/assets/55553527/56b27c64-9f8d-4187-9bac-48dfa2cff6ba)
 
 ### Know AAR Issues
 
@@ -426,7 +426,7 @@ You'll then be able to see the three options when not selecting a unit target:
 
 #### Targeting a point or area
 
-![Targeting Area](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/5c0cdfb3-05d6-43b6-84e9-0df26034bfa8))
+![Targeting Area](https://github.com/Pax1601/DCSOlympus/assets/55553527/cb5e6cc2-cf3c-47e1-8a8f-f7f5a3f2d02c)
 
 - **Group ground units:** Groups the units in Olympus. When grouped, you can give a command to only one unit, 
 and the rest will follow it.
@@ -439,7 +439,7 @@ and the rest will follow it.
 
 For the **Simulate fire fight**, additional options can be selected.
 
-![Simulate Fire Fight scatter](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/ddb9b02a-db60-4dda-862a-603a5508ff6a))
+![Simulate Fire Fight scatter](https://github.com/Pax1601/DCSOlympus/assets/55553527/2201eaa5-17fd-4815-adc3-2ccc4958fd8d)
 
 The **Shots scatter** dictates how big the angle within the brackets should be, and the  **Shots intensity** dictates how 
 many times the unit fires within a given time period.
@@ -448,7 +448,7 @@ many times the unit fires within a given time period.
 
 When targeting another unit, additional options become available.
 
-![Target Options](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/2f715ab0-48f4-4d4a-8c1e-bc4282641114))
+![Target Options](https://github.com/Pax1601/DCSOlympus/assets/55553527/c0e5f97f-fa6a-46c3-bcf3-4ae28a9dfc08)
 
 Group ground units is the same as above.
 
