@@ -2,12 +2,12 @@
 
 <img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" width="400" height="400"/>
 
-## User guides:
+## User guides
 * Getting started: coming soon
 * [Main user guide](https://github.com/Pax1601/DCSOlympus/wiki/User-Guide)
 * Server owner guide: coming soon
 
-## Development guides:
+## Development guides
 * [Front end (client)](https://pax1601.github.io/DCSOlympus/client/index.html)
 * Backend (DCS module): coming soon
 
