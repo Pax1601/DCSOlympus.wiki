@@ -504,3 +504,13 @@ However, if you decide to attack an area or point on the map, such as a static o
 There is currently an issue with carpet bombing. If the bombers are within the same flight, 
 only the first bomber will carpet/bomb the target. A workaround is to spawn the bombers in separate flights; 
 this will bypass the issue.
+
+### Unit Active State
+
+A unit can be in one of two states: active or inactive.
+
+Active units function as normal, meaning they can perform tasks and detect what is happening around them. If a unit is inactive, the AI controlling the unit will be dormant and ignore everything happening until the unit is activated again. This feature is applicable only to ground units, including ships.
+
+You can toggle the active state of a unit in the unit control page.
+
+![active unit](https://github.com/Pax1601/DCSOlympus/assets/55553527/f7cb4614-e6fd-424a-86be-740193a7198b)
