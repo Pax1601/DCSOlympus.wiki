@@ -121,8 +121,6 @@ This shows the location information of the mouse cursor in a variety of formats.
 |---|---|---|---|
 | ![Cursor Location Info](https://github.com/Pax1601/DCSOlympus/assets/91024799/6931b4a8-9b2f-4a17-a69b-029e28e7bc7b) | ![Lat-long](https://github.com/Pax1601/DCSOlympus/assets/66554898/710f39c2-9f67-45c7-b9e2-39a69d96fcdf) | ![MGRS](https://github.com/Pax1601/DCSOlympus/assets/66554898/1160c85a-a028-47f3-a07e-0f07c4bd4c97) <br />[,] (comma) will reduce the accuracy<br />[.] (full stop) will increase the accuracy|  ![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/1f02a75e-9ffa-4ed5-a099-4ee4b59af4c6) |
 
-
-
 ### Connection Status:
 This will show whether or not you have successfully connected to the server in question. This will work even if the server is paused, however, you cannot affect the game while it is paused. You will also see the Elapsed Time of the mission, which is how long the mission has been running. You can click this to toggle between that and Mission Time (local).
 
@@ -130,6 +128,7 @@ This will show whether or not you have successfully connected to the server in q
 |---|---|
 | Connected with elapse timed showing | ![Connected - elapsed time](https://github.com/Pax1601/DCSOlympus/assets/66554898/6b88ecc9-1e0b-439c-b58c-c327e4b4dd47) |
 | Connected with location time showing | ![Connected - mission time](https://github.com/Pax1601/DCSOlympus/assets/66554898/b26952c1-2994-42fe-82a7-cf7df1063b5c) |
+| Server paused (connected) | ![Server paused](https://github.com/Pax1601/DCSOlympus/assets/66554898/d831f3c1-c995-43d6-ba1a-dd1fef76d0a6) |
 | Not connected | ![No Connection Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c) |
 
 ## Selected Unit Information
@@ -143,12 +142,12 @@ This window allows you to control the unit's parameters and settings.
 
 |     |     |
 |:---------------------------------------------------------------------------:|-----|
-| ![Selected Unit/s Name](https://github.com/Pax1601/DCSOlympus/assets/91024799/8dc319e6-5c8a-4078-b746-dc5bc10f8618)   |   **Selected Unit/s name** <br> The type is also displayed. |
-| ![Flight Controls](https://github.com/Pax1601/DCSOlympus/assets/91024799/5e2f7f9e-0221-452d-81bb-8cfb5dd9e69a) | **Flight Controls** <br> Shows the instructed speed and altitude for the selected unit. You can toggle between ASL and AGL, as well as CAS and GS. This will grey out if multiple units are selected with differing instructed parameters. You can also see the upper and lower limits of the speed and altitude scales. |
-| ![Rules of Engagement (RoE)](https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e) | **Rules of Engagement (RoE)**                                             <br> Shows the ways in which the unit will attack other units. The RoE options are: Hold (Never fire), Return (Attack if attacked), Designated (default - Attack only unit designated by user), Free (Attack opposing coalition units at will). 
-| ![Reaction to Threat](https://github.com/Pax1601/DCSOlympus/assets/91024799/20794ba3-116f-485f-ab84-0c18e04f618f) | **Reaction to Threat**  <br> Shows the ways in which the unit will behave when threatened. The options are: None (No reaction to threat), Maneuver (Unit will not use countermeasures, and will only attempt to kinematically avoid the threat), Passive (Unit will not deviate, and will attempt to use countermeasures to defeat missiles. Unit may make last-ditch evasion attempts), Evade (default - Unit will use all methods available to it to attempt to evade missiles as soon as it detects them). |
-| ![Delete Unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/1efad12a-de6f-4f54-ad9f-ebfad0bb0738) | **Delete Unit** <br> Will open a drop-down with options for removing the selected Unit from the game. Delete here will disappear the unit. The remaining options will destroy the unit in an explosion(s) to create an effect. <BR> *Caution: You CAN do this to human players; they may not appreciate this.* |
-| ![Further settings](https://github.com/Pax1601/DCSOlympus/assets/91024799/3e881631-f3c7-40e5-83b6-0a9e920a9cb9) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/89d9cd2e-bb69-4a53-84f4-0ec7567eeaa5) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/570ecb95-9f8a-40f7-bdd6-6d58c26a13f9) | **Further settings** <br> Further settings allow you to set an A/A (air-to-air) TACAN, Radio frequency, and change the unit's callsign. If the unit is a tanker or AEW capable, you will see a slider for "Enable Tanker" or "Enable Airborne Early Warning". If this is set to on, then this unit will be available for human and AI AAR (air-to-air refueling) or AI AEW. More info on this later. |
+| ![Selected Unit/s Name](https://github.com/Pax1601/DCSOlympus/assets/91024799/8dc319e6-5c8a-4078-b746-dc5bc10f8618)   |   **Selected Unit/s name** <br /> The type is also displayed. |
+| ![Flight Controls](https://github.com/Pax1601/DCSOlympus/assets/91024799/5e2f7f9e-0221-452d-81bb-8cfb5dd9e69a) | **Flight Controls** <br /> Shows the instructed speed and altitude for the selected unit. You can toggle between <abbr title="Above Sea Level">ASL</abbr> and <abbr title="Above Ground Level">AGL</abbr>, as well as <abbr title="Calculated Air Speed">CAS</abbr> and <abbr title="Ground Speed">GS</abbr>. This will grey out if multiple units are selected with differing instructed parameters. You can also see the upper and lower limits of the speed and altitude scales. |
+| ![Rules of Engagement (RoE)](https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e) | **Rules of Engagement (RoE)**                                             <br /> Shows the ways in which the unit will attack other units. The RoE options are: <ul><li>Hold (Never fire)</li><li>Return fire (attack if attacked)</li><li>Designated (default - Attack only unit designated by user)</li><li>Free (Attack opposing coalition units at will)</li></ul>
+| ![Reaction to Threat](https://github.com/Pax1601/DCSOlympus/assets/91024799/20794ba3-116f-485f-ab84-0c18e04f618f) | **Reaction to Threat**  <br /> Shows the ways in which the unit will behave when threatened. The options are:<ul><li>None (No reaction to threat)</li><li>Maneuver (Unit will not use countermeasures, and will only attempt to kinematically avoid the threat)</li><li>Passive (Unit will not deviate, and will attempt to use countermeasures to defeat missiles. Unit may make last-ditch evasion attempts)</li><li>Evade (default - Unit will use all methods available to it to attempt to evade missiles as soon as it detects them)</li> |
+| ![Delete Unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/1efad12a-de6f-4f54-ad9f-ebfad0bb0738) | **Delete Unit** <br /> Will open a drop-down with options for removing the selected Unit from the game. Delete here will disappear the unit. The remaining options will destroy the unit in an explosion(s) to create an effect. <br /> *Caution: You CAN do this to human players; they may not appreciate this.* |
+| ![Further settings](https://github.com/Pax1601/DCSOlympus/assets/91024799/3e881631-f3c7-40e5-83b6-0a9e920a9cb9) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/89d9cd2e-bb69-4a53-84f4-0ec7567eeaa5) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/570ecb95-9f8a-40f7-bdd6-6d58c26a13f9) | **Further settings** <br /> Further settings allow you to set an A/A (air-to-air) TACAN, Radio frequency, and change the unit's callsign. If the unit is a tanker or AEW capable, you will see a slider for "Enable Tanker" or "Enable Airborne Early Warning". If this is set to on, then this unit will be available for human and AI AAR (air-to-air refueling) or AI AEW. More info on this later. |
 
 ## Selected Unit
 The selected unit will have a pale halo around it to show that it has been selected. You will see useful information around the icon, some of which will appear on non-selected units as well.
@@ -186,7 +185,7 @@ You can also right-click on an airfield and select "spawn" to open the spawn men
 ## Coalition
 This is a three-way toggle switch that will cycle between Red and Blue. Right click this to select Neutral. While in one of those states, the units you spawn will be in that coalition. By default, the unit options are the same regardless of what coalition you choose (you can select a MiG-31 to be blue).
 ## Type
-From left to right there is: **Fixed Wing, Rotary Wing, Air Defence, Land Unit, Effect** <br>Selecting one of these options will allow the choices from those domains. E.g., click Land Unit, and the drop-down menus will consist of land units. The Effects menu is for naval units, smoke, explosions, and drawing.
+From left to right there is: **Fixed Wing, Rotary Wing, Air Defence, Land Unit, Effect** <br />Selecting one of these options will allow the choices from those domains. E.g., click Land Unit, and the drop-down menus will consist of land units. The Effects menu is for naval units, smoke, explosions, and drawing.
 
 ![Spawn Menu](https://github.com/Pax1601/DCSOlympus/assets/91024799/ea6787f7-b6f1-4e23-a6a3-e68079ba5774)
 ## Aircraft Role/Label/Loadout
@@ -309,43 +308,40 @@ click will set the waypoints
 ![Pivot formation](https://github.com/Pax1601/DCSOlympus/assets/91024799/b432ad38-ea47-49e4-8888-ff7554074309)
 
 ## Following
-Following instructs the unit to move with another unit at a set distance and angle. 
+Following instructs the unit to move with another unit at a set distance and angle.
 This currently only works for air units.
 
-You can access the follow command by selecting the unit you want to perform the follow. 
-Then holding right ctrl and right clicking on the unit you wish to be followed. 
+You can access the follow command by selecting the unit you want to perform the follow.
+Then holding right ctrl and right clicking on the unit you wish to be followed.
 This will bring up the unit action menu. Select **Follow unit.**
 
 ![Unit action menu](https://github.com/Pax1601/DCSOlympus/assets/91024799/9b605a51-58e2-43d6-9e52-c66bf0e7a83b)
 
-You will then see the follow menu. You can select on the premade options or create a custom one. 
-The unit will do it's best to get in that position. Bare in mind the relative performance 
-of the aircraft, whether the follow aircraft can catch up etc. This may take longer to arrange than you think.
+You will then see the follow menu. You can select on the premade options or create a custom one.
+The unit will do it's best to get in that position. Bare in mind the relative performance of the aircraft, whether the follow aircraft can catch up etc. This may take longer to arrange than you think.
 
 ![Follow options](https://github.com/Pax1601/DCSOlympus/assets/91024799/46f06b34-e962-4658-bab9-8004601ed07c)
 
 ## Land
-The land command works two ways. A rotary wing aircraft can be told to attempt to land anywhere. 
-With interesting results. You can do this by selecting such a unit and long right clicking somewhere. 
+The land command works two ways. A rotary wing aircraft can be told to attempt to land anywhere.
+With interesting results. You can do this by selecting such a unit and long right clicking somewhere.
 You will see a menu pop up with one option being **land here**. 
 Click this and the unit will attempt to land at that location.
 
 ![land here](https://github.com/Pax1601/DCSOlympus/assets/91024799/86f9b17e-c9ed-40eb-9808-c798d720f372)
 
-All air units can be instructed to land at an airbase provided the airbase is either 
-friendly or neutral to them. <br> Select the unit and right click on an airfield to 
+All air units can be instructed to land at an airbase provided the airbase is either
+friendly or neutral to them. <br /> Select the unit and right click on an airfield to 
 bring up it's menu. Select **Land here**. The unit will commit to landing there as per 
 the DCS AI rules. Usually this means flying to the airfield, then away for a distance, 
 then making an approach.
 
 ![land here](https://github.com/Pax1601/DCSOlympus/assets/91024799/31296851-ce92-4cad-8971-623e9e34460a)
 
-
 ## Air to Air Refueling
 
 An important feature of Olympus is the AAR (Air-to-Air Refueling), and this has 
 been made easy.
-
 
 1. To refuel an aircraft, we first need a tanker. 
 You can spawn it using the default spawn menu. After spawning a tanker, 
