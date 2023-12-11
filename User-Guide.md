@@ -368,7 +368,7 @@ nozzle. The AI aircraft that wants to refuel will have the icon of a fuel pump.
 
 ![AAR Icons](https://github.com/Pax1601/DCSOlympus/assets/55553527/56b27c64-9f8d-4187-9bac-48dfa2cff6ba)
 
-### Know AAR Issues
+### Known AAR Issues
 
 The AAR is still not perfect and has issues due to DCS limitations.
 
@@ -471,3 +471,36 @@ A neutral unit can act as part of the red or blue coalition.
 - **Dynamic accuracy AAA:** Fires at the closest hostile aircraft but doesn't aim precisely.
 
 - **Center map:** Centers the target in the middle of the screen/Olympus client.
+
+### Aircraft
+
+Aircraft also have two engagement modes: one for Air-to-Air (A/A) and another for Air-to-Ground (A/G).
+
+#### Air-to-Air Engagement
+
+![air to air](https://github.com/Pax1601/DCSOlympus/assets/55553527/815acbdc-cace-463c-940a-104b8c59c42a)
+
+- **Attack unit:** Engages the unit using DCS engagement logic (e.g., Fox 3 from afar, Fox 2, and guns from close range).
+
+- **Follow unit:** Refer to the [Following](#following) section.
+
+- **Refuel:** Refer to the [AAR/RTB](#aarrtb) or [Air to Air Refueling](#air-to-air-refueling) section.
+
+- **Center map:** Refer to the previous chapter.
+
+#### Air-to-Ground Engagement
+
+If you target a unit on the ground, you'll get the same options as when attacking an aircraft. 
+You'll also get an additional option to Group Ground Units.
+
+However, if you decide to attack an area or point on the map, such as a static object, you get two options.
+
+![air to ground](https://github.com/Pax1601/DCSOlympus/assets/55553527/a6355dd6-34d2-4156-b9d6-a8b568fa9954)
+
+- **Precision bombing:** Bombs the point selected by the cursor using DCS bombing logic.
+
+- **Carpet bombing:** Carpet bombs the point or area selected by the cursor using DCS carpet bombing logic.
+
+There is currently an issue with carpet bombing. If the bombers are within the same flight, 
+only the first bomber will carpet/bomb the target. A workaround is to spawn the bombers in separate flights; 
+this will bypass the issue.
