@@ -106,9 +106,13 @@ This shows the overall theatre, an overview of units, and an orange box to repre
 ![Minimap](https://github.com/Pax1601/DCSOlympus/assets/91024799/a21d16e4-4ccd-4ccf-9638-0600c7d99d5e)
 
 ### Airfields:
-Every airfield in the area is shown with an airfield symbol, the color of the symbol shows you which side the field belongs to, grey for neutral, blue for blue, and red for red. This is live and will change if the field is overtaken in DCS.
+Every airfield in the area is shown with an airfield symbol, the colour of the symbol shows you which side the field belongs to, grey for Neutral, blue for Blue, and red for Red. This is live and will change if the field is overtaken in DCS.
 
-![Airfields](https://github.com/Pax1601/DCSOlympus/assets/91024799/21485789-7464-44ee-bc01-a90f17ffc721)
+![Airfield](https://github.com/Pax1601/DCSOlympus/assets/66554898/50dc52db-3f32-4d02-966c-57be0d957293)
+
+Right-clicking on an airfield will give you an airfield overview.  Hovering your mouse over a runway name (heading) and you will get the magnetic heading.  Hovering over the "ILS" marker will give you the ILS frequency.  You can also spawn units at an airfield by clicking "Spawn".
+
+![Airfield summary](https://github.com/Pax1601/DCSOlympus/assets/66554898/4ab6a0c7-3f58-4ba3-acda-19bcd559d730)
 
 ### Cursor Location Info:
 This shows the location information of the mouse cursor in a variety of formats.
@@ -118,19 +122,19 @@ This shows the location information of the mouse cursor in a variety of formats.
 ### Connection Status:
 This will show whether or not you have successfully connected to the server in question. This will work even if the server is paused, however, you cannot affect the game while it is paused. You will also see the Elapsed Time of the mission, which is how long the mission has been running. You can click this to swap to Mission Time.
 
-![Connected Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/e798e9d8-959a-4ffd-b720-b29e0003d9d1)
+![Connected - elapsed time](https://github.com/Pax1601/DCSOlympus/assets/91024799/e798e9d8-959a-4ffd-b720-b29e0003d9d1)
+![Connected - mission time](https://github.com/Pax1601/DCSOlympus/assets/66554898/ac58b0bc-7db9-4949-9483-eb26e4839a3f)
+
 ![No Connection Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c)
 
-## Selected unit Information
+## Selected Unit Information
 
 When we select a unit, we will see further information and options.
 
 ![Selected Unit Example](https://github.com/Pax1601/DCSOlympus/assets/91024799/ef2e70a2-d28b-4160-bfd5-0fb74d1460bc)
 
-
 ### Selected Units Window
 This window allows you to control the unit's parameters and settings.
-
 
 |     |     |
 |:---------------------------------------------------------------------------:|-----|
@@ -141,22 +145,21 @@ This window allows you to control the unit's parameters and settings.
 | ![Delete Unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/1efad12a-de6f-4f54-ad9f-ebfad0bb0738) | **Delete Unit** <br> Will open a drop-down with options for removing the selected Unit from the game. Delete here will disappear the unit. The remaining options will destroy the unit in an explosion(s) to create an effect. <BR> *Caution: You CAN do this to human players; they may not appreciate this.* |
 | ![Further settings](https://github.com/Pax1601/DCSOlympus/assets/91024799/3e881631-f3c7-40e5-83b6-0a9e920a9cb9) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/89d9cd2e-bb69-4a53-84f4-0ec7567eeaa5) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/570ecb95-9f8a-40f7-bdd6-6d58c26a13f9) | **Further settings** <br> Further settings allow you to set an A/A (air-to-air) TACAN, Radio frequency, and change the unit's callsign. If the unit is a tanker or AEW capable, you will see a slider for "Enable Tanker" or "Enable Airborne Early Warning". If this is set to on, then this unit will be available for human and AI AAR (air-to-air refueling) or AI AEW. More info on this later. |
 
-
 ## Selected Unit
 The selected unit will have a pale halo around it to show that it has been selected. You will see useful information around the icon, some of which will appear on non-selected units as well.
 The Unit name appears to the left of the icon, and the unit type is seen within the icon.
-The color scheme reflects the coalition of the unit.
+The colour scheme reflects the coalition of the unit.
 
 ![Selected Unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/5ad33107-a20b-4f49-8c7d-270fe8c265b9)
 
 - **Action Icon**: Shown in the top left, this is an icon to let you know at a glance what that unit is doing. The cycling icon seen here is the idle icon. This unit is orbiting awaiting instruction.
-- **Selection Halo**: A pale-colored circle around the icon to indicate selection.
+- **Selection Halo**: A pale-coloured circle around the icon to indicate selection.
 - **Velocity Vector**: The azimuth of the line shows what direction the unit is moving in, and the length of the icon grows with an increase in speed.
 - **Fuel Gauge**: A blue bar with a white background, which is a simple representation of the unit's fuel state. The more blue bar, the more fuel.
 - **Weapon Dots**: Shows the unit's weapon state. The dots from left to right show the presence of Fox 1s (e.g., AIM-7), Fox 2s (e.g., AIM-9), Fox 3s (e.g., AIM-120), Gun/other. A white dot means no weapon of that type, a filled dot means some weapons of that type.
 - **Ground Speed**: Shows the unit's ground speed.
 - **Flight Level**: Shows the unit's altitude above sea level in hundreds of feet.
-- **Detection Lines**: Shows what other units the selected unit detects. Shown as a colored dotted line emanating from the selected unit to the detected unit. This may be via RWR, IR, radar, and/or visually.
+- **Detection Lines**: Shows what other units the selected unit detects. Shown as a coloured dotted line emanating from the selected unit to the detected unit. This may be via RWR, IR, radar, and/or visually.
 
 # Using the Map
 Interacting with the map can be done in the following ways:
