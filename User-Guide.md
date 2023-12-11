@@ -46,32 +46,24 @@ The user interface is key to this experience, and we have done our best to make 
 # Basics
 
 ## Installing Olympus
-| For a user  | For a server                            |
-|-------------|-------------------------------------------|
-| <ul> <li> Download the latest release from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases) </li> <li> Run the installer on your PC </li> <li> Configure the options via the installer   | <ul> <li> Download the latest release from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases) </li> <li> Run the installer on the server PC <br></li> <li> Configure the options via the installer </li> <li> Ensure you have port forwarded the selected ports for TCP & UDP (3000 and 3001 by default) <li> Optionally, run the configurator to change ports or passwords, *any changes will require a restart of Olympus and any mission running on the DCS server* </li>
+| For a standalone user |
+|---|
+| <ul> <li> Download the latest release from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases) </li> <li> Run the installer on your PC </li> <li> Configure the options via the installer |
+| <div style="float:left; margin-right:1em;">![DCS Olympus Icon](https://github.com/Pax1601/DCSOlympus/assets/91024799/4c8496ce-f97f-4746-8e9b-b1fb8566f32b)</div> Once you have installed Olympus, it will run whenever you are playing a DCS local mission or hosting a multiplayer server. To control the action, open the Olympus client via the icon on your desktop or start menu.
 
+| For a dedicated server |
+|---|
+| <ul> <li> Download the latest release from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases) </li> <li> Run the installer on the server PC</li> <li> Configure the options via the installer </li> <li> Ensure you have port forwarded the selected ports for TCP & UDP (3000 and 3001 by default)</li><li> Optionally, run the configurator to change ports or passwords, *any changes will require a restart of Olympus and any mission running on the DCS server* </li> |
+|Olympus will run whenever the DCS server client is running a mission, and the Olympus server app is started.  To control the action, or open a browser from any PC and input into the URL bar the server IP followed by the client port (default: 3000).|
 
-## Running Olympus
-
-Once you have installed Olympus, it will run whenever you are playing a DCS local mission or hosting a multiplayer server.
-
-- To control the action, open the Olympus client via the icon on your desktop or start menu.
-
-For a server, Olympus will run whenever the DCS server client is running a mission, and the Olympus server app is started.
-
-- To control the action, or open a browser from any PC and input into the URL bar the server IP followed by the client port (default: 3000).
-
-![DCS Olympus Icon](https://github.com/Pax1601/DCSOlympus/assets/91024799/4c8496ce-f97f-4746-8e9b-b1fb8566f32b)
-
-This will open the client/connect to the server and load the login page.
 
 ### Logging into Olympus
 
-For both local and server instances, the default password is "password." If you plan to run Olympus on a server, you should ensure you change the passwords via the `olympus.json` file in the install folder, then restart the Olympus client and DCS mission.
+For both local and server instances, the password is the one you set during the installation. If you forget a password or need to change them for security purposes, use ```configurator.exe``` in ```DCS.openbeta/Mods/Services/Olympus```, then restart the Olympus client and DCS mission.
 
 The username field allows the logs to show which user is performing which commands; there is no entry control.
 
-You may notice there are `redCommander` and `blueCommander` passwords in the `olympus.json` also. This is for missions where you would like to pit human Olympus players against one another. More details on this in the PvP mode section.
+You may notice there are `redCommander` and `blueCommander` passwords in the configurator. This is for missions where you would like to pit human Olympus players against one another, or have players not see everything on the other coalition. More details on this are in the "PvP Mode" section.
 
 # User Interface
 
@@ -83,18 +75,25 @@ We have done our best to make the user interface (UI) as easy to understand as p
 
 ### Map Options
 
-- **Map Tiles:** Found in the top left. Allows you to change how the map tiles look, like switching between satellite and map mode in Google Maps. Different map sources have different looks and max zoom levels, so see what works best for you.
+- **Map Tiles:** Found in the top left. Allows you to change how the map tiles look, like switching between satellite and map mode in Google Maps. Different map sources have different looks and detail based on the zoom level, so see what works best for you.
 
 ![Map Tiles](https://github.com/Pax1601/DCSOlympus/assets/91024799/ddf28cf1-e09a-4998-a112-decd99a93cfb)
 
 - **Map Options:** Allows you to select what information you want displayed on the map.
 
-![Map Options](https://github.com/Pax1601/DCSOlympus/assets/91024799/09f83f57-9d91-4850-8972-1dd782a71516)
+![Map Options](https://github.com/Pax1601/DCSOlympus/assets/66554898/36e5a729-1998-4259-a21e-1304a6ace2bb)
 
 ### Show/hide options:
- Allows you to select what is displayed on the map. You can toggle human unit, DCS controlled units (as opposed to human or Olympus controlled), fixed-wing air units, rotary-wing air units, air defense units, naval units, ground units, airfield icons, and the 3 coalitions via these options.
+ Allows you to select what is displayed on the map. You can toggle visibility of human units, Olympus-controlled units, DCS-controlled units (i.e. the mission editor and its triggers - note that taking control of these will break any link to the mission's logic), fixed-wing air units, rotary-wing air units, air defense units, naval units, ground units, airfield icons, and the three coalitions via these options.
 
 ![Show/Hide Options](https://github.com/Pax1601/DCSOlympus/assets/55553527/aad714b6-7413-490c-8ef5-4385dced14ac)
+
+### The "Robot lock"
+![Robot lock](https://github.com/Pax1601/DCSOlympus/assets/66554898/41f80594-527e-4e57-bd4a-7affeb0d1356)
+
+This lock protects DCS-controlled units.  These are the ones created and controlled by the mission editor.  If any commands are given to a robot, it will become an Olympus-controlled unit and any triggers and scripts that rely on the mission having control of that unit will be broken.  The mission may fail because of this - or even crash.  In order to stop accidental breakage, this lock is in place.
+
+If you want to take control of a robot, unlock this control and give your command to the robot.  It's best to place the lock back on so you don't accidentally delete your aircraft carrier!
 
 ### Game Master Options:
 This shows the status and options for Olympus game master and coalition commander modes. These are intended for two or more people to compete using DCS Olympus and limit each side's visibility and ability to spawn certain units. More info in the PvP section.
