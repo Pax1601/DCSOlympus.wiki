@@ -124,7 +124,7 @@ This will show whether or not you have successfully connected to the server in q
 
 ![Connected - elapsed time](https://github.com/Pax1601/DCSOlympus/assets/91024799/e798e9d8-959a-4ffd-b720-b29e0003d9d1)
 
-![Connected - mission time](https://github.com/Pax1601/DCSOlympus/assets/66554898/e25ffc9f-fc0e-4dfc-a03c-70c216d4c636)
+![Connected - mission time](https://github.com/Pax1601/DCSOlympus/assets/66554898/5aa6bf87-45d4-4056-8d56-c48bbb4bc214)
 
 ![No Connection Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c)
 
