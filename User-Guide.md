@@ -124,7 +124,7 @@ This will show whether or not you have successfully connected to the server in q
 
 | State | Example |
 |---|---|
-| Connected with elapse timed showing | [Connected - elapsed time](https://github.com/Pax1601/DCSOlympus/assets/91024799-e798e9d8-959a-4ffd-b720-b29e0003d9d1) |
+| Connected with elapse timed showing | ![Connected - elapsed time](https://github.com/Pax1601/DCSOlympus/assets/66554898/6b88ecc9-1e0b-439c-b58c-c327e4b4dd47) |
 | Connected with location time showing | ![Connected - mission time](https://github.com/Pax1601/DCSOlympus/assets/66554898/b26952c1-2994-42fe-82a7-cf7df1063b5c) |
 | Not connected | ![No Connection Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c) |
 
