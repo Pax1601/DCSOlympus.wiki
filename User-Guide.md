@@ -84,12 +84,12 @@ We have done our best to make the user interface (UI) as easy to understand as p
 ![Map Options](https://github.com/Pax1601/DCSOlympus/assets/66554898/36e5a729-1998-4259-a21e-1304a6ace2bb)
 
 ### Show/hide options:
- Allows you to select what is displayed on the map. You can toggle visibility of human units, Olympus-controlled units, DCS-controlled units (i.e. the mission editor and its triggers - note that taking control of these will break any link to the mission's logic), fixed-wing air units, rotary-wing air units, air defense units, naval units, ground units, airfield icons, and the three coalitions via these options.
+ Allows you to select what is displayed on the map. You can toggle visibility of human units, Olympus-controlled units, DCS-controlled units (i.e. the mission editor and its triggers - note that taking control of these will break any link to the mission's logic), fixed-wing air units, rotary-wing air units, air defence units, naval units, ground units, airfield icons, and the three coalitions via these options.
 
 ![Show/Hide Options](https://github.com/Pax1601/DCSOlympus/assets/55553527/aad714b6-7413-490c-8ef5-4385dced14ac)
 
 ### The "Robot lock"
-![Robot lock](https://github.com/Pax1601/DCSOlympus/assets/66554898/41f80594-527e-4e57-bd4a-7affeb0d1356)
+![Robot lock](https://github.com/Pax1601/DCSOlympus/assets/66554898/9af02ae4-7686-4781-8824-5fd159ad1641)
 
 This lock protects DCS-controlled units.  These are the ones created and controlled by the mission editor.  If any commands are given to a robot, it will become an Olympus-controlled unit and any triggers and scripts that rely on the mission having control of that unit will be broken.  The mission may fail because of this - or even crash.  In order to stop accidental breakage, this lock is in place.
 
