@@ -443,7 +443,7 @@ and the rest will follow it.
 
 - **Simulate fire fight:** Uses Olympus logic to simulate a firefight, where the unit shoots small arms fire within the two brackets.
 
-![Simulate Fire Fight](![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/b4842456-ed10-40de-b552-bcf1d3635f22))
+![Simulate Fire Fight](https://github.com/Pax1601/DCSOlympus/assets/55553527/5d0c7ead-ab1d-460e-9fa4-b127436e8fdf)
 
 For the **Simulate fire fight**, additional options can be selected.
 
