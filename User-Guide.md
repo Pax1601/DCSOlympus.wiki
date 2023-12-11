@@ -514,3 +514,56 @@ Active units function as normal, meaning they can perform tasks and detect what 
 You can toggle the active state of a unit in the unit control page.
 
 ![active unit](https://github.com/Pax1601/DCSOlympus/assets/55553527/f7cb4614-e6fd-424a-86be-740193a7198b)
+
+# RTS Mode
+
+You can sign into Olympus in one of three roles:
+
+- Game Master
+- Blue Commander
+- Red Commander
+
+The Game Master can set up the rules of the RTS mode and can see and control all units, regardless of coalition.
+
+Both Blue and Red Commanders can only control their respective units and can only see hostile units if their units detect them.
+
+The RTS Mode is still not fully fleshed out and developed and will face major changes at a later date; smaller functions still 
+need to be written and updated.
+
+## Game Master Rules
+
+As the Game Master, you have the ability to set rules. These rules can be found under "Game Master Settings."
+
+![Game master setting](https://github.com/Pax1601/DCSOlympus/assets/55553527/6b32badd-8355-42d3-8e5d-d2b02de33abf)
+
+Once you open the settings, this window will appear.
+
+![Inside of game master settings](https://github.com/Pax1601/DCSOlympus/assets/55553527/4149fcbf-59f7-448b-8622-78a061f27a6b)
+
+- **Restrict spawns:** The name may be misleading; this box has to be enabled for the latter settings to be applied.
+
+- **Restrict units to coalition:** Disables the ability to spawn Redfor units for the Blue Coalition and vice versa.
+
+- **Setup time:** The time during which coalition commanders can prepare the units in the air and on the ground until the spawn 
+is restricted. For example, you can only spawn aircraft at airbases.
+
+- **Available eras:** Only allows spawning units of a specific era.
+  - Early Cold War
+  - Mid Cold War
+  - Late Cold War
+  - Modern
+  - WW2
+
+- **Color Spawn point:** Currency for spawning units for each coalition.
+
+The spawn point can be customized in the Database Manager and should be changed.
+
+Once you press apply, the changes should then be applied.
+
+As the blue or red commander you'd be able to see this
+
+![blue coalition cost](https://github.com/Pax1601/DCSOlympus/assets/55553527/1b16f1b8-3dff-45c8-b076-0379ff88414f)
+
+And as you spawn units, you also be able to see the cost.
+
+![blue unit cost](https://github.com/Pax1601/DCSOlympus/assets/55553527/3db5db72-a987-4262-badb-2177bbfbff2b)
