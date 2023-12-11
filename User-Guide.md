@@ -115,7 +115,8 @@ Right-clicking on an airfield will give you an airfield overview.  Hovering your
 ![Airfield summary](https://github.com/Pax1601/DCSOlympus/assets/66554898/4ab6a0c7-3f58-4ba3-acda-19bcd559d730)
 
 ### Cursor Location Info:
-This shows the location information of the mouse cursor in a variety of formats.  Clicking
+This shows the location information of the mouse cursor in a variety of formats.  Clicking the location formats will cycle them.
+
 | Full display | Lat-long | MGRS | Decimal |
 |---|---|---|---|
 | ![Cursor Location Info](https://github.com/Pax1601/DCSOlympus/assets/91024799/6931b4a8-9b2f-4a17-a69b-029e28e7bc7b) | ![Lat-long](https://github.com/Pax1601/DCSOlympus/assets/66554898/710f39c2-9f67-45c7-b9e2-39a69d96fcdf) | ![MGRS](https://github.com/Pax1601/DCSOlympus/assets/66554898/1160c85a-a028-47f3-a07e-0f07c4bd4c97)<br /> |  ![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/1f02a75e-9ffa-4ed5-a099-4ee4b59af4c6) |
