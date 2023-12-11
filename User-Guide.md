@@ -122,11 +122,11 @@ This shows the location information of the mouse cursor in a variety of formats.
 ### Connection Status:
 This will show whether or not you have successfully connected to the server in question. This will work even if the server is paused, however, you cannot affect the game while it is paused. You will also see the Elapsed Time of the mission, which is how long the mission has been running. You can click this to swap to Mission Time.
 
-![Connected - elapsed time](https://github.com/Pax1601/DCSOlympus/assets/91024799/e798e9d8-959a-4ffd-b720-b29e0003d9d1)
-
-![Connected - mission time](https://github.com/Pax1601/DCSOlympus/assets/66554898/5aa6bf87-45d4-4056-8d56-c48bbb4bc214)
-
-![No Connection Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c)
+| State | Example |
+|---|---|
+| Connected with elapse timed showing | [Connected - elapsed time](https://github.com/Pax1601/DCSOlympus/assets/91024799-e798e9d8-959a-4ffd-b720-b29e0003d9d1) |
+| Connected with location time showing | ![Connected - mission time](https://github.com/Pax1601/DCSOlympus/assets/66554898/b26952c1-2994-42fe-82a7-cf7df1063b5c) |
+| Not connected | ![No Connection Status](https://github.com/Pax1601/DCSOlympus/assets/91024799/f82669ad-ed86-4385-812c-ca9296a4983c) |
 
 ## Selected Unit Information
 
