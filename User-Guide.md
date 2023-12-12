@@ -69,6 +69,8 @@ You may notice there are `redCommander` and `blueCommander` passwords in the con
 
 We have done our best to make the user interface (UI) as easy to understand as possible. Let's take a look at the overview.
 
+Olympus is also most optimized for the web browser Chrome.
+
 ## Overview
 
 ![Olympus Overview](https://github.com/Pax1601/DCSOlympus/assets/55553527/0bc2a99a-3e8d-4a8e-b2c1-6589a0d1ed16)
