@@ -9,7 +9,6 @@
 
 ## Development guides
 * [Front end (client)](https://pax1601.github.io/DCSOlympus/client/index.html)
-* Backend (DCS module): coming soon
 
 ## Join in the discussion
 
