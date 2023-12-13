@@ -85,7 +85,7 @@ Olympus is also most optimized for the web browser Chrome.
 
 ![Map Tiles](https://github.com/Pax1601/DCSOlympus/assets/91024799/ddf28cf1-e09a-4998-a112-decd99a93cfb)
 
-- **Map Options:** Allows you to select what information you want displayed on the map.
+- **Map Options:** Allows you to select what information you want displayed on the map. Notice there are key commands listed for some lines in parentheses.
 
 ![Map Options](https://github.com/Pax1601/DCSOlympus/assets/66554898/36e5a729-1998-4259-a21e-1304a6ace2bb)
 
@@ -97,7 +97,7 @@ Olympus is also most optimized for the web browser Chrome.
 ### The "Robot lock"
 ![Robot lock](https://github.com/Pax1601/DCSOlympus/assets/66554898/9af02ae4-7686-4781-8824-5fd159ad1641)
 
-This lock protects DCS-controlled units.  These are the ones created and controlled by the mission editor.  If any commands are given to a robot, it will become an Olympus-controlled unit and any triggers and scripts that rely on the mission having control of that unit will be broken.  The mission may fail because of this - or even crash.  In order to stop accidental breakage, this lock is in place.
+This lock protects DCS-controlled units, which we refer to as "robots".  These are the ones created and controlled by the mission editor.  If any commands are given to a robot, it will become an Olympus-controlled unit and any triggers and scripts that rely on the mission having control of that unit will be broken.  The mission may fail because of this - or even crash.  In order to stop accidental breakage, this lock is in place.
 
 If you want to take control of a robot, unlock this control and give your command to the robot.  It's best to place the lock back on so you don't accidentally delete your aircraft carrier!
 
@@ -116,7 +116,7 @@ Every airfield in the area is shown with an airfield symbol, the colour of the s
 
 ![Airfield](https://github.com/Pax1601/DCSOlympus/assets/66554898/50dc52db-3f32-4d02-966c-57be0d957293)
 
-Right-clicking on an airfield will give you an airfield overview.  Hovering your mouse over a runway name (heading) and you will get the magnetic heading.  Hovering over the "ILS" marker will give you the ILS frequency.  You can also spawn units at an airfield by clicking "Spawn".
+Right-clicking on an airfield will give you an airfield overview.  Hovering your mouse over a runway name (heading) and you will get the magnetic heading.  Hovering over the "ILS" marker will give you the ILS frequency.  You can also spawn AI hot from parking units at an airfield by clicking "Spawn".
 
 ![Airfield summary](https://github.com/Pax1601/DCSOlympus/assets/66554898/4ab6a0c7-3f58-4ba3-acda-19bcd559d730)
 
@@ -149,8 +149,8 @@ This window allows you to control the unit's parameters and settings.
 |     |     |
 |:---------------------------------------------------------------------------:|-----|
 | ![Selected Unit/s Name](https://github.com/Pax1601/DCSOlympus/assets/91024799/8dc319e6-5c8a-4078-b746-dc5bc10f8618)   |   **Selected Unit/s name** <br /> The type is also displayed. |
-| ![Flight Controls](https://github.com/Pax1601/DCSOlympus/assets/91024799/5e2f7f9e-0221-452d-81bb-8cfb5dd9e69a) | **Flight Controls** <br /> Shows the instructed speed and altitude for the selected unit. You can toggle between <abbr title="Above Sea Level">ASL</abbr> and <abbr title="Above Ground Level">AGL</abbr>, as well as <abbr title="Calculated Air Speed">CAS</abbr> and <abbr title="Ground Speed">GS</abbr>. This will grey out if multiple units are selected with differing instructed parameters. You can also see the upper and lower limits of the speed and altitude scales. |
-| ![Rules of Engagement (RoE)](https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e) | **Rules of Engagement (RoE)**                                             <br /> Shows the ways in which the unit will attack other units. The RoE options are: <ul><li>Hold (Never fire)</li><li>Return fire (attack if attacked)</li><li>Designated (default - Attack only unit designated by user)</li><li>Free (Attack opposing coalition units at will)</li></ul>
+| ![Flight Controls](https://github.com/Pax1601/DCSOlympus/assets/91024799/5e2f7f9e-0221-452d-81bb-8cfb5dd9e69a) | **Flight Controls** <br /> Shows the instructed speed and altitude for the selected unit. You can toggle between <abbr title="Above Sea Level">ASL</abbr> and <abbr title="Above Ground Level">AGL</abbr>, as well as <abbr title="Calibrated Air Speed">CAS</abbr> and <abbr title="Ground Speed">GS</abbr>. This will grey out if multiple units are selected with differing instructed parameters. You can also see the upper and lower limits of the speed and altitude scales. |
+| ![Rules of Engagement (RoE)](https://github.com/Pax1601/DCSOlympus/assets/91024799/80151289-5846-4deb-a028-c7ccbaf41d1e) | **Rules of Engagement (RoE)**                                             <br /> Shows the ways in which the unit will attack other units. The RoE options are: <ul><li>Hold (Never fire)</li><li>Return fire (attack if attacked)* </li><li>Designated (default - Attack only unit designated by user)*</li><li>Free (Attack opposing coalition units at will)</li>*unavailable for units other than aircraft.</ul>
 | ![Reaction to Threat](https://github.com/Pax1601/DCSOlympus/assets/91024799/20794ba3-116f-485f-ab84-0c18e04f618f) | **Reaction to Threat**  <br /> Shows the ways in which the unit will behave when threatened. The options are:<ul><li>None (No reaction to threat)</li><li>Maneuver (Unit will not use countermeasures, and will only attempt to kinematically avoid the threat)</li><li>Passive (Unit will not deviate, and will attempt to use countermeasures to defeat missiles. Unit may make last-ditch evasion attempts)</li><li>Evade (default - Unit will use all methods available to it to attempt to evade missiles as soon as it detects them)</li> |
 | ![Delete Unit](https://github.com/Pax1601/DCSOlympus/assets/91024799/1efad12a-de6f-4f54-ad9f-ebfad0bb0738) | **Delete Unit** <br /> Will open a drop-down with options for removing the selected Unit from the game. Delete here will disappear the unit. The remaining options will destroy the unit in an explosion(s) to create an effect. <br /> *Caution: You CAN do this to human players; they may not appreciate this.* |
 | ![Further settings](https://github.com/Pax1601/DCSOlympus/assets/91024799/3e881631-f3c7-40e5-83b6-0a9e920a9cb9) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/89d9cd2e-bb69-4a53-84f4-0ec7567eeaa5) ![Image](https://github.com/Pax1601/DCSOlympus/assets/91024799/570ecb95-9f8a-40f7-bdd6-6d58c26a13f9) | **Further settings** <br /> Further settings allow you to set an A/A (air-to-air) TACAN, Radio frequency, and change the unit's callsign. If the unit is a tanker or AEW capable, you will see a slider for "Enable Tanker" or "Enable Airborne Early Warning". If this is set to on, then this unit will be available for human and AI AAR (air-to-air refueling) or AI AEW. More info on this later. |
