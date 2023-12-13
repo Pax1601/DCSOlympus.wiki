@@ -289,7 +289,7 @@ With this on the unit will proceed to the nearest road and follow a route via ro
 then exit the road if necessary to reach the waypoint given.
 
 This function might cause issues in-game and might not work all the time.
-The issues can include lag that can cause the server to crash.
+The issues can include lag that can cause the server to crash. We believe this is due to the AI follow road task being so intensive. We recommend not performing this with large amounts of unit (15+) and/or over long distances.
 
 ![Follow roads](https://github.com/Pax1601/DCSOlympus/assets/91024799/4d451440-197a-4088-99a8-7b23614dfb45)
 
@@ -350,8 +350,7 @@ An important feature of Olympus is the AAR (Air-to-Air Refueling), and this has
 been made easy.
 
 1. To refuel an aircraft, we first need a tanker. 
-You can spawn it using the default spawn menu. After spawning a tanker, 
-enable "Enable Tanker."
+You can spawn it using the default spawn menu. After spawning a tanker, select it and toggle "Enable Tanker" to on.
 
 ![Unit Menu](https://github.com/Pax1601/DCSOlympus/assets/55553527/bc0626dd-f016-4fb5-9678-6fd6632edceb)
 
@@ -383,14 +382,13 @@ When giving the tanker new tasks such as:
 
 While refueling, the tanker will momentarily reset its task. 
 This will cause it to reject any AI or player attempting to refuel at that 
-moment. 
-Additionally, this means that the Inbound F-10 command needs to be executed 
-again. 
+moment. This means that the "inbound" F-10 command needs to be executed 
+again by any players in the process. 
 Alternatively, you would also have to instruct the tanker to resume its role 
 as a tanker in Olympus.
 
-When talking to the tanker via the F-10 commands, it can cause that the tanker
-becomes unresponsive for a short period. 
+When players are talking to the tanker via the F-10 commands, giving olympus commands to the tanker can cause that tanker to
+become unresponsive for a short period. 
 
 # Firing and Combat
 
@@ -398,6 +396,7 @@ becomes unresponsive for a short period.
 
 Ground units have preset ranges defined, these ranges can be found in 
 the Database Manager and serve different purposes.
+More on the database manager later.
 
 ![Combat Rings](https://github.com/Pax1601/DCSOlympus/assets/55553527/b3d32354-899d-4b0c-b4e8-f07365fa00c1)
 
@@ -430,10 +429,8 @@ we'll take a look at the ground units and aircraft attack modes.
 
 ### Ground Units
 
-When a ground unit is selected, you can drag the cursor to a location or point you'd like to 
-target and then click the "Right-Mouse Button."
-
-You'll then be able to see the three options when not selecting a unit target:
+When a ground unit is selected, you can long press the right-mouse button over location or point you'd like to 
+target and then you'll then be able to see the three options. This must bare ground and not another unit.
 
 
 #### Targeting a point or area
@@ -441,11 +438,11 @@ You'll then be able to see the three options when not selecting a unit target:
 ![Targeting Area](https://github.com/Pax1601/DCSOlympus/assets/55553527/cb5e6cc2-cf3c-47e1-8a8f-f7f5a3f2d02c)
 
 - **Group ground units:** Groups the units in Olympus. When grouped, you can give a command to only one unit, 
-and the rest will follow it.
+and the all grouped units will follow it.
 
-- **Fire at area:** Fires at an area or, rather, fires at a point using the DCS logic to hit the designated point.
+- **Fire at area:** Fires at a point using the DCS logic to hit the designated point. Laser accurate.
 
-- **Simulate fire fight:** Uses Olympus logic to simulate a firefight, where the unit shoots small arms fire within the two brackets.
+- **Simulate fire fight:** Uses Olympus logic to simulate a firefight, where the unit shoots small arms fire within the two displayed brackets.
 
 ![Simulate Fire Fight](https://github.com/Pax1601/DCSOlympus/assets/55553527/5d0c7ead-ab1d-460e-9fa4-b127436e8fdf)
 
@@ -458,7 +455,7 @@ many times the unit fires within a given time period.
 
 #### Targeting a unit 
 
-When targeting another unit, additional options become available.
+With a unit selected, and control+right clicking on another unit, additional options become available. You can also access these options by control+right clicking on the unit itself.
 
 ![Target Options](https://github.com/Pax1601/DCSOlympus/assets/55553527/c0e5f97f-fa6a-46c3-bcf3-4ae28a9dfc08)
 
@@ -501,7 +498,7 @@ However, if you decide to attack an area or point on the map, such as a static o
 
 ![air to ground](https://github.com/Pax1601/DCSOlympus/assets/55553527/a6355dd6-34d2-4156-b9d6-a8b568fa9954)
 
-- **Precision bombing:** Bombs the point selected by the cursor using DCS bombing logic.
+- **Precision bombing:** Bombs the point selected by the cursor using DCS bombing logic. Usually one bomb.
 
 - **Carpet bombing:** Carpet bombs the point or area selected by the cursor using DCS carpet bombing logic.
 
@@ -529,7 +526,7 @@ You can sign into Olympus in one of three roles:
 
 The Game Master can set up the rules of the RTS mode and can see and control all units, regardless of coalition.
 
-Both Blue and Red Commanders can only control their respective units and can only see hostile units if their units detect them.
+Both Blue and Red Commanders can only control their respective units and can only see hostile units if their own units detect them.
 
 The RTS Mode is still not fully fleshed out and developed and will face major changes at a later date; smaller functions still 
 need to be written and updated.
