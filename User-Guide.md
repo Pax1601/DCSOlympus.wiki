@@ -399,12 +399,14 @@ becomes unresponsive for a short period.
 Ground units have preset ranges defined, these ranges can be found in 
 the Database Manager and serve different purposes.
 
-**Acquisition range:**
+![Combat Rings](https://github.com/Pax1601/DCSOlympus/assets/55553527/b3d32354-899d-4b0c-b4e8-f07365fa00c1)
+
+**Acquisition range: Outer Black Circle**
 
 The range within which the unit detects hostiles.
 
 
-**Engagement range:**
+**Engagement range: Inner White Circle**
 
 The range within which the unit utilizes our simple Olympus targeting logic.
 Uses DCS fire at point. 
