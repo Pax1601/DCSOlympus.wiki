@@ -8,7 +8,8 @@
 * Server owner guide: coming soon
 
 ## Development guides
-* [Front end (client)](https://pax1601.github.io/DCSOlympus/client/index.html)
+* [Frontend (client)](https://pax1601.github.io/DCSOlympus/client/index.html)
+* [Backend (server)](https://pax1601.github.io/DCSOlympus/backend/html/index.html)
 
 ## Join in the discussion
 
