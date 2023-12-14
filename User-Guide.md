@@ -694,3 +694,38 @@ only when using the small scatter option.
 The naval aspect is the least modified in Olympus as of the release. Currently, the options are similar to those for ground units, but barrel height and muzzle velocity do not apply here.
 
 ![Navy Units Database](https://github.com/Pax1601/DCSOlympus/assets/55553527/3711ef3f-086e-44f8-a8b2-3d96888b77cc)
+
+## Adding Mods to the Database
+
+We enable users to add mods to all unit categories in Olympus.
+
+The process for adding these mods will vary.
+
+For all mods, they must already be installed on the server, or on your machine if you're running Olympus locally.
+
+### Adding Ground/Navy Unit Mods
+
+Adding Ground and/or Navy Units is relatively straightforward.
+
+In this example, we will add the mod for the WW2 Zuikaku Japanese Aircraft Carrier to the Navy Unit Database.
+
+1. Find the reference ID/Name for the Mod. The easiest way is to go into the DCS Mission Editor and locate the unit there.
+
+![Mission Editor Zuikaku](https://github.com/Pax1601/DCSOlympus/assets/55553527/ac6b4f7c-9353-41a2-930a-9b37a0711a9a)
+
+2. Navigate to the corresponding Database, enter the ID/Name in the 'Add' field, and click "Add."
+
+![Unit List Zuikaku](https://github.com/Pax1601/DCSOlympus/assets/55553527/b590e769-6383-4e37-8651-bbfb90f31807)
+
+3. Once the unit is added, fill in all the required information. For the type, refer to the [Unit List](#roles).
+
+![Unit Properties Zuikaku](https://github.com/Pax1601/DCSOlympus/assets/55553527/4dfb4605-b2f3-4943-bd4b-486421e9b865)
+
+4. After entering the information, click "Save" and refresh your browser.
+
+![Save Button](https://github.com/Pax1601/DCSOlympus/assets/55553527/1234138a-585c-4052-add5-02f70315a15a)
+
+5. Attempt to spawn the unit in the game. If the previous steps were correctly followed, 
+you should be able to find and spawn the unit successfully.
+
+![Create Zuikaku](https://github.com/Pax1601/DCSOlympus/assets/55553527/18c58c20-ba7e-4810-bc4b-dd7f31b119af)
