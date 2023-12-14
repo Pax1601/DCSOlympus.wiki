@@ -416,7 +416,7 @@ Uses DCS fire at point.
 The range within which the unit engages hostiles using a improved and 
 loger range DCS targeting system (Medium Probability of Kill).
 
-**Targeting range**
+**Targeting range:**
 
 The range within which the unit utilizes the normal DCS engagement logic,
 only when using the small scatter option. 
@@ -568,3 +568,129 @@ As the blue or red commander you'd be able to see this
 And as you spawn units, you also be able to see the cost.
 
 ![blue unit cost](https://github.com/Pax1601/DCSOlympus/assets/55553527/3db5db72-a987-4262-badb-2177bbfbff2b)
+
+# DatabaseManager
+
+The DatabaseManager is a part of Olympus that manages the units and their data and information, such as loadouts.
+
+The DatabaseManager can be found under Main Menu.
+
+![Main Menu](https://github.com/Pax1601/DCSOlympus/assets/55553527/75823f57-f6c4-4ce0-94c6-49b8981db52e)
+
+The DatabaseManager consists of 4 databases:
+
+- Aircraft Database
+- Helicopter Database
+- Ground Unit Database
+- Navy Unit Database
+
+Units are not saved in a Database directly, but in separate JSON files. These JSON files can be found at the following URLs:
+
+- **https://SERVER_IP:3000/databases/units/AircraftDatabase.json** For aircraft
+- **https://SERVER_IP:3000/databases/units/HelicopterDatabase.json** For helicopter
+- **https://SERVER_IP:3000/databases/units/GroundUnitDatabase.json** For ground units
+- **https://SERVER_IP:3000/databases/units/NavyUnitDatabase.json** For navy units
+
+Let's take a look at how the DatabaseManager functions for different types and how to add new units.
+
+## Aircraft and Helicopter Database
+
+The aircraft and helicopter databases function the same way, as both have the same option and both are unit types with loadouts.
+
+The loadouts are retrieved using a Python file that takes them straight from their manifest/location that their defined.
+
+![Aircraft Database](https://github.com/Pax1601/DCSOlympus/assets/55553527/89744d91-1d31-49cc-b99e-741ca5d583fc)
+
+- **Unit List:** A list of all the units currently in the database.
+
+- **Check Box:** The checkbox next to the name in the Units Lists enables or disables units to be used in Olympus
+
+- **Name:** The name used to reference units between Olympus and DCS.
+
+- **Label:** The label displayed in Olympus; this can be changed as desired.
+
+- **Short label:** The label displayed on the icon once the unit is spawned.
+
+- **Coalition:** The unit's coalition. This is used for the RTS Rule, allowing only the blue or red commander to spawn their
+respective units.
+
+- **Era:** The era when the unit is used. This is also used for the RTS Rule, where the blue and red commanders can only spawn units
+from certain eras.
+
+- **Filename:** The icon of the unit used in the spawn menu. The images are saved under 
+**DCS.openbeta\Mods\Services\Olympus\client\public\images\units**.
+
+- **Cost:**  The cost of the unit, also used for the RTS Rule.
+
+- **Can target point:**  Allows the units to precision bomb a point or area.
+
+- **Description:** The description of the unit; this will also be displayed in the spawn menu.
+
+- **Tags:** Tags for the unit; these will also be displayed in the spawn menu.
+
+- **Loadouts:** The place where the loadouts are defined.
+
+When you click on a loadout, the **Loadout properties** will appear.
+
+### Loadout properties
+
+- **Name:** The name of the loadout displayed in Olympus.
+
+- **Code:** A reference to the DCS payloads.
+
+- **Roles:** The role for the current loadout.
+
+- **Name** and **Quantity**: "Name" corresponds to the payload, and "Quantity" to how many of that type you carry.
+
+## Ground Unit Database
+
+The Ground Unit Database lacks the loadout options found in the Aircraft and Helicopter Databases, but it includes other features.
+
+![Ground Unit Database](https://github.com/Pax1601/DCSOlympus/assets/55553527/177cc6d1-0f07-49bb-b988-5ccd97f050be)
+
+The parameters up to  **Acquisition range [m]** are the same as in the Aircraft and Helicopter Databases.
+
+- **Acquisition range [m]:** The distance within which the unit can detect hostiles.
+
+- **Engagement range [m]:** The distance within which the unit engages targets using our simple Olympus targeting logic. 
+It utilizes the DCS fire-at-point feature.
+
+- **Aim method range [m]:** The range within which the unit engages hostiles using a improved and 
+loger range DCS targeting system.
+
+- **Targeting range [m]:** The range within which the unit utilizes the normal DCS engagement logic,
+only when using the small scatter option. 
+
+- **Barrel height [m]:** The height of a gun or tank barrel, used in calculating the Olympus Simulate Fire Fight logic.
+
+- **Muzzle velocity [m/s]:** The muzzle velocity of small arms, including those mounted on tanks and APCs.
+
+- **Aim time[s]:** The time it takes for a ground unit to aim.
+
+- **Shots to fire:** The number of shots fired before a brief pause.
+
+- **Shots base interval[s]:** The duration of the brief pause between shots.
+
+- **Shots base scatter[*]:** The angle of scatter.
+
+- **Alertness time constant[s]:** The time it takes for the unit to become active after detecting a hostile unit.
+
+- **Can target point:** Allows the unit to target a specific point, such as for artillery strikes.
+
+- **Can rearm:** Enables a unit to rearm if its ammunition is depleted.
+
+- **Can operate as AAA:** Allows the unit to engage aircraft.
+
+- **Indirect fire (e.g. mortar):** Enables the unit to conduct indirect fire, useful for simulating firefights.
+
+- **Description:** Similar to the aircraft database.
+
+- **Tags:** Similar to the aircraft database.
+
+- **Marker file:** The icon displayed on ground units once spawned.
+
+## Navy Unit Database
+
+The naval aspect is the least modified in Olympus as of the release. Currently, the options are similar to those for ground units, but barrel height and muzzle velocity do not apply here.
+
+![Navy Units Database](https://github.com/Pax1601/DCSOlympus/assets/55553527/3711ef3f-086e-44f8-a8b2-3d96888b77cc)
