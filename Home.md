@@ -3,8 +3,7 @@
 <img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" width="400" height="400"/>
 
 ## User guides
-* Getting started: coming soon
-* [Main user guide](https://github.com/Pax1601/DCSOlympus/wiki/User-Guide)
+* [User guide](https://github.com/Pax1601/DCSOlympus/wiki/User-Guide)
 * Server owner guide: coming soon
 
 ## Development guides
@@ -16,3 +15,27 @@
 <img align="left" width="30" src="https://github.com/Pax1601/DCSOlympus/assets/103559271/0ecff279-a87c-4e2d-a4c7-da98c74adf38">
 
 [**Join our Discord**](https://discord.gg/kNAQkhUHnQ)
+
+# Quick installation guide
+## For local installations (Single player or non-dedicated servers)
+1. Download the latest release archive from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases)
+2. Unpack the archive
+3. Install node.js with the provided installer (node-v20.10.0-x64.msi). You can change where node.js is installed if you wish to do so, but keep the other options to their default values
+4. Run the Olympus installer and select the Local installation option
+5. Configure the options via the installer. You can keep the default frontend and backend ports, but you will have to enter new Game Master, Blue Commander, and Red Commander passwords
+6. Start a mission, click on the Olympus Client shortcut on your desktop, and enjoy! 
+
+## For Dedicated server installations
+1. Download the latest release archive from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases)
+2. Unpack the archive
+3. Install node.js with the provided installer (node-v20.10.0-x64.msi). You can change where node.js is installed if you wish to do so, but keep the other options to their default values
+4. Run the Olympus installer and select the Dedicated server installation option
+5. Configure the options via the installer. You can keep the default frontend and backend ports, but you will have to enter new Game Master, Blue Commander, and Red Commander passwords
+6. Enable port forwarding for TCP & UDP on the frontend and backend port you selected during the step above
+7. For security reasons, your Olympus server will not be reachable from outside computers by default. To achieve that you have two options. <br>
+    a) Run your DCS Server (not the Olympus server!) as administrator <br>
+    b) Enable url reservation for your user. To do so, run this command on a administrator command window: 
+    <div align="center"><img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/b0b57cad-14ce-4192-a23e-d0fab10714c4"></div>
+    Replace <port> with the backend port you selected during installation (3001 by default) and <user-running-dcs> with the name of the user that executes the DCS server. Note that this step is only required once, but must be repeated if the backend port is modified.
+8. Start the Olympus server running the shortcut on your desktop
+9. Start a mission and enjoy! People will be able to connect to your Olympus using their browsers by entering `<server address>:<frontend port>` in the URL input of any up-to-date browser.
