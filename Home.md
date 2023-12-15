@@ -3,7 +3,7 @@
 <img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" width="400" height="400"/>
 
 ## User guides
-* [User guide](https://github.com/Pax1601/DCSOlympus/wiki/User-Guide)
+* [User guide](https://github.com/Pax1601/DCSOlympus/wiki/4.-Developer-Guide)
 * [New user FAQs](https://github.com/Pax1601/DCSOlympus/wiki/3.-New-User-FAQs)
 
 ## Development guides
