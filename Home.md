@@ -53,4 +53,4 @@ If you are not able to connect to Olympus, check these first:
 6. **Olympus server is running**
 7. **The selected ports are free**
 
-If all failed, ask for help in the Community Support channel of the Discord, or create an issue here on Github. To receive support, attach your `Olympus_log.txt` and `dcs.log` files. The first is located in `<user home folder>\<AppData>\<Local>\<Temp>`, while the second is in `<DCS Saved Games folder>\Logs`. **Help requests without these files will be ignored!**.
+If all failed, ask for help in the Community Support channel of the Discord, or create an issue here on Github. To receive support, attach your `Olympus_log.txt` and `dcs.log` files. The first is located in `<user home folder>\AppData\Local\Temp`, while the second is in `<DCS Saved Games folder>\Logs`. **Help requests without these files will be ignored!**.
