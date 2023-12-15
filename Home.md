@@ -4,7 +4,7 @@
 
 ## User guides
 * [User guide](https://github.com/Pax1601/DCSOlympus/wiki/User-Guide)
-* Server owner guide: coming soon
+* [New user FAQs](https://github.com/Pax1601/DCSOlympus/wiki/3.-New-User-FAQs)
 
 ## Development guides
 * [Frontend (client)](https://pax1601.github.io/DCSOlympus/client/index.html)
