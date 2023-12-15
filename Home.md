@@ -34,8 +34,8 @@
 6. Enable port forwarding for TCP & UDP on the frontend and backend port you selected during the step above
 7. For security reasons, your Olympus server will not be reachable from outside computers by default. To achieve that you have two options. <br>
     a) Run your DCS Server (not the Olympus server!) as administrator <br>
-    b) Enable url reservation for your user. To do so, run this command on a administrator command window: 
-    <div align="center"><img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/b0b57cad-14ce-4192-a23e-d0fab10714c4"></div>
-    Replace <port> with the backend port you selected during installation (3001 by default) and <user-running-dcs> with the name of the user that executes the DCS server. Note that this step is only required once, but must be repeated if the backend port is modified.
+    b) Enable url reservation for your user. To do so, run this command on a administrator command window: <br>
+    `netsh http add urlacl url="http://*:<backend port>/olympus/" user=<user-running-olympus>` <br>
+    Replace \<backend port\> with the backend port you selected during installation (3001 by default) and \<user-running-dcs\> with the name of the user that executes the DCS server. Note that this step is only required once, but must be repeated if the backend port is modified.
 8. Start the Olympus server running the shortcut on your desktop
 9. Start a mission and enjoy! People will be able to connect to your Olympus using their browsers by entering `<server address>:<frontend port>` in the URL input of any up-to-date browser.
