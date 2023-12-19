@@ -57,3 +57,9 @@ Open a CMD prompt as administrator and use the following, which assumes you are 
 If Olympus is configured to listen on localhost, then it will ONLY work locally. No one else will be able to connect. Make sure you've setup an IP via the install or configurator.
 
 Once you have installed and setup a server or client install, try connecting via ```http://localhost:3000/``` first from the same machine. Remember to change the port as required if you configured it using something other than the default.  If everything works from there and not from another device, then your issue is firewall or port-forwarding related.
+
+## Other applications
+
+### Do you have Adobe Creative Cloud?
+
+Adobe CC uses Node. You may be able to run Olympus and Adobe by removing one version of Node.  We're yet to get to a full solution on this one.
