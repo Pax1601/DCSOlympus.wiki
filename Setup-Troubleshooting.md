@@ -6,6 +6,13 @@ It's easy and tempting to skip past something we're sure we've done but sometime
 
 ## The basics
 
+### Check the log files
+
+There are two key places to get information.  Examining these may give you a clue as to what might be the issue.
+
+1. Your Olympus log file - `<user home folder>\AppData\Local\Temp\Olympus_log.txt`
+2. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
+
 ### If installing from the zip file, did you follow all the steps in instructions.txt?
 
 The steps in the instructions should be right for most people.  Some have missed steps and so their installation hasn't worked.
@@ -97,7 +104,7 @@ Adobe CC uses Node. You may be able to run Olympus and Adobe by removing one ver
 
 If all failed, ask for help in the Community Support channel of our Discord. To help us understand what might be the issue, be ready with:
 
-1. Your Olympus log file - `<user home folder>\AppData\Local\TempOlympus_log.txt`
+1. Your Olympus log file - `<user home folder>\AppData\Local\Temp\Olympus_log.txt`
 2. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
 
 > Without these we will struggle to help you.  (It also shows you have read this document and tried as much as you could.)
