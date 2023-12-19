@@ -12,7 +12,7 @@
 
 ## Join in the discussion
 
-<img align="left" width="30" src="https://github.com/Pax1601/DCSOlympus/assets/103559271/0ecff279-a87c-4e2d-a4c7-da98c74adf38">
+<img align="left" width="30" src="https://github.com/Pax1601/DCSOlympus/assets/103559271/0ecff279-a87c-4e2d-a4c7-da98c74adf38" />
 
 [**Join our Discord**](https://discord.gg/kNAQkhUHnQ)
 
@@ -20,15 +20,15 @@
 ## For local installations (Single player or non-dedicated servers)
 1. Download the latest release archive from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases)
 2. Unpack the archive
-3. Install node.js with the provided installer (node-v20.10.0-x64.msi). You can change where node.js is installed if you wish to do so, but keep the other options to their default values
+3. Install node.js with the provided installer. You can change where node.js is installed if you wish to do so, but keep the other options to their default values
 4. Run the Olympus installer and select the Local installation option
 5. Configure the options via the installer. You can keep the default frontend and backend ports, but you will have to enter new Game Master, Blue Commander, and Red Commander passwords
-6. Start a mission, click on the Olympus Client shortcut on your desktop, and enjoy! 
+6. Start a mission, click on the Olympus Client shortcut on your desktop, and enjoy!
 
-## For Dedicated server installations
+## For dedicated server installations
 1. Download the latest release archive from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases)
 2. Unpack the archive
-3. Install node.js with the provided installer (node-v20.10.0-x64.msi). You can change where node.js is installed if you wish to do so, but keep the other options to their default values
+3. Install node.js with the provided installer. You can change where node.js is installed if you wish to do so, but keep the other options to their default values
 4. Run the Olympus installer and select the Dedicated server installation option
 5. Configure the options via the installer. You can keep the default frontend and backend ports, but you will have to enter new Game Master, Blue Commander, and Red Commander passwords
 6. Enable port forwarding for TCP & UDP on the frontend and backend port you selected during the step above
@@ -41,16 +41,5 @@
 9. Start a mission and enjoy! People will be able to connect to your Olympus using their browsers by entering `<server address>:<frontend port>` in the address bar of any up-to-date browser.
 
 ## Common installation problems
-If you are not able to connect to Olympus, check these first:
-### For both installation types
-1. **Olympus was installed in the correct directory**: we can't detect the correct location of the Saved Games folder of your DCS installation, so the default value may be wrong if you manually changed the name of the directory. Rerun the installer and point at the correct folder;
-2. **DCS is running, a mission is active and is not paused**
-### For Local installations only
-3. **You selected the correct installation type**: Olympus won't work if you selected "Dedicated server installation" but didn't perform steps 6 to 9 of the "Dedicated server installation" guide.
-### For Dedicated server installations only
-4. **You run DCS Server as admin or executed the netsh command**
-5. **You opened the client and backend ports in your firewall**
-6. **Olympus server is running**
-7. **The selected ports are free**
 
-If all failed, ask for help in the Community Support channel of the Discord, or create an issue here on Github. To receive support, attach your `Olympus_log.txt` and `dcs.log` files. The first is located in `<user home folder>\AppData\Local\Temp`, while the second is in `<DCS Saved Games folder>\Logs`. **Help requests without these files will be ignored!**.
+If it's not going to plan, see: _[Setup Troubleshooting](https://github.com/Pax1601/DCSOlympus/wiki/Setup-Troubleshooting)_
