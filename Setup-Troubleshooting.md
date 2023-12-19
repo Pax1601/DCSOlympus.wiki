@@ -1,0 +1,59 @@
+If you are having trouble getting connected, follow this troubleshooting guide as it will fix most of the common issues.
+
+## Do not skip any steps!
+
+It's easy and tempting to skip past something we're sure we've done but sometimes that's what introduces those facepalm moments.
+
+## Maybe you have got it right, but&hellip;
+
+### Have you tried turning it off and on again?
+
+Yes, yes, but the meme has plenty of truth.  Sometimes just restarting your server/computer can fix things.
+
+## Installation
+
+### Is Olympus installed to the right directory?
+
+Olympus needs to be installed in your DCS Openbeta folder.  Most commonly this is: ```\Users\[user]\Saved Games\DCS.openbeta\Mods\Services\Olympus```.
+
+1. If you have a custom folder, ensure this is correct.
+2. Open the directory and ensure it has content
+3. If you have server and standalone version, ensure you have installed it to the right folder (i.e. standalone when flying a standalone mission)
+
+### Are there any duplicate installation folders?
+
+Check your ```\Users\[user]\Saved Games\``` folder
+
+### Did you install Olympus from the archive (zip file)?
+
+If you installed by archive and your saved games folder is not DCS.openbeta, you will have to edit the shortcuts with the correct targets.
+
+## Firewalls and Ports
+
+A firewall rule may be required for inbound TCP ports 3000 and 3001 (or whatever ports you've chosen to use). These rules should be general port rules, not application rules.
+
+### Are the ports available?
+
+Sometimes, other applications are already using the ports and so Olympus cannot use them, and so you need to find one which is not in use.  Try changing the backend port to 3002, for example.
+
+### Are the ports you configured open?
+
+From a command line run ```netstat``` and see if the ports are open.
+
+## For dedicated servers
+
+### Is DCS running as administrator?
+
+DCS has to be running as administrator.  Otherwise, you will need to run the ```netsh``` command (dont forget to input the port and user info). If your system username has spaces in it, wrap it in quotes.
+
+**Running netsh**
+
+Open a CMD prompt as administrator and use the following, which assumes you are configuring your *backend port* to 3001:
+
+    netsh http add urlacl url=http://*:3001/olympus/ user=username
+
+## Other devices
+
+If Olympus is configured to listen on localhost, then it will ONLY work locally. No one else will be able to connect. Make sure you've setup an IP via the install or configurator.
+
+Once you have installed and setup a server or client install, try connecting via ```http://localhost:3000/``` first from the same machine. Remember to change the port as required if you configured it using something other than the default.  If everything works from there and not from another device, then your issue is firewall or port-forwarding related.
