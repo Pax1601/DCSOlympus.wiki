@@ -14,6 +14,15 @@ The steps in the instructions should be right for most people.  Some have missed
 
 Yes, yes, but the meme has plenty of truth.  Sometimes just restarting your server/computer can fix things.
 
+### Are you running the right version?
+
+![Shortcuts](https://github.com/Pax1601/DCSOlympus/assets/66554898/aaf4c1ba-1766-49c7-9094-9c5e630de134)
+
+* Run the client version for standalone/local
+* Run the server version for dedicated servers
+
+> If you have a non-default installation path for Olympus then you should ensure the shortcuts' targets are set correctly
+
 ## Installation
 
 ### Is Olympus installed to the right directory?
