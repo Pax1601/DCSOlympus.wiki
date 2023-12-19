@@ -34,7 +34,8 @@ setAddress(address, port) {
 
 > Thanks to _@deuxyeux_ for this solution
 
-`<VirtualHost *:80>
+```
+<VirtualHost *:80>
         ServerName olympus.squad.tld
         ServerAdmin info@squad.tld
         ProxyPreserveHost   On
@@ -45,4 +46,4 @@ setAddress(address, port) {
         RewriteRule         ^/(.*)      http://192.168.0.1:3000/$1 [P,L]
         ProxyPassReverse    /           http://192.168.0.1:3000
 </VirtualHost>
-`
+```
