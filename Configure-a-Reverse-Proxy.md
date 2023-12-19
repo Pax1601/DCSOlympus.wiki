@@ -1,4 +1,4 @@
-> Big thanks to _ozdeadmeat_ for putting this together.
+> Big thanks to _@ozdeadmeat_ for putting this together.
 
 Hi everyone, this is how you configure olympus to work through a DNS aggregator service like cloudflare and a reverse proxy. This guide assumes that you have correctly configured an internet addressable domain with cloudflare and have a working reverse proxy. Here is an Overview of what we will be trying to achieve here with this guide.
 
@@ -29,7 +29,9 @@ Check the setAddress function to the following code:
   console.log(`Setting REST address to ${__classPrivateFieldGet(this, _ServerManager_REST_ADDRESS, "f")}`);
 }
 `
-### Apache2 reverse proxy configuration
+### Apache2 reverse proxy configuration (if required)
+
+> Thanks to _@deuxyeux_ for this solution
 
 `<VirtualHost *:80>
         ServerName olympus.squad.tld
