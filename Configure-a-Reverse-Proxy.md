@@ -24,11 +24,12 @@ as of `1.0.3` it is on line 26377
 
 Check the setAddress function to the following code:
 
-`setAddress(address, port) {
+```
+setAddress(address, port) {
   __classPrivateFieldSet(this, _ServerManager_REST_ADDRESS, `https://${address}/olympus`, "f");
   console.log(`Setting REST address to ${__classPrivateFieldGet(this, _ServerManager_REST_ADDRESS, "f")}`);
 }
-`
+```
 ### Apache2 reverse proxy configuration (if required)
 
 > Thanks to _@deuxyeux_ for this solution
