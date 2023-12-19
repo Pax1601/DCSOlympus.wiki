@@ -38,7 +38,9 @@ Sometimes, other applications are already using the ports and so Olympus cannot 
 
 ### Are the ports you configured open?
 
-From a command line run ```netstat``` and see if the ports are open.
+From a command line run the following command line when you believe Olympus is running and see if the ports are open:
+
+    netstat -an | findstr 300
 
 ## For dedicated servers
 
