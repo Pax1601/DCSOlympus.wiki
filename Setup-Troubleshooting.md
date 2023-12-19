@@ -4,11 +4,11 @@ If you are having trouble getting connected, follow this troubleshooting guide a
 
 It's easy and tempting to skip past something we're sure we've done but sometimes that's what introduces those facepalm moments.
 
-## If installing from the zip file, did you follow all the steps in instructions.txt?
+## The basics
+
+### If installing from the zip file, did you follow all the steps in instructions.txt?
 
 The steps in the instructions should be right for most people.  Some have missed steps and so their installation hasn't worked.
-
-## Maybe you have got it right, but&hellip;
 
 ### Have you tried turning it off and on again?
 
@@ -22,6 +22,12 @@ Yes, yes, but the meme has plenty of truth.  Sometimes just restarting your serv
 * Run the server version for dedicated servers
 
 > If you have a non-default installation path for Olympus then you should ensure the shortcuts' targets are set correctly.
+
+### Do you get a debug notice at the start of a mission?
+
+Is the DCS part working?  When starting a mission you should see a debug notice similar to this:
+
+![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/5dfbae8b-3fa3-45b4-8452-6657ee52f31f)
 
 ## Installation
 
