@@ -4,6 +4,10 @@ If you are having trouble getting connected, follow this troubleshooting guide a
 
 It's easy and tempting to skip past something we're sure we've done but sometimes that's what introduces those facepalm moments.
 
+## If installing from the zip file, did you follow all the steps in instructions.txt?
+
+The steps in the instructions should be right for most people.  Some have missed steps and so their installation hasn't worked.
+
 ## Maybe you have got it right, but&hellip;
 
 ### Have you tried turning it off and on again?
@@ -28,7 +32,13 @@ Check your ```\Users\[user]\Saved Games\``` folder
 
 If you installed by archive and your saved games folder is not DCS.openbeta, you will have to edit the shortcuts with the correct targets.
 
-## Firewalls and Ports
+## Protocols, Firewalls and Ports
+
+### Are you running under HTTP or HTTPS?
+
+Unless you have an SSL certificate, you will not be running under HTTPS.  Ensure you are running under HTTP by manually typing in the whole address (e.g. http://localhost:3000.)  Some browsers default to HTTPS and so need to be told to use HTTP.
+
+### Are the necessary ports open on your firewall if you are expecting other devices to connect?
 
 A firewall rule may be required for inbound TCP ports 3000 and 3001 (or whatever ports you've chosen to use). These rules should be general port rules, not application rules.
 
