@@ -62,7 +62,7 @@ If you installed by archive and your saved games folder is not DCS.openbeta, you
 
 Unless you have an SSL certificate, you will not be running under HTTPS.  Ensure you are running under HTTP by manually typing in the whole address (e.g. http://localhost:3000.)  Some browsers default to HTTPS and so need to be told to use HTTP.
 
-### Are the necessary ports open on your firewall?
+### Are the necessary ports open on your server's firewall?
 
 A firewall rule may be required for inbound TCP ports 3000 and 3001 (or whatever ports you've chosen to use). These rules should be general port rules, not application rules.
 
@@ -81,6 +81,12 @@ From a command line run the following command line when you believe Olympus is r
 If you need to forward ports 3000 and 3001 (or whichever you are using) have you configured this?
 
 ## For dedicated servers
+
+### Is the address in `olympus.json` set correctly
+
+For dedicated servers, an asterisk (*) is all that's needed for the server address.
+
+![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/156e5b9a-d3c5-4610-979e-0acad22b08af)
 
 ### Is DCS running as administrator?
 
