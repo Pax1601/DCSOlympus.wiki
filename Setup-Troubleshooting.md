@@ -34,7 +34,7 @@ A firewall rule may be required for inbound TCP ports 3000 and 3001 (or whatever
 
 ### Are the ports available?
 
-Sometimes, other applications are already using the ports and so Olympus cannot use them, and so you need to find one which is not in use.  Try changing the backend port to 3002, for example.
+Sometimes, other applications are already using the ports and so Olympus cannot use them, and so you need to find one which is not in use.  Try changing the backend port to 3002, for example.  You will need to update firewall and port forwarding rules as well as running the ```netsh``` command again when changing to a new port.
 
 ### Are the ports you configured open?
 
