@@ -1,5 +1,7 @@
 > Big thanks to _@ozdeadmeat_ for putting this together.
 
+## Configure the reverse proxy
+
 Hi everyone, this is how you configure olympus to work through a DNS aggregator service like cloudflare and a reverse proxy. This guide assumes that you have correctly configured an internet addressable domain with cloudflare and have a working reverse proxy. Here is an Overview of what we will be trying to achieve here with this guide.
 
 ![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/cbbbc142-0bfa-42bd-b4c3-f97373d09081)
@@ -16,7 +18,7 @@ Then go to SSL and select your SSL that you want to use for your website. and th
 
 You should now be able to browse to your external domain name and have it encrypt traffic.
 
-### Edit bundle.js
+## Edit bundle.js
 
 You will need to modify the setAddress() function in the <DCS.profile>\Mods\services\Olympus\client\pulbic\javascripts\bundle.js
 
@@ -30,7 +32,7 @@ setAddress(address, port) {
   console.log(`Setting REST address to ${__classPrivateFieldGet(this, _ServerManager_REST_ADDRESS, "f")}`);
 }
 ```
-### Apache2 reverse proxy configuration (if required)
+## Apache2 reverse proxy configuration (if required)
 
 > Thanks to _@deuxyeux_ for this solution
 
