@@ -21,7 +21,7 @@ Yes, yes, but the meme has plenty of truth.  Sometimes just restarting your serv
 * Run the client version for standalone/local
 * Run the server version for dedicated servers
 
-> If you have a non-default installation path for Olympus then you should ensure the shortcuts' targets are set correctly
+> If you have a non-default installation path for Olympus then you should ensure the shortcuts' targets are set correctly.
 
 ## Installation
 
