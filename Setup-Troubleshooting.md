@@ -34,6 +34,8 @@ If you installed by archive and your saved games folder is not DCS.openbeta, you
 
 ## Protocols, Firewalls and Ports
 
+**Note that whenever changing ports in ```olympus.json``` directly or via the configurator then you _must_ restart DCS and the Olympus server if they're running.**
+
 ### Are you running under HTTP or HTTPS?
 
 Unless you have an SSL certificate, you will not be running under HTTPS.  Ensure you are running under HTTP by manually typing in the whole address (e.g. http://localhost:3000.)  Some browsers default to HTTPS and so need to be told to use HTTP.
