@@ -77,3 +77,12 @@ Once you have installed and setup a server or client install, try connecting via
 ### Do you have Adobe Creative Cloud?
 
 Adobe CC uses Node. You may be able to run Olympus and Adobe by removing one version of Node.  We're yet to get to a full solution on this one.
+
+## I need more help!
+
+If all failed, ask for help in the Community Support channel of our Discord. To help us understand what might be the issue, be ready with:
+
+1. Your Olympus log file - `<user home folder>\AppData\Local\TempOlympus_log.txt`
+2. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
+
+> Without these we will struggle to help you.  (It also shows you have read this document and tried as much as you could.)
