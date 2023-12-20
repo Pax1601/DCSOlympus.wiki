@@ -48,7 +48,7 @@ If your web browser looks like this:
 
 ![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/05c043cd-64ca-4a18-9fc5-85c7090b6031)
 
-Then you need to either:
+Then you have an extension which is affecting your web pages.  You need to either:
 
     a. Use incognito mode; OR
     b. Disable extensions
