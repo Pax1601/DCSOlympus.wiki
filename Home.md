@@ -42,7 +42,7 @@
 
 ## Common installation problems
 
-### This looks kind of broken
+### "This looks kind of broken!"
 
 If your web browser looks like this:
 
