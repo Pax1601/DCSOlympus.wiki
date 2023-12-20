@@ -8,6 +8,17 @@ It is important to ensure you've followed all the steps below before asking for 
 
 ## The basics
 
+### "This looks kind of broken!"
+
+If your web browser looks like this:
+
+![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/05c043cd-64ca-4a18-9fc5-85c7090b6031)
+
+Then you have an extension which is affecting your web pages.  You need to either:
+
+    a. Use incognito mode; OR
+    b. Disable extensions
+
 ### If installing from the zip file, did you follow all the steps in instructions.txt?
 
 The steps in the instructions should be relevant for the majority of users.  Missing steps can result in Olympus not working correctly.
