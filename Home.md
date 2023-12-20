@@ -42,4 +42,16 @@
 
 ## Common installation problems
 
+### This looks kind of broken
+
+If your web browser looks like this:
+
+![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/05c043cd-64ca-4a18-9fc5-85c7090b6031)
+
+Then you need to either:
+    a. Use incognito mode; OR
+    b. Disable extensions
+
+### It's still not working
+
 If it's not going to plan, see: _[Setup Troubleshooting](https://github.com/Pax1601/DCSOlympus/wiki/Setup-Troubleshooting)_
