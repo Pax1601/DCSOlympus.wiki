@@ -1,25 +1,22 @@
-If you are having trouble getting connected, follow this troubleshooting guide as it will fix most of the common issues.
+# Troubleshooting guide
+
+If you are having technical issues getting Olympus to work, follow this troubleshooting guide as it will help fix most common issues.
 
 ## Do not skip any steps!
 
-It's easy and tempting to skip past something we're sure we've done but sometimes that's what introduces those facepalm moments.
+It is important to ensure you've followed all the steps below before asking for help.
+
+99% of the time, your issue will be solved by one of the following. If you are still having issues after reading this guide, please post a detailed description (description, log files, screenshots etc) of your issue in the _Community Support_ section of our [Discord](https://discord.gg/Gxqv97FZz8).
 
 ## The basics
 
-### Check the log files
-
-There are two key places to get information.  Examining these may give you a clue as to what might be the issue.
-
-1. Your Olympus log file - `<user home folder>\AppData\Local\Temp\Olympus_log.txt`
-2. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
-
 ### If installing from the zip file, did you follow all the steps in instructions.txt?
 
-The steps in the instructions should be right for most people.  Some have missed steps and so their installation hasn't worked.
+The steps in the instructions should be relevant for the majority of users.  Missing steps can result in Olympus not working correctly.
 
 ### Have you tried turning it off and on again?
 
-Yes, yes, but the meme has plenty of truth.  Sometimes just restarting your server/computer can fix things.
+Yes, yes, but the meme has plenty of truth. Try restarting your server, DCS or computer.
 
 ### Are you running the right version?
 
@@ -36,19 +33,26 @@ Is the DCS part working?  When starting a mission you should see a debug notice 
 
 ![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/5dfbae8b-3fa3-45b4-8452-6657ee52f31f)
 
+### Check the log files
+
+There are two key places to get information.  Examining these may give you a clue as to what might be the issue.
+
+1. Your Olympus log file - `<user home folder>\AppData\Local\Temp\Olympus_log.txt`
+2. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
+
 ## Installation
 
 ### Is Olympus installed to the right directory?
 
-Olympus needs to be installed in your DCS Openbeta folder.  Most commonly this is: ```\Users\[user]\Saved Games\DCS.openbeta\Mods\Services\Olympus```.
+Olympus needs to be installed in your DCS or DCS Openbeta folder.  Most commonly this is: ```\Users\[user]\Saved Games\DCS.openbeta\Mods\Services\Olympus```.
 
 1. If you have a custom folder, ensure this is correct.
-2. Open the directory and ensure it has content
+2. Open the directory and ensure it has content.
 3. If you have server and standalone version, ensure you have installed it to the right folder (i.e. standalone when flying a standalone mission)
 
 ### Are there any duplicate installation folders?
 
-Check your ```\Users\[user]\Saved Games\``` folder
+Check your ```\Users\[user]\Saved Games\``` folder. Remove any duplicate folders if they exist. 
 
 ### Did you install Olympus from the archive (zip file)?
 
@@ -68,7 +72,7 @@ A firewall rule may be required for inbound TCP ports 3000 and 3001 (or whatever
 
 ### Are the ports available?
 
-Sometimes, other applications are already using the ports and so Olympus cannot use them, and so you need to find one which is not in use.  Try changing the backend port to 3002, for example.  You will need to update firewall and port forwarding rules as well as running the ```netsh``` command again when changing to a new port.
+Sometimes, other applications are already using the ports and so Olympus cannot use them, and so you need to find one which is not in use. For example, try changing the backend port to 3002.  You will need to update firewall and port forwarding rules as well as running the ```netsh``` command again when changing to a new port (if required).
 
 ### Are the ports you configured open?
 
@@ -76,9 +80,9 @@ From a command line run the following command line when you believe Olympus is r
 
     netstat -an | findstr 300
 
-### Has port forwarding been set up
+### Port forwarding
 
-If you need to forward ports 3000 and 3001 (or whichever you are using) have you configured this?
+You may need to setup Port Forwarding for ports 3000 and 3001 (or whichever you are using). Google can help you figure out how to do this.
 
 ## For dedicated servers
 
@@ -108,13 +112,16 @@ Once you have installed and setup a server or client install, try connecting via
 
 ### Do you have Adobe Creative Cloud?
 
-Adobe CC uses Node. You may be able to run Olympus and Adobe by removing one version of Node.  We're yet to get to a full solution on this one.
+Adobe CC uses Node, which can cause issues with a newer installation of Node. You may be able to run Olympus and Adobe by removing one version of Node.  We're yet to get to a full solution on this one, so please stay tuned. 
 
 ## I need more help!
 
-If all failed, ask for help in the Community Support channel of our Discord. To help us understand what might be the issue, be ready with:
+If all failed, ask for help in the Community Support channel of our [Discord](https://discord.gg/Gxqv97FZz8). To help us understand what might be the issue, be ready with:
 
-1. Your Olympus log file - `<user home folder>\AppData\Local\Temp\Olympus_log.txt`
-2. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
+1. A detailed description of your issue 
+2. Your Olympus log file - `<user home folder>\AppData\Local\Temp\Olympus_log.txt`
+3. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
+4. Screenshots of the issue if it is useful.
 
 > Without these we will struggle to help you.  (It also shows you have read this document and tried as much as you could.)
+***
