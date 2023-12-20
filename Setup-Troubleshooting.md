@@ -1,5 +1,3 @@
-# Troubleshooting guide
-
 If you are having technical issues getting Olympus to work, follow this troubleshooting guide as it will help fix most common issues.
 
 ## Do not skip any steps!
