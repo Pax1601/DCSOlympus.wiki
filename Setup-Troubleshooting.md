@@ -19,6 +19,8 @@ Then you have an extension which is affecting your web pages.  You need to eithe
     a. Use incognito mode; OR
     b. Disable extensions
 
+Additionally, some password managers or other apps may present an alert bar across the top of the page which may also cause this issue. Dismiss or close the alert to see if that resolves the problem.
+
 ### If installing from the zip file, did you follow all the steps in instructions.txt?
 
 The steps in the instructions should be relevant for the majority of users.  Missing steps can result in Olympus not working correctly.
