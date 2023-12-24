@@ -89,7 +89,7 @@ Sometimes, other applications are already using the ports and so Olympus cannot 
 
 From a command line run the following command line when you believe Olympus is running and see if the ports are open:
 
-    netstat -an | findstr 300
+    netstat -an | findstr 3000
 
 ### Port forwarding
 
