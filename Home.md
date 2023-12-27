@@ -29,7 +29,7 @@
 1. Download the latest release archive from the [Github releases page](https://github.com/Pax1601/DCSOlympus/releases)
 2. Unpack the archive
 3. Install node.js with the provided installer. You can change where node.js is installed if you wish to do so, but keep the other options to their default values
-4. Run the Olympus installer. Ensure you select the correct **Saved Games folder** for the DCS Dedicated Server (not your default DCS folder). Select the Dedicated server installation option when prompted. 
+4. Run the Olympus installer. Ensure you select the correct **Saved Games folder for the DCS Dedicated Server** (not your default DCS folder). Select the Dedicated server installation option when prompted. 
 5. Configure the options via the installer. You can keep the default frontend and backend ports, but you will have to enter new Game Master, Blue Commander, and Red Commander passwords
 6. Enable port forwarding for TCP & UDP on the frontend and backend port you selected during the step above
 7. For security reasons, your Olympus server will not be reachable from outside computers by default. To achieve that you have two options. <br>
