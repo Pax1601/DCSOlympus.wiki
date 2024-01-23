@@ -44,7 +44,7 @@
     
     Note (1): this step is only required once, but must be repeated if the backend port is modified.
 
-    Note (2): if you decide to use the "Everyone" user but your system's default language is set to something other than English, you may need to use the localised version of this user group.  (You may see "error 1332" which may denote this.)
+    Note (2): if you decide to use the "Everyone" user but your system's default language is set to something other than English, you may need to use the localised version of this user group.  (You may see "error 1332" which may denote this.)  See _[Setup Troubleshooting](https://github.com/Pax1601/DCSOlympus/wiki/Setup-Troubleshooting)_ for more information.
 
 8. Start the Olympus server running the shortcut on your desktop
 9.  Start a mission and enjoy! People will be able to connect to your Olympus using their browsers by entering `<server address>:<frontend port>` in the address bar of any up-to-date browser.
