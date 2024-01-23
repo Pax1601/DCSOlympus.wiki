@@ -36,7 +36,7 @@
 
     a) Run your DCS Server (not the Olympus server!) as administrator
 
-    b) Enable url reservation for your user. To do so, run this command on a administrator command window:
+    b) Enable url reservation for your user. To do so, run this command on a administrator command window:<br />
     <wbr />`netsh http add urlacl url="http://*:<backend port>/olympus/" user=<user-running-olympus>`<wbr/>
 
     Replace `<backend port>` with the backend port you selected during installation (3001 by default) and `<user-running-dcs>` with the name of the user that executes the DCS server.
