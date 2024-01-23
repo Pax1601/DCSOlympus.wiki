@@ -111,7 +111,17 @@ DCS has to be running as administrator.  Otherwise, you will need to run the ```
 
 Open a CMD prompt as administrator and use the following, which assumes you are configuring your *backend port* to 3001:
 
-    netsh http add urlacl url=http://*:3001/olympus/ user=username
+`netsh http add urlacl url="http://*:<backend port>/olympus/" user=<user-running-olympus>`
+
+Replace `<backend port>` with the backend port you selected during installation (3001 by default) and `<user-running-dcs>` with the name of the user that executes the DCS server.
+    
+Note (1): this step is only required once, but must be repeated if the backend port is modified.
+
+Note (2): if you decide to use the "Everyone" user but your system's default language is set to something other than English, you may need to use the localised version of this user.  (You may see "error 1332" which may denote this.)  To get your "Everyone" user enter this into a command prompt:
+
+`wmic sysaccount where "SID='S-1-1-0'" get name`
+
+You can now run this in your `netsh` command, remembering to wrap any multi-word names in quotes, e.g.: "Tout le monde".
 
 ## Other devices
 
