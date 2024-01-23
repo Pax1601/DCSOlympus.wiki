@@ -121,6 +121,9 @@ Note (2): if you decide to use the "Everyone" user but your system's default lan
 
 `wmic sysaccount where "SID='S-1-1-0'" get name`
 
+Sample output:
+![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/a29fd364-5664-4a2b-8012-e1153f649e8c)
+
 You can now run this in your `netsh` command, remembering to wrap any multi-word names in quotes, e.g.: "Tout le monde".
 
 ## Other devices
