@@ -93,7 +93,30 @@ From a command line run the following command line when you believe Olympus is r
 
 ### Port forwarding
 
-You may need to setup Port Forwarding for ports 3000 and 3001 (or whichever you are using). Google can help you figure out how to do this.
+You may need to setup Port Forwarding for ports 3000 and 3001 (or whichever you are using).
+
+1. Open "Windows Defender Firewall"\
+![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/a32bf88c-e5e2-4636-b790-47116481c87d)
+
+2. Navigate to "Advanced settings"\
+![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/e0bd0171-4742-48d9-b251-0f495e9e71fc)
+
+3. Go into "Inbound Rules" and create a "New Rule...".
+Select "Port"\
+![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/3915e7ae-93bc-49f7-8b15-4e843a399d47)
+
+4. Select "TCP" and specify the port that will be used for Olympus.\
+![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/f08a8f36-e062-45fa-814d-e7de2a969ff6)
+
+5. Select "Allow the connection".\
+![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/d50f3758-5853-4501-86cb-41f8ca417fcc)
+
+6. Select all the options for "Domain", "Private" and "Public".\
+![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/cf7e3c65-560d-459b-a8b2-f23462f030d9)
+
+7. Give it a name and click "Finish".
+
+Now you've added the rules for the ports.
 
 ## For dedicated servers
 
