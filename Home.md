@@ -118,7 +118,7 @@ Ignore the archive version, that’s for a tiny, tiny, subset of people that aut
 
 Instead find another location for it on your computer, we recommend making a folder inside your Documents folder, but it can be extracted anywhere really.
 
-Once you’ve done that take a look at the extracted files and locate the `install` script. Note, there is another filed called `installer` inside the Manager folders, ignore it.
+Once you’ve done that take a look at the extracted files and locate the `installer` script. Note, there is another filed called `install` inside the Manager folders, ignore it.
 
 ### The install script
 
