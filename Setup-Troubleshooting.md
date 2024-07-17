@@ -21,10 +21,6 @@ Then you have an extension which is affecting your web pages.  You need to eithe
 
 Additionally, some password managers or other apps may present an alert bar across the top of the page which may also cause this issue. Dismiss or close the alert to see if that resolves the problem.
 
-### If installing from the zip file, did you follow all the steps in instructions.txt?
-
-The steps in the instructions should be relevant for the majority of users.  Missing steps can result in Olympus not working correctly.
-
 ### Have you tried turning it off and on again?
 
 Yes, yes, but the meme has plenty of truth. Try restarting your server, DCS or computer.
@@ -36,8 +32,6 @@ Yes, yes, but the meme has plenty of truth. Try restarting your server, DCS or c
 * Run the client version for standalone/local
 * Run the server version for dedicated servers
 
-> If you have a non-default installation path for Olympus then you should ensure the shortcuts' targets are set correctly.
-
 ### Do you get a debug notice at the start of a mission?
 
 Is the DCS part working?  When starting a mission you should see a debug notice similar to this:
@@ -46,28 +40,14 @@ Is the DCS part working?  When starting a mission you should see a debug notice 
 
 ### Check the log files
 
-There are two key places to get information.  Examining these may give you a clue as to what might be the issue.
+There are two key places to get information. Examining these may give you a clue as to what might be the issue.
 
-1. Your Olympus log file - `<user home folder>\AppData\Local\Temp\Olympus_log.txt`
-2. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
+1. Your Olympus log file
+2. Your DCS log file
+
+Which are both located in `<DCS Saved Games folder>\Logs`
 
 ## Installation
-
-### Is Olympus installed to the right directory?
-
-Olympus needs to be installed in your DCS or DCS Openbeta folder.  Most commonly this is: ```\Users\[user]\Saved Games\DCS.openbeta\Mods\Services\Olympus```.
-
-1. If you have a custom folder, ensure this is correct.
-2. Open the directory and ensure it has content.
-3. If you have server and standalone version, ensure you have installed it to the right folder (i.e. standalone when flying a standalone mission)
-
-### Are there any duplicate installation folders?
-
-Check your ```\Users\[user]\Saved Games\``` folder. Remove any duplicate folders if they exist. 
-
-### Did you install Olympus from the archive (zip file)?
-
-If you installed by archive and your saved games folder is not DCS.openbeta, you will have to edit the shortcuts with the correct targets.
 
 ## Protocols, Firewalls and Ports
 
@@ -79,11 +59,11 @@ Unless you have an SSL certificate, you will not be running under HTTPS.  Ensure
 
 ### Are the necessary ports open on your server's firewall?
 
-A firewall rule may be required for inbound TCP ports 3000 and 3001 (or whatever ports you've chosen to use). These rules should be general port rules, not application rules.
+A firewall rule may be required for inbound TCP ports 3000 (or whatever port you've chosen to use). These rules should be general port rules, not application rules. **Note that unlinke older versions of Olympus, from v1.0.4 onward only the frontend port must be forwarded**.
 
 ### Are the ports available?
 
-Sometimes, other applications are already using the ports and so Olympus cannot use them, and so you need to find one which is not in use. For example, try changing the backend port to 3002.  You will need to update firewall and port forwarding rules as well as running the ```netsh``` command again when changing to a new port (if required).
+Sometimes, other applications are already using the ports and so Olympus cannot use them, and so you need to find one which is not in use. For example, try changing the backend port to a different value using the Manager.
 
 ### Are the ports you configured open?
 
@@ -93,7 +73,7 @@ From a command line run the following command line when you believe Olympus is r
 
 ### Port forwarding
 
-You may need to setup Port Forwarding for ports 3000 and 3001 (or whichever you are using).
+You may need to setup Port Forwarding for port 3000 (or whichever you are using).
 
 1. Open "Windows Defender Firewall"\
 ![image](https://github.com/Pax1601/DCSOlympus/assets/55553527/a32bf88c-e5e2-4636-b790-47116481c87d)
@@ -118,43 +98,6 @@ Select "Port"\
 
 Now you've added the rules for the ports.
 
-## For dedicated servers
-
-### Is the address in `olympus.json` set correctly
-
-For dedicated servers, an asterisk (*) is all that's needed for the server address.
-
-![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/156e5b9a-d3c5-4610-979e-0acad22b08af)
-
-### Is DCS running as administrator?
-
-DCS has to be running as administrator.  Otherwise, you will need to run the ```netsh``` command (dont forget to input the port and user info). If your system username has spaces in it, wrap it in quotes.
-
-**Running netsh**
-
-Open a CMD prompt as administrator and use the following, which assumes you are configuring your *backend port* to 3001:
-
-`netsh http add urlacl url="http://*:<backend port>/olympus/" user=<user-running-olympus>`
-
-Replace `<backend port>` with the backend port you selected during installation (3001 by default) and `<user-running-dcs>` with the name of the user that executes the DCS server.
-    
-Note (1): this step is only required once, but must be repeated if the backend port is modified.
-
-Note (2): if you decide to use the "Everyone" user but your system's default language is set to something other than English, you may need to use the localised version of this user.  (You may see "error 1332" which may denote this.)  To get your "Everyone" user enter this into a command prompt:
-
-`wmic sysaccount where "SID='S-1-1-0'" get name`
-
-Sample output:
-![image](https://github.com/Pax1601/DCSOlympus/assets/66554898/a29fd364-5664-4a2b-8012-e1153f649e8c)
-
-You can now run this in your `netsh` command, remembering to wrap any multi-word names in quotes, e.g.: "Tout le monde".
-
-## Other devices
-
-If Olympus is configured to listen on localhost, then it will ONLY work locally. No one else will be able to connect. Make sure you've setup an IP via the install or configurator.
-
-Once you have installed and setup a server or client install, try connecting via ```http://localhost:3000/``` first from the same machine. Remember to change the port as required if you configured it using something other than the default.  If everything works from there and not from another device, then your issue is firewall or port-forwarding related.
-
 ## Other applications
 
 ### Do you have Adobe Creative Cloud?
@@ -166,7 +109,7 @@ Adobe CC uses Node, which can cause issues with a newer installation of Node. Yo
 If all failed, ask for help in the Community Support channel of our [Discord](https://discord.gg/Gxqv97FZz8). To help us understand what might be the issue, be ready with:
 
 1. A detailed description of your issue 
-2. Your Olympus log file - `<user home folder>\AppData\Local\Temp\Olympus_log.txt`
+2. Your Olympus log file - `<DCS Saved Games folder>\Logs\Olympus_log.txt`
 3. Your DCS log file - `<DCS Saved Games folder>\Logs\dcs.log`
 4. Screenshots of the issue if it is useful.
 
