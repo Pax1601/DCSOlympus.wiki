@@ -185,7 +185,7 @@ However, if a port isn't in use because the application which uses it isn't runn
 
 This step is so obvious, I don’t think we are going to tell you how to do this. 
 
-Remember to pick secure, long, passwords if you will be using this over the internet and not just on your PC. [Obligatory XKCD](https://xkcd.com/936/)
+Remember to pick secure, long, passwords if you will be using this over the internet and not just on your PC. [Obligatory XKCD](https://xkcd.com/936/){:target="_blank"}
 
 All passwords must also be different within each instance.
 
