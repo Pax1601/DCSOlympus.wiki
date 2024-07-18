@@ -225,6 +225,6 @@ It may appear that only one log window has been opened, but sometimes one log wi
 
 You can also uninstall that specific Olympus instance as well.  This doesn’t remove every instance of Olympus from your machine, just that specific one.  If you want to remove them all you’ll have to repeat this process for each installed instance.
 
-## Troubleshooting and further steps
+## [4.0] Troubleshooting and further steps
 
 If you do have problems, or want to change any settings, you can ‘Return to the main window’ and instead click ‘Change settings’. This is also how you find the super important logs you must share with us if you want help from people in our [DCS Olympus Development Discord server](https://discord.gg/tuDd94xC4A). See the #troubleshooting channel.
