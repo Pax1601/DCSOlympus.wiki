@@ -213,11 +213,13 @@ If you see the prompt, click ‘Allow’ and you will finish your Olympus instal
 
 ## [3.0] Enjoy Olympus
 
+### [3.1] Getting a mission running
+
 Okay, hopefully that worked for you and you can launch Olympus.  Follow the instructions on screen. You don’t need the manager open to run Olympus with DCS.
 
 Remember: to load up a mission and **remember to unpause the game/server** or Olympus can’t do anything!
 
-### [3.1] Change settings / uninstall Olympus
+### [3.2] Change settings / uninstall Olympus
 
 Once you’ve installed an Olympus instance, you’ll see it listed here.  Clicking ‘Edit Settings’ will walk you back through the wizard again to amend the relevant settings. You can also see ‘Open logs’ that will open the two logs people need to help troubleshoot issues.
 
