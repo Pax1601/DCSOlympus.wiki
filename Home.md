@@ -75,7 +75,7 @@ Once uninstalled, go to [1.2.4] Removing the DCS Hooks and Scripts
 **Note:** If you installed Olympus on multiple DCS instances you will obviously have to do this step for each instance. 
 
 ### [1.2.4] Removing the DCS Hooks and Scripts
-In case something went wrong during the uninstall process, we need to remove the Olympus Hook. To do this navigate to:
+In case something went wrong during the uninstall process, we need to remove the Olympus Hook. To do this, navigate to:
 
 `\Users\[user]\Saved Games\DCS.openbeta\Scripts\Hooks\`
 
