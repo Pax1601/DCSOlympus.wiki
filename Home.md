@@ -6,10 +6,6 @@
 * [User guide](https://github.com/Pax1601/DCSOlympus/wiki/2.-User-Guide)
 * [New user FAQs](https://github.com/Pax1601/DCSOlympus/wiki/3.-New-User-FAQs)
 
-### Development guides
-* [Frontend (client)](https://pax1601.github.io/DCSOlympus/client/index.html)
-* [Backend (server)](https://pax1601.github.io/DCSOlympus/backend/html/index.html)
-
 ### Join in the discussion
 
 <img align="left" width="30" src="https://github.com/Pax1601/DCSOlympus/assets/103559271/0ecff279-a87c-4e2d-a4c7-da98c74adf38" />
