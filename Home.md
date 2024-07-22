@@ -202,7 +202,7 @@ Obviously, we recommend you install this because it’s cool but here you get th
 
 Importantly, **if you want to use the camera control functionality**, even with other people’s Olympus servers or machines, **you’ll need to install the plugin for yourself** by saying install here as it connects to your local DCS.  This isn’t a server-side thing.
 
-For more information on the camera plugin, including troubleshooting and removal of the plugin, see [2.0] Live Camera Plugin on (https://github.com/Pax1601/DCSOlympus/wiki/4.-Setup-FAQ-and-Troubleshooting)[4. Setup FAQ and Troubleshooting].
+For more information on the camera plugin, including troubleshooting and removal of the plugin, see [2.0] Live Camera Plugin on [4. Setup FAQ and Troubleshooting](https://github.com/Pax1601/DCSOlympus/wiki/4.-Setup-FAQ-and-Troubleshooting).
 
 ### [2.4.9] Allow GitHub’s Electron
 
