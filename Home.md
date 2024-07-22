@@ -108,7 +108,7 @@ Take care to ensure you replace the relevant text with what it should say for yo
 If you got this far, you have successfully removed Olympus v1.0.3 from your system.
 
 ## [2.0] Installing Olympus v1.0.4
-**If you have jumped ahead and you haven’t already uninstalled Olympus 1.0.3, you must go back and remove it first.  Do not skip this step, otherwise... Well you’ve been warned. **
+**If you have jumped ahead and you haven’t already uninstalled Olympus 1.0.3, you must go back and remove it first.  Do not skip this step, otherwise... Well you’ve been warned.**
 
 There is also a video showing you this same information which is probably a lot easier to follow, [youtube link] though this guide has a little extra information within it for more niche setups.
 
