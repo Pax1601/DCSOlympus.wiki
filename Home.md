@@ -1,6 +1,8 @@
 ***
 
-# VERSION 1.0.4 HAS NOT YET BEEN RELEASED.
+# VERSION v1.0.4 HAS NOT YET BEEN RELEASED.
+
+We are still carrying out some tests on the new manager feature, so please be patient and come back after an official announcement in made to avoid downloading an incomplete version.
 
 This page is here as a placeholder.
 
