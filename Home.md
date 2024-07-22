@@ -103,7 +103,7 @@ where **3001** may have a different value and **OlympusUser** will be your user.
 
 If you see any, you should remove them using the following command:
 
-`netsh http remove urlacl url="http://*:3001/olympus/"`
+`netsh http delete urlacl url="http://*:3001/olympus/"`
 
 Take care to ensure you replace the relevant text with what it should say for your entry.
 
