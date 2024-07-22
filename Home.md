@@ -200,11 +200,7 @@ We’ve got a new camera control plugin which lets you move the DCS camera aroun
 
 Obviously, we recommend you install this because it’s cool but here you get the option if you don’t want to.
 
-Importantly, **if you want to use the camera control functionality**, even with other people’s Olympus servers or machines, **you’ll need to install the plugin for yourself** by saying install here as it connects to your local DCS, this isn’t a server-side thing.
-
-Other requirements:
-1. Use Google Chrome;
-2. If you are connecting to a remote server (i.e. not to your local machine) then that server *MUST* serve pages using https (ask your friendly, local server administrator).
+Importantly, **if you want to use the camera control functionality**, even with other people’s Olympus servers or machines, **you’ll need to install the plugin for yourself** by saying install here as it connects to your local DCS.  This isn’t a server-side thing.
 
 Should you want to remove the plugin, go through the Olympus manager again and instead of saying "install it here", just say "no" and it will be removed.
 
