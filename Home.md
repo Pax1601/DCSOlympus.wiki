@@ -1,9 +1,8 @@
-# Welcome to the DCSOlympus wiki!
-
-
 ***
 
 # VERSION 1.0.4 HAS NOT YET BEEN RELEASED.
+
+This page is here as a placeholder.
 
 ***
 
