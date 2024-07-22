@@ -1,5 +1,13 @@
 # Welcome to the DCSOlympus wiki!
 
+
+***
+
+# VERSION 1.0.4 HAS NOT YET BEEN RELEASED.
+
+***
+
+
 <img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" height="240"/>
 
 ### User guides
