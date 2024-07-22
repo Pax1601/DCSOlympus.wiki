@@ -1,6 +1,6 @@
 # Welcome to the DCSOlympus wiki!
 
-<img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" width="350" height="350"/>
+<img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" height="240"/>
 
 ### User guides
 * [User guide](https://github.com/Pax1601/DCSOlympus/wiki/2.-User-Guide)
