@@ -140,11 +140,11 @@ Ignore the archive version, which is for a tiny, tiny, subset of people who auto
 
 Find a suitable location for the file on your computer.  We recommend making a folder inside your Downloads folder, but it can be extracted anywhere really.
 
-Once you’ve done that, take a look at the extracted files and locate the `installer` script. Note, there is another filed called `install` inside the Manager folders, ignore it.
+Once you’ve done that, take a look at the extracted files and locate the `installer.bat` script. Note, there is another filed called `install` inside the Manager folders, ignore it.
 
 ### [2.3] The installer script
 
-Run the script and follow the relevant prompts.  *Read, don't just click blindly.*   You might be keen to see this new version but you may ruin things for yourself by skipping ahead too quickly.
+Run the script by double clicking on it and follow the relevant prompts.  *Read, don't just click blindly.*   You might be keen to see this new version but you may ruin things for yourself by skipping ahead too quickly.
 
 The install will download a few prerequisites automatically, such as Node and the Olympus application. **This might take some time**, depending on your internet connection and whether you already had any of the prerequisites.  Don’t worry if you didn’t have all the pre-requisites as the installer script will get them for you - it just takes a little longer.
 
