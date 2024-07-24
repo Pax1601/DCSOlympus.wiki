@@ -1,14 +1,3 @@
-***
-
-# VERSION v1.0.4 HAS NOT YET BEEN RELEASED.
-
-We are still carrying out some tests on the new manager feature, so please be patient and come back after an official announcement in made to avoid downloading an incomplete version.
-
-This page is here as a placeholder.
-
-***
-
-
 <img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" height="240"/>
 
 ### User guides
