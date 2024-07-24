@@ -1,6 +1,6 @@
 # Welcome to DCS Olympus' Wiki!
 
-Here you will find all up to date information about DCS Olympus.
+Here you will find all up-to-date information about DCS Olympus.
 
 <img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" height="240"/>
 
@@ -29,6 +29,8 @@ The **mandatory** steps are summarized as follows:
 7. Enjoy!
 
 # Installation guide
+
+A full video of this process [is available on YouTube](https://www.youtube.com/watch?v=5y7ZgRrO6Fs).
 
 **If you have already installed v1.0.3, you must uninstall it first - see 1.0**, and *then* install 1.0.4.
 
