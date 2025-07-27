@@ -1,3 +1,26 @@
+# Important notice
+
+The latest DCS update (DCS 2.9.18.12722) introduces a new "permission" system for mods and mission scripts. You can find more info [here](https://forum.dcs.world/topic/376636-changes-to-the-behaviour-of-netdostring_in/ )
+This will improve security and modularity but by default blocks Olympus and many other similar mods.
+
+To reallow Olympus, follow these steps for every DCS instance you have installed on your system:
+
+1) create a text file named Saved Games\DCS\Config\autoexec.cfg. The file extension .cfg is very important, make sure it is correctly set;
+2) using Notepad or any similar text editor, write this content into autoexec.cfg and save:
+
+```
+if not net then net = {} end
+net.allow_unsafe_api = {  -- this defines the secure zones where net.dostring_in() can be called from
+  "userhooks",
+}
+net.allow_dostring_in = { -- and this defines the zones that should be addressed from net.dostring_in()
+  "server",
+}
+```
+
+That's all! Other mods/scripts may require you to further edit this file. Please refer to their specific instructions, and make sure to only enable the minimum set of permissions required by the mods you use.
+
+
 # Welcome to DCS Olympus' Wiki!
 
 Here you will find all up-to-date information about DCS Olympus.
