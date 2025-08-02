@@ -1,12 +1,64 @@
-# Important notice
+# Installing Olympus
 
-The latest DCS update (DCS 2.9.18.12722) introduces a new "permission" system for mods and mission scripts. You can find more info [here](https://forum.dcs.world/topic/376636-changes-to-the-behaviour-of-netdostring_in/ )
+**If installing Olympus for the first time the process consists of a few simple steps:**
+
+1. Downloading and installing the manager
+2. Updating the manager
+3. Updating or creating your autoexec.cfg file
+4. Adding Olympus to your DCS instance
+5. Setting up optional feature plugins, like the map or SRS integration.
+
+## To install Olympus.
+1. Close DCS if it is already running.
+2. Download the Olympus manager from here.
+3. Extract the downloaded file somewhere on your computer, we recommend extracting this into your Documents folder. The folder can be anywhere except for your DCS or DCS - Saved Games folders.
+4. Open the folder and run the installer.bat file.
+5. If prompted for a ‘Windows protected your PC’ prompt, click ‘More info’ and ‘Run anyway’.
+6. The installer will run, this may take some time depending on the speed of your internet connection and if you need to also download and install node.js.
+7. The Olympus manager should automatically open, if it does not you can open it from the folder you extracted the files into. 
+8. You should get a prompt that you are using an old version of Olympus, click ‘Accept’ to update to the newest version.
+9. Wait for the update process to finish, this may take some time.
+10. Click ‘Add Olympus’.
+11. Follow the onscreen instructions, as appropriate, that will guide you through the install process. If you are unsure what certain aspects are, see the relevant sections in this guide.
+12. If prompted by Firewall alerts, you will need to click ‘allow access’ to any such prompts. These should be for Electron by Github Inc.
+13. When installed you’ll see a success message on the screen but don’t start DCS just yet, take note of the ways you can launch Olympus listed here.
+14. Follow the instructions for ‘Updating your autoexec.cfg’ file if you haven’t done so before.
+15. Follow the instructions for ‘Starting Olympus’ and enjoy using Olympus; if running locally don’t forget to unpause the mission before it will work.
+
+There are several new aspects of Olympus, which are great features like the SRS radio integration, but do not make sense for local installs or people without specific server setups (such as ones not setup for https). Please read the other sections of the guide for more information on these topics.
+
+There is a video guide https://www.youtube.com/watch?v=5y7ZgRrO6Fs&t=258s available here that covers most of this process, ignore the early parts of the video unless updating from a very old version of Olympus 1.0.3 or before which nobody should be on so instead we suggest you go from the time stamp in the link.
+
+If you want to add mods to Olympus, or add back in your mods, follow the instructions in ‘Adding mods to Olympus’
+
+## Updating Olympus
+
+Updating Olympus should be a lot easier this time due to your existing Olympus manager, which should guide you through everything.
+
+If you used custom mods with your Olympus read the appropriate section below on mods as well before starting.
+
+To update Olympus:
+
+1. Close DCS, and Olympus if it is already running.
+2. Locate and run your Olympus Manager.
+3. You should get a prompt to update the manager if on an old version.
+4. Click Accept.
+5. Wait for the update process to finish, this may take some time.
+6. Follow any onscreen prompts through the process to update your instances.
+7. If prompted by Firewall alerts, you will need to click ‘allow access’ to any such prompts. These should be for Electron by Github Inc.
+8. Follow the instructions for ‘Update or create a autoexec.cfg’ to allow mods to work with DCS, if you haven’t done this already.
+
+There are several new aspects of Olympus, which are great features like the SRS radio integration, but do not make sense for local installs or people without specific server setups (such as ones not setup for https). Please read the other sections of the guide for more information on these topics.
+
+## Updating your autoexec.cfg file
+DCS update (DCS 2.9.18.12722) introduced a new ‘permission’ system for mods and mission scripts. You can find more info here: https://forum.dcs.world/topic/376636-changes-to-the-behaviour-of-netdostring_in/
+
 This will improve security and modularity but by default blocks Olympus and many other similar mods.
 
 To reallow Olympus, follow these steps for every DCS instance you have installed on your system:
 
-1) create a text file named Saved Games\DCS\Config\autoexec.cfg. The file extension .cfg is very important, make sure it is correctly set;
-2) using Notepad or any similar text editor, write this content into autoexec.cfg and save:
+1. create a text file named Saved Games\DCS\Config\autoexec.cfg. The file extension .cfg is very important, make sure it is correctly set;
+2. using Notepad or any similar text editor, write this content into autoexec.cfg and save:
 
 ```
 if not net then net = {} end
@@ -20,246 +72,387 @@ net.allow_dostring_in = { -- and this defines the zones that should be addressed
 
 That's all! Other mods/scripts may require you to further edit this file. Please refer to their specific instructions, and make sure to only enable the minimum set of permissions required by the mods you use.
 
+## Adding Olympus to your DCS install
+After the manager has updated if you haven’t got any installed Olympus versions you will need to ‘Add Olympus’ to DCS.
 
-# Welcome to DCS Olympus' Wiki!
+1. If not already open, start the Olympus manager
+2. Click ‘Add Olympus’.
+3. Follow through the onscreen instructions.
 
-Here you will find all up-to-date information about DCS Olympus.
+## Starting Olympus
 
-<img src="https://github.com/Pax1601/DCSOlympus/assets/7738284/0744a6d3-ff01-4e3c-a2e2-8a92f45913fe" align="right" height="240"/>
+Either run the Olympus client or server shortcut as appropriate, from shortcuts on your desktop or use the Olympus manager.
 
-### User guides
-* [User guide](https://github.com/Pax1601/DCSOlympus/wiki/2.-User-Guide)
-* [New user FAQs](https://github.com/Pax1601/DCSOlympus/wiki/3.-New-User-FAQs)
+1. Open the Olympus manager
+2. Enter ‘Expert mode’ in the top right corner.
+3. Find the Olympus install you want to launch
+4. Click Start Olympus and pick start server or start client as needed.
 
-### Join in the discussion
+If using it locally, remember to load a mission and unpause it in game before Olympus will work. 
 
-<img align="left" width="30" src="https://github.com/Pax1601/DCSOlympus/assets/103559271/0ecff279-a87c-4e2d-a4c7-da98c74adf38" />
+## Installing the camera integration plugin (optional)
+Olympus allows you to link up your Olympus map to wherever you are looking currently in DCS from the F11 free view. This can make controlling the battlefield in real time a little easier to manage and see what you are doing when being a game master.
 
-[**Join our Discord**](https://discord.gg/kNAQkhUHnQ)
+This is an option during Olympus installation so simply install Olympus on your machine following the instructions. You will need to install Olympus locally on your machine for the camera integration even if you want to control the map / camera on a different server.
 
-# Quick install instructions
+## Installing the SRS audio backend plugin (optional)
+Olympus 2.0 also allows you to talk on radios, or play sound files, or even over a loudspeaker / PA system attached to certain units.
 
-To learn how to install DCS Olympus please **carefully** read the instructions [here](https://github.com/Pax1601/DCSOlympus/wiki#installation-guide).
+Installation is done only on the server side, as part of the install process, you can also change the ports if required in the manager, however to work it requires:
 
-The **mandatory** steps are summarized as follows:
+1. A server side ‘SRS server’ to be running
+2. A server that is setup to handle https traffic for your Olympus server
 
-1. **Completely uninstall v1.0.3**, depending on your original installation method as described [in section 1.2](https://github.com/Pax1601/DCSOlympus/wiki#12-removing-v103);
-2. **Remove your url reservation** using the `netsh delete` command as described [in paragraph 1.2.3](https://github.com/Pax1601/DCSOlympus/wiki#123-removing-the-net-shell-netsh-rule);
-3. Download the manager version of DCS Olympus from here [DCSOlympus_v1.0.4_manager.zip](https://github.com/Pax1601/DCSOlympus/releases/download/v1.0.4/DCSOlympus_v1.0.4_manager.zip);
-4. Unzip the file from the step above in your **Documents** folder;
-5. In the folder you just created, execute the **installer.bat** file by double-clicking on it;
-6. Follow the manager instructions as described [in section 2.4](https://github.com/Pax1601/DCSOlympus/wiki#24-run-the-olympus-manager).
-7. Enjoy!
+The second requirement will likely prevent smaller setups and servers from using this functionality and this is unavoidable due to security requirements. 
 
-# Installation guide
+## Can you help me install or troubleshoot my server setup for https so I can use it?
 
-A full video of this process [is available on YouTube](https://www.youtube.com/watch?v=5y7ZgRrO6Fs).
+No, sorry, we’re at best going to link you to this post saying we won’t help.
 
-**If you have already installed v1.0.3, you must uninstall it first - see 1.0**, and *then* install 1.0.4.
+In simple terms this is nothing to do with Olympus, highly dependent on your setup and if you need to ask for help in how to do this, or will need help troubleshooting it you’re honestly not going to be knowledgeable enough to set it up even with help. People pay good money for people with these types of skills and one of those skills is also sheer bloody mindedness and determination to figure stuff out for yourself.
 
-If you’ve never installed Olympus before, then you can go to [2.0]. 
+However, that said, if you do have a dedicated server, some prior technical experience and more importantly that sheer bloody mindedness and determination you should give it ago. Some kind people in discord using a similar setup to you may also be willing to help if you ask nicely and go show you’ve really tried and got close. If you want to read and learn about it yourself start here:
 
+1. Read about web servers like https://nginx.org/
+2. For your type of web server look into ‘reverse proxy’ or ‘proxy managers’
+3. For https certificates https://letsencrypt.org/getting-started/ or read about OpenSSL and self signing certificates
 
-## [1.0] Uninstalling Olympus v1.0.3
+It can be done for free (if you have a server) just as well as if you pay so don’t buy or pay for anything here. But again we’re not going to help you as we need to spend our free time with our families (we really mean creating more features), at least not unless you offer us a ride in your Spitfire, fighter jet or something equally as cool.
 
-### [1.1] Checking your units' databases
-If you didn't change anything in your units databases then don't worry there is nothing to do in this step, skip ahead to the next section.
+## Setting up users and groups
+The main use for users and groups right now is to ensure people have their own set of user keybinds per person (or user account).
 
-If you did make changes to the Olympus database, like adding units or mods you’ll want to make a copy of these so you don’t lose them.
+The other reason is to set specific groups with a certain permission level, if you are using some form of alternate login or SSO style solution with Olympus and only want .
 
-For most people they live in your `Saved Games\DCS.openbeta\Mods\Services\Olympus\client\public\databases` folder
+There is no reason to use ‘users and groups’ for a local install of Olympus, key binds go under the Game Master [role.](http://role.if/)
 
-If you went really crazy and fully added some new planes, weapons and weapons loadouts make copies of any files you changed as well before we uninstall everything.
+Groups are for people using custom SSO style login implementations, you can pass in the http header for login which groups they are part of and they’ll get that groups permissions. Given the permission set within Olympus is very limited currently this is more like ground work for possible cool features we might do in the future. If I had to guess less than 1% of servers will need to use this feature as it currently stands so if you are confused just ignore this.
 
-### [1.2] Removing v1.0.3
-#### [1.2.1] Uninstallation method
-There were two ways you could have installed v1.0.3.
+Users are a tiny bit more useful for people on a shared server, you can set someones permissions here but the main use case is having a user profile on the server that remembers their custom favourites and keybinds without messing up someone else’s preferences. You don’t assign users to groups which is maybe a tad confusing but you’ve now been told.
 
-A. If you installed via an installer, go to [1.2.2] Case A: Uninstalling 1.0.3 if you installed via an installer;
+We envisage most people will be happy with the custom keybinds and trust people to only use the role they should use appropriately and so don’t need to worry about this page. Again this does nothing of use in a local install.
 
-B. If you manually unzipped the files into the correct locations, go to [1.2.3] Case B Uninstalling 1.0.3 if you installed via a zip.
+## The three different permissions are
 
-##### [1.2.2] Case A: Uninstalling 1.0.3 if you installed via an installer
+1. Game master - allows you to do anything
+2. Blue commander - same as game master but only for blue coalition
+3. Red commander - same as above, but just for red coalition
+The blue and red views also only see what their respective systems can see, some units won’t fully tell you a type of make or model until one of your units can 
 
-You’ll need to remove it via Windows ‘installed apps’.
+## Logging in by role or login by name 
+If your server has setup users, as above, and doesn’t integrate with an SSO or similar you can Login by role or Login by name at the login page.
 
-1. Open the Start Menu.
-2. Click Settings, which looks like a cogwheel.
-3. Click Apps.
-4. Select Apps & features from the left-hand side menu.
-5. Find the Olympus program in the list that appears.
-6. Click the uninstall button that shows under the selected program or app.
+Login by role just lets people pick from one of the three role permissions we have, Game Master, Blue or Red commander. 
 
-If you didn’t see Olympus in your list and you were expecting it to, check very carefully before proceeding and/or consider if you maybe installed via the zip and forgot.
+Login by name lets people login as their own user account, setup in the users tab explained earlier that saves their permissions.This will remember user specific keybinds and favourites for that account, so if you do want to change the defaults and not piss off all the other users this is where you login as that once users are setup. Again this is pointless for a  local install, all Keybind specifics are saved as Game master.
 
-Once uninstalled go to [1.2.4] Removing the DCS Hooks and Scripts.
+## How to use Olympus?
 
-##### [1.2.3] Case B Uninstalling 1.0.3 if you installed via a zip
+Olympus now has inbuilt quick guides for how to use it, for example to learn how to move, spawn units, move the map around or use the audio backend:
 
-Olympus needs to be removed from your DCS ‘Saved Games’ folder which most commonly is found in:
+Login to Olympus
+Click the ‘?’ symbol in the bottom left corner
+Click on the relevant topic you want to learn more about
 
-`\Users\[user]\Saved Games\DCS.openbeta\Mods\Services\Olympus`
+Each panel that you expand in Olympus also often has a dedicated ? symbol on it (normally at the top) that you can click on to learn more about that function.
 
-1. Remove this Olympus folder and its contents.
+Alternatively hover over an icon and right click to see what it does if it has the ? symbol. 
 
-**Note:** The folder name and location can vary.  It needs to be correct for your system.  If you installed to a custom folder location, go there instead.
+To make the UI more usable with tablets there are often two ways to do the same thing, one is obviously a lot quicker with a keyboard and mouse. We won’t mention everything here as it’s mainly explained  by the ? tooltips well just mention the big ones / cool new features.
 
-2. Check your `\Users\[user]\Saved Games\` folder.
-3. Remove any duplicate folders related to Olympus if they exist here.
+## General controls and changing key binds
 
-Once uninstalled, go to [1.2.4] Removing the DCS Hooks and Scripts
+Most things are done via left and right clicks, or holding the click down. Ctrl, shift and alt can be used as modifiers. You will also get different menus / options or effects depending on what you left and right click, or long press on.
 
-**Note:** If you installed Olympus on multiple DCS instances you will obviously have to do this step for each instance. 
+You will find there are many ways to achieve the same effect, it might even seem redundant at first, but the various methods are to cover easy use with:
 
-### [1.2.4] Removing the DCS Hooks and Scripts
-In case something went wrong during the uninstall process, we need to remove the Olympus Hook. To do this, navigate to:
+1. Mouse and keyboard - designed for fast easy controls and many shortcut keys
+2. Mouse only - for when in your simpit, VR, or similar and you can’t use a keyboard but can left and right mouse click, scroll etc
+3. Tablet mode - when you only have the power of tapping on screen
 
-`\Users\[user]\Saved Games\DCS.openbeta\Scripts\Hooks\`
+Obviously, it’s slower and harder to use only a mouse or just a tablet and it requires different design elements. Ultimately one of the bigger changes to the UI was to allow for this to be possible.
 
-You *may* have a file called ‘OlympusHook.lua’, delete this file and *only this file*.
+You can also now customise the controls and keybinds to change them if you don’t like them, rather coolly this is on a per user basis as well with the info stored on the server in case you disconnect, if you click the cogwheel in the bottom left you can find the keybindings menu.
 
-Once done go to [1.2.3] Removing the net shell (netsh) rule.
+## My controls don’t work correctly
+Check you haven’t accidentally bound something to something new, or different, or worst case reset all the key bindings. 
 
-### [1.2.3] Removing the net shell (netsh) rule
-People who setup Olympus to be accessible from other machines - e.g. people using Olympus on a server, or PC acting like a server - will probably have setup a `netsh` rule. We’ve removed the requirement for this in v1.0.4, so let's tidy this up to allow Olympus to work properly and for security.
+However, sometimes you might find something that normally works with a right click sometimes becomes a left click such as moving a unit about. This might be because you are in tablet mode, having accidentally selected an option in a box on the right hand menu.
 
-The best way to check is to open up ‘command prompt’ and enter:
+Obviously, tablets don’t have a right click so we need this alternate mode / toolbar to help there and it uses a lot of ‘left clicking’ to do everything.
 
-`netsh http show urlacl`
+## Selecting units
+You can select units by clicking on them as before, double left clicking selects all units of that type that are visible.
 
-You are going to see a lot of results. You are looking for things ‘Olympus related’, e.g. you may have a rule, or similar rules, which say:
+Shift + left click drag will select a group of units.
 
-`http://*:3001/olympus user=OlympusUser`
+Ctrl + left click adds more units to that selection, or deselects them from the current selection.
 
-where **3001** may have a different value and **OlympusUser** will be your user.
+Unfortunately right now you can’t shift + ctrl drag select to do both but hot groups can help solve that limitation.
 
-If you see any, you should remove them using the following command:
+As before you can add them to hot groups, for example to add them to hot group 1 use Ctrl + 1, or shift + 1 for a mass addition. 
 
-`netsh http delete urlacl url="http://*:3001/olympus/"`
+Pressing 1 then selects all of those units assigned to hot group 1.
 
-Take care to ensure you replace the relevant text with what it should say for your entry.
+There is also an option on the left hand menu to mass select certain ‘filtered’ unit selections, like all human planes on the red side; this is particularly handy on a tablet.
 
-If you got this far, you have successfully removed Olympus v1.0.3 from your system.
+## Moving units
 
-## [2.0] Installing Olympus v1.0.4
-**If you have jumped ahead and you haven’t already uninstalled Olympus 1.0.3, you must go back and remove it first.  Do not skip this step, otherwise... Well you’ve been warned.**
+The default right click moves units still, or you can use options in the tablet bar on the right or by long left clicking on the map (after selecting a unit). 
 
-There is also a video showing you this same information which is probably a lot easier to follow, [youtube link] though this guide has a little extra information within it for more niche setups.
+Holding down ctrl + right click sets multiple waypoints, one after another.
 
-### [2.1] Downloading the manager
+Yes those little pin markers can be moved after the fact if you put one down to adjust the route on the fly, cool eh! Technically it has to reset the whole route, so sometimes you get odd behaviour but it works well enough.
 
-Go to the Github page and take a look at the [releases page](https://github.com/Pax1601/DCSOlympus/releases) and download the ‘manager’ version if you want to install Olympus on either your own machine or as a server.
+Planes, once they get close enough to the last waypoint, go into orbit mode, as before. The difference is now you can adjust the orbit by moving either of the two circles when it’s in orbit mode. This allows you to adjust the orbit and / or make it into an oval, circle or a long racetrack as you desire. 
 
-Ignore the archive version, which is for a tiny, tiny, subset of people who automatically deploy Olympus - who shouldn’t need instructions to know what to do with it, so there aren’t any.
+You can’t adjust the width of the orbit exactly, this is based in DCS on the speed of the aircraft and a few other factors, but basically the faster a plane goes the wider the orbit the graphical representation is our best guess.
 
-### [2.2] Extracting the manager
+If you have more than one unit selected right clicking makes them converge on a single spot.
 
-**DO NOT extract the download into your DCS Saved games folder or your actual DCS install**, that isn’t where it should go.
+If you instead hold the right mouse button you can make them hold relative formation to each other. Moving the mouse about in this mode also can rotate the final relative formation about to face other directions. Right click again to make this a command when happy.
 
-Find a suitable location for the file on your computer.  We recommend making a folder inside your Downloads folder, but it can be extracted anywhere really.
+This mode also works with ctrl + right press (and move mouse) to set multiple waypoints with rotating relative formations.
 
-Once you’ve done that, take a look at the extracted files and locate the `installer.bat` script. Note, there is another filed called `install` inside the Manager folders, ignore it.
+You can also use various modes in the tablet bar to achieve similar movement effects, without right click.
 
-### [2.3] The installer script
+## Tablet / mobile use
+Olympus now works fairly well with a tablet, especially for basic / simple movement or attack type commands. It is quite different to using it with a mouse and keyboard and you need to use the tablet bar on the right hand side of the screen for most things. 
+Tablet mode is still not an end design goal for Olympus, we know it has limitations, and we aren’t planning on perfecting it sorry tablet lovers. We basically never use it ourselves for real missions, apart from shouting over the radio for a joke when not home (or secretly chatting with each other), so for us it’s sort of a planned happy accident.
 
-Run the script by double clicking on it and follow the relevant prompts.  *Read, don't just click blindly.*   You might be keen to see this new version but you may ruin things for yourself by skipping ahead too quickly.
+This also means it can REALLY suck on some types of mobile or cellphone with the smaller screens as you can’t see enough or certain UI aspects block the whole view. 
 
-The install will download a few prerequisites automatically, such as Node and the Olympus application. **This might take some time**, depending on your internet connection and whether you already had any of the prerequisites.  Don’t worry if you didn’t have all the pre-requisites as the installer script will get them for you - it just takes a little longer.
+Remember when you expand a menu, say the spawn menu, you can minimise it again by tapping on the crossed out eyeball and re expand it again with the sideways arrow. This for example is really useful when spawning units.
 
-### [2.4] Run the Olympus Manager
+## Spawning units
+Again there are several ways to spawn units. 
 
-#### [2.4.1] How the manager is set up
+The first is to click the + sign on the left, and open the spawn menu. From this you can pick sub categories to find the thing you want to spawn be it plane, ground unit etc. 
 
-Before we get to the manager, it is useful to understand how Olympus is set up.
+Once you select a particular thing you get more options to customise the unit, such as its heading, livery, skill, role, loadout etc.
 
-Each computer with DCS installed on it has an *instance* of DCS.  Most users will have only one instance, which is the one they load when running DCS.  Some server owners run two DCS servers from one machine: e.g. they have "DCS Server 1" and "DCS Server 2" but these are installed in two different folders on that same machine.
+You then click on the map where you want it to spawn, if you want more than one keep clicking. To stop spawning stuff close the menu, double left click quickly, or press escape.
 
-DCS Olympus now works by having the central manager application, which manages each instance of DCS.  So, in the case where a server owner runs two servers on one machine, they will have two instances in their manager, allowing them to do things like set ports and passwords independently on each instance.  Again, most people will have only one instance and this is expected.
+The rest of this spawn menu is to make it finding a specific unit easier.
 
-There are also some core important changes to how Olympus works now, so you shouldn’t need to ever run DCS as an admin for Olympus to work or do local firewall exceptions to use it on just your PC.
+The search box is a pretty obvious useful tool, if you are looking for an aircraft, click on the aircraft menu and then type some parts of that aircraft's name and you’ll see the options reduce in real time. You don’t need to hit enter to search, it will refresh the web page. It’s also only a simple search, you can’t use more advanced search tricks like “Su-27 Flanker” | “Mig-28” to only find that unit, just type flan or su-2 and you’ll find it works well enough. 
 
-To install an ‘Olympus instance’, either run the shortcut on your desktop or find it and run it from within the relevant Olympus folder you made earlier.
+The second cool feature, which is arguably more useful than the search is to click the little tags at the top to show only that type of ‘thing’ for example to see all AWACS type aircraft, click Aircraft and then tap AWACS. If you can’t find what you want, use the mouse wheel to scroll.
 
-Once that opens up, you’ll see a bunch of useful things, like User and Troubleshooting guides.
+Here you can also hit the star to favourite a unit and have it appear in the quick spawn / favourites unit list, you can also give it a reference if you want.
 
-### [2.4.2] Basic or Expert Mode
+**Remember to pick the correct coalition.**
 
-We call the default install mode ‘Basic mode’ but there is nothing basic about it - it just means it’s ‘easy’ to use.  In fact, it’s what we use to install Olympus ourselves. The eagle-eyed will have noticed there is also an ‘Expert mode’ for those who need to fettle more.  This isn’t a challenge or a fun hard game mode, it just doesn’t guide you through things logically and makes it easier to pick the wrong settings. Expert mode is primarily for managing complicated setups.
+Finally, possibly the easiest way to spawn something is to select an existing unit and just use copy and paste via ctrl + c, ctrl + v on the keyboard. This can also be a really useful way to spawn stuff without editing loadouts and user databases which is complicated. Want a specific plane, with a certain livery and weird loadout that isn’t in the pre set options or even in Olympus at all. Just set it up somewhere in the mission editor away from the action, possibly uncontrolled, and copy and paste it as and when needed.
 
-So let's keep going with basic mode.  Click ‘Add Olympus’.
+## Quick spawn / favourites list
+ 
+If you prefer the old way to spawn units, or want a faster way to spawn something you can right click on the map. 
 
-### [2.4.3] Detecting DCS Saved Games Folders
+This brings up the old style spawn menu which works exactly as you’d imagine, though for only one unit at a time, it also will list any favourites you have. If you want to remove a favourite from the list click the cross.
 
-The manager will detect where your DCS Saved Games folders are and give you the option to install to them.  Naturally, you should pick the folder into which you want to install it. Most people likely have just one folder and not be given a choice. If you do later try install again over this folder, it’s like a factory reset of the install.
+Deleting stuff or how to blow up a lot of stuff quickly like in the video
+We actually just blew up a load of infantry hidden in the trees at the same time in a line.
 
-### [2.4.4] Singleplayer Olympus or multiplayer
+You can delete anything selected by pressing delete, or by long left clicking on the unit / units to find the sub menu. 
 
-All this really means is do you want to only use and control Olympus from this computer, if you do pick Singleplayer.
+Similarly shift + delete brings up the explosion menu, we used that on a line of infantry for the Napalm in the trees effect.
 
-If you want others to be able to control this instance of Olympus from other computers - including other devices - pick Multiplayer.
+However, using the left hand spawn menu that persists you can also do multiple explosions, smokes or effects to achieve a similar effect to that in the video in a different manner if you prefer.
 
-You can always reinstall again if you change your mind.
+You cannot delete placed smokes yet via Olympus so try not to go crazy, they vanish after a default five minute timer.
 
-### [2.4.5] Set port and address settings
+We have removed the giant static fire effects, I’m not sure why we probably had a good reason. We may add statics in the future but as of yet they are not in Olympus v2 either, I know a lot of you asked for this but we forgot, don’t need it for our missions, and it’s a lot of crap to add / update which scares me.
 
-We can now set these port settings for you, or if you want to pick different defaults, you can do that instead.
+## Making stuff fight stuff and ROE / Alarm State/ Threat Reaction
+The best way to make stuff fight is just to get things close to each other with the correct rules of engagement set so they fight each other, e.g. weapons free, radar on so they will detect each other and fight, then simply let them have at it. 
 
-We recommend you pick ‘Auto apply settings’ and click Next.
+Typically if you are doing things in groups of one they are quite good at not all attacking the first thing they see.
 
-However, by choosing Manually set the next screen will give you options to pick manually a frontend or backend port.
+If it doesn’t work it’s likely because:
+1. the ROE and so forth isn’t set correctly
+2. the options to let them detect each other are off, i.e. radar
+3. the unit can’t detect the other unit at all e.g. no radar and it is not close enough to be visual. 
 
-### [2.4.6] Manually setting Olympus port and address settings
+If you do want to make something attack directly press Z and click on the unit you want to attack or pick from the right hand bar the option and click on the unit to attack. There are many other options and actions you can do too, like bomb, lase, land, refuel, blow up or even follow.
 
-**If you picked ‘Auto apply settings’, go to [2.4.7] Pick some passwords.**
+## Formation mode (planes and helis only)
+Formation mode has changed quite a bit, select some units press F and click on a unit to get the formation menu to pop up. 
 
-You will be prompted to pick ports for the front and backend port.  The green tick indicates this port is *probably* free for use and not taken by another running process or Olympus instance. Note: you might have to click on the screen to see this update.
+You could just press apply and they’ll then do whatever formation you set, or you can pick a preset formation and click apply to have them do that one.
 
-However, if a port isn't in use because the application which uses it isn't running currently, it may cause issues when it does. If you have any problems, just come back here and pick a free port.
+Make the formation closer or looser, or more stacked vertically up or down, with the respective buttons but if you want to get fancy customise the formation yourself by dragging the aircraft around you can also save custom formations to your PC and load them in, great for fancy airshows, Red Arrows eat your heart out. 
 
-**Leave the option unchecked** for ‘Enable direct backend API connection’ it’s no longer needed for Olympus unless you are doing some real niche custom modding things, we’ll probably tell you in Discord if you should enable this otherwise leave it unchecked.
+You can’t do this with other units, like ground units, though the long right press to move can work as a good substitute as long as things are in the correct formation to start with. 
 
-### [2.4.7] Pick some passwords
+## Maps, map drawings and drawings from the map
 
-This step is so obvious, I don’t think we are going to tell you how to do this. 
+Exactly what it says, there are a choice of maps, top right corner.
 
-Remember to pick secure, long, passwords if you will be using this over the internet and not just on your PC. [Obligatory XKCD](https://xkcd.com/936/)
+Map drawings are available on the left menu, you can use this to spawn a bunch of integrated air defences / SAMS, guns etc, within a certain drawn shape. Right now they don’t do anything else but you can guess what these might be used for. You can also use them for just marking areas on a map, like a line of death or no fly zone. 
 
-All passwords must also be different within each instance.
+However, and this one is a big one as far as drawings go you can also show drawings from the mission itself, by default this is turned off to not clutter the map but in the bar on the top you can click hide / show mission drawings to toggle them on or off, neat eh!
 
-If you have Olympus already installed, with chosen passwords, you can click Next to keep the same passwords.
+## Scenic modes (aka miss on purpose mode)
+One of the best features of Olympus that I suspect many people didn’t realise was even there is what we called miss on purpose mode. 
 
-### [2.4.8] Install the new camera control plugin
+It was great for simulating flak boxes, nighttime AAA over Baghdad  or having immersive fire around planes that isn’t as mentally accurate as the default DCS AI is, especially in say helicopter missions. No longer is that dude with a rifle able to snipe your pilot from 3 miles away first time every time.
 
-We’ve got a new camera control plugin which lets you move the DCS camera around in missions to wherever you are looking within DCS, which is really neat.
+We’ve vastly improved this in Olympus 2.0, though it works in the same way.
 
-Obviously, we recommend you install this because it’s cool but here you get the option if you don’t want to.
+Setup a load of neutral units, AAA, flak, infantry etc. and set them to Scenic mode on, and to act as whatever coalition makes sense to shoot at your plane. When people get into range they will start blasting away and you’ll get a very dramatic flak box or AAA defence that isn’t laser accurate.
 
-Importantly, **if you want to use the camera control functionality**, even with other people’s Olympus servers or machines, **you’ll need to install the plugin for yourself** by saying install here as it connects to your local DCS.  This isn’t a server-side thing.
+Scenic AAA mode is as it says, it just shoots into the sky, it looks cool and looks great for a WW2, or Vietnam era, flak box type defence or Baghdad gulf war at night just shoot into the sky type of effect. It’s been tweaked to spread out and look better than before and deal with planes that are more spread out but its just to look cool.
 
-For more information on the camera plugin, including troubleshooting and removal of the plugin, see [2.0] Live Camera Plugin on [4. Setup FAQ and Troubleshooting](https://github.com/Pax1601/DCSOlympus/wiki/4.-Setup-FAQ-and-Troubleshooting).
+Miss on purpose mode has been heavily changed in how it aims, it works way better, looks way cooler and we’ve fixed most of the small errors that stopped it being quite as cool and dramatic as it should have been. We hope you like it, also on minimum scatter it will very likely hit you now especially if you fly straight and level so we can’t really call it miss on purpose mode anymore, hence the name change. It’s a nice balance between accuracy and not being an instant shot to the face first time everytime, great for really dramatic WW2, Korea or Vietnam style missions with non radar guided AAA and especially fantastic for helicopter missions.
 
-### [2.4.9] Allow GitHub’s Electron
+## Radios and sounds
+This is probably the coolest new Olympus feature by miles, and though talking over the radios is cool and obviously very useful, you might have been able to predict that one was doable. What I hope is that nobody will have guessed that an in-game unit PA or carrier 5MC, blasting out your favourite war movie song from low flying Huey, was on the cards.
 
-You *might* get a prompt to Allow Electron to run - but not everyone will.  It’s something we use to build Olympus.  Electron is made by GitHub, which you can have a read about on the internet.
+If you read the earlier requirements for this and have it setup and working with your server we hope you enjoy this, sorry to everyone else that can’t use it on simpler server setups it’s just not possible to make it work without https (with what we know).
 
-If you see the prompt, click ‘Allow’ and you will finish your Olympus install.
+To use this enable the audio interface by clicking the icon at the top allow the web browser to access your microphone and headset, so you can talk and listen, and then go to the radio tab on the left side.
 
-## [3.0] Enjoy Olympus
+Change the input and output device as appropriate and then hook up your Microphone to whichever radio, or output source, you want, it’s basically connect the dots (or lines). Expand the radio tab to amend more stuff, like the frequency, and click the transmit button to talk. 
 
-### [3.1] Getting a mission running
+Alternatively press the relevant shortcut key for that radio to transmit on that frequency or click on the radio icons on the right side, which also light up when someone is talking on that radio.
 
-Okay, hopefully that worked for you and you can launch Olympus.  Follow the instructions on screen. You don’t need the manager open to run Olympus with DCS.
+There are loads of little options, like which ear you want to hear each radio in, or how loud you want the radio or your microphone to be depending on your setup or if you even want to listen to a radio or not.
+You can even see what frequencies a person is currently tuned to just in case they didn’t listen to the briefing.
 
-Remember: to load up a mission and **remember to unpause the game/server** or Olympus can’t do anything!
+The main confusing bit is you need to link up each source to each output by clicking the small + and - signs next to them but play around and you’ll get it quite soon.
 
-### [3.2] Change settings / uninstall Olympus
+You can also do text to speech, though right now the voice isn’t that great, I’m sure you can guess what we’ll use that potentially for in future release (we’ve got several working proof of concepts actually already but they aren’t good enough for wider release sadly yet and need a lot of work).
 
-Once you’ve installed an Olympus instance, you’ll see it listed here.  Clicking ‘Edit Settings’ will walk you back through the wizard again to amend the relevant settings. You can also see ‘Open logs’ that will open the two logs people need to help troubleshoot issues.
+What is cool is the ‘add audio source’ option. You can use this for a myriad of cool things, which we’ll cover in ‘cool scenario ideas’.
 
-It may appear that only one log window has been opened, but sometimes one log window sits over the other, so move the one you can see in case it's hiding the second.
+Finally, you can make a unit an audio source, click on a unit and select ‘loudspeakers’.
 
-You can also uninstall that specific Olympus instance as well.  This doesn’t remove every instance of Olympus from your machine, just that specific one.  If you want to remove them all you’ll have to repeat this process for each installed instance.
+Then go to the audio panel on the left, where the radios are, and you can transmit to that unit. Everyone within a sensible radius can hear what is going on, the further away they are the quieter it gets. We all know what you’ll use that for but you might not quite realise how many will work well.
 
-## [4.0] Troubleshooting and further steps
+The only downside is to hear it a unit needs an intercom in SRS, not all units have an intercom naturally but you can add an intercom to a plane fairly easily in the SRS code (easy if you are a coder anyway) a really easy crude radio can be added by copying the Yak-52 simple intercom into the correct spot for the planes you want. This isn’t something we will help you do however, SRS isn’t our thing, but we’re asking the super cool guy who does SRS to add this to all the planes by default assuming they like this feature as much as we do.
 
-If you do have problems, or want to change any settings, you can ‘Return to the main window’ and instead click ‘Change settings’. This is also how you find the super important logs you must share with us if you want help from people in our [DCS Olympus Development Discord server](https://discord.gg/tuDd94xC4A). See the #troubleshooting channel.
+## Tips to setup some cool ideas and scenarios
+### JTAC
+We’ve added a lot of small quality of life things that can let you now operate as a JTAC, FAC, AFAC or similar a lot easier from within Olympus. 
+
+You can obviously talk on the radio now, without having to go to another tool like in game or SRS, that hopefully makes things a little slicker. 
+
+You can use the new lase and IR marker options to ….mark and lase from a ground unit, along with the existing smoke effects that are now easier to deploy. None of this needs combined arms to work.
+
+You can also add an audio source, such as an mp3 of a battle taking place and gunfire, to constantly play to the radio in a loop at the same time as your Microphone. When you press transmit the other end will hear you talking over the radio with the dramatic ambience going on in the background as if you are really there down on the ground
+
+Combine that with some of the improved simulate firefight stuff and scenic modes and you’re a sure fire contender for ‘best DCS JATC mission of the year’.
+
+Psy op warfare (PA system) aka that bit from Apocalypse now
+This one's obvious you will need:
+
+1. a Huey unit setup as loud speaker (other helicopters are available)
+2. get your copy of Ride of the Valkyries (other movie soundtrack songs are available)
+3. Hook that audio source up the Huey
+4. Wait for someone to ask for PsyOp warfare as they head into the landing zone
+5. Press play and sit back and enjoy, and maybe sprinkle in some Napalm effects
+
+There are some other cool potential uses for the same type of principal / idea as well like an:
+
+1. Air raid siren
+2. Base PA telling someone to scramble or WW2 style scramble bell
+3. Ambulance / fire engine siren
+4. Carrier ship missile brace for impact general quarters style messages
+
+### Carrier 5MC
+
+One of the coolest ones is to hook up your Microphone to the loudspeaker an aircraft carrier and shout at people like you are addressing them over the 5MC some things you can do:
+
+1. Shout at people who don’t put their googles on
+2. Shout at people with lights on deck
+3. Do a cool start em up call
+4. Tell people on deck to launch certain planes, taxi to a certain catapult if they get confused, fight fires, wrap the waist, rig the barricade, say the ship is turning left or right etc
+5. Play Shania Twain songs way too loud over the PA as everyone starts up (this is 95% of our actual use case)
+
+Really the world's your oyster.
+
+### AWACS (AIC / GCI)
+
+This one should be really obvious, you’ve got a nice map, the position of planes, and a thing that tells you where the bullseye is of stuff and / or headings to aircraft. You can even set a plane to be a bullseye reference to make it really easy. 
+
+Then just read out picture calls and vector fighters into the fight as you keep the scenario immersive and working with Olympus controlling the enemy.
+
+There’s even an AWACS map mode, though right now all it does is make the background dark, it does a lot more in our next version testing but it’s not close to being ready yet sorry.
+
+### Tanker radios
+Everyone on a boring bit of the mission, going to refuel, spice it up a little and talk to them as if you are the tanker tell them whatever plane they are in isn’t as cool as the other one. 
+
+We’ve also improved the tanker menu as much as we can, along with the racetrack orbit you’ll hopefully really like how easy it is now to setup.
+
+### ATC / ATIS
+ATC is pretty obvious, tell people to land and takeoff without needing another tool, maybe even add in some AI traffic and do the voices or play sound effects or TTS to pretend to be AI talking on the radio. 
+
+You can also easily add ATIS to a radio for an airfield by playing an mp3 or TTS on loop, AI can make great ATIS clips maybe this is something we can automate in the future too.
+
+## UI change
+The UI change is a big one, change is scary and most people don’t like it at first. We were the same,but now we’re used to it we can’t go back. The real reason for the changes though are deep down, we fixed loads of technical debt and issues with the first implementation that were stopping us doing cool stuff and that’s the real secret reason it all changed. It was long term planned to be more like this rather than our initial quick bodge first go. The fact it works for tablets and similar is also mostly a happy accident but partly a driving factor behind it too.
+
+Anyway I hope you soon get used to it and start to prefer it like we do now. 
+
+## The future of Olympus
+So as you can see LOADS of things that can really add to the immersion of your mission and for those with a good imagination you can see what loads of these things allow us to potentially do in the future. Basically Olympus 2.0 is a huge set of building blocks and changes under the hood to allow us to do really cool future ideas. The only problem is, with limited time, what we work on next. 
+
+We love hearing your ideas as well, and then stealing the best ones, so let us know, though at the end of the day we’ll do the things we want to use in our missions first so apologies to those that didn’t get requested features into 2.0.
+
+## How to move mods from v1.0.4 to v2.0
+
+Since much more people use mods than we anticipated, we have streamlined the handling of mods a bit. The particular issue is that as new modules are released for DCS, the databases need to be updated, meaning that any change made by users need to be written over. To do so, mods are now stored in two separate files: 1) Saved Games\DCS\Mods\Services\Olympus\databases\units\mods.json is the unified database for all mods. It is no longer split by types as it was before. 2) Saved Games\DCS\Mods\Services\Olympus\scripts\mods.lua is the unified DCS lua file for all mods. It contains both mods definition and unitPayloads. mods.json To populate the mods.json file, copy any custom entries you made to your unit databases in v1.0.4 and copy them over in mods.json. The only change you need to make is adding a category entry, which can be either aircraft, helicopter, groundunit, navyunit, like the picture. Notice that the important part to add is category, not type, which should already be there from the previous version and is important for ground and navy units
+<image>
+
+
+mods.lua In a similar fashion, to populate the mods.lua file, copy the unitPayloads you added to your unit database in v1.0.4 and paste them over in mods.json. No change is needed here. Remember that if you put the same entry both in the mods.lua and unitPayloads.lua, the latter will "win".
+
+
+<image>
+
+
+WHY THIS CHANGE? Thanks to this split, whenever Olympus gets updated in the future (e.g. a new module is released) all the other database files will be automatically updated, while mods.json and mods.lua will persist. This way, you won't need to manually change anything when you update. 
+
+## Help I messed it up and installed Olympus before doing this and I lost my mod databases!
+
+A copy of your original databases is moved over in <folder where DCS Olympus is installed>/DCS Olympus Backups so you can recover them from there. 
+
+Be careful though, if you reinstalled Olympus twice than yes your changes are lost as this backup will be a backup of the last install (which is now modless). We will join you in a minutes silence for your lost mods, just chuck a candle gif in the discord chat or something and we’ll empathise, at least you can be happy that in the future you won’t have to do this again.
+
+## Do you have lists of mod json files we can use for certain mod packs?
+
+No, we’ve done this new format partially in the hope others who actually use mods will do this for us and can share different ‘mod packs’ with their appropriate olympus jason file to add them. We honestly barely ever use any mods in our missions and we have little desire to sit down and create 1000s of entries over the course of a month for something we’ll never use. 
+
+The other reason is that naturally people who don’t have the mods, or ability to amend them, might get really confused when instead of a Sopwith Camel a default Su-27 flanker spawns as the mods not present on the server, or worse the server crashes and they then blame Olympus unfairly. If you mod your Olympus at least by doing it yourself you do so at your own knowing risk and can remove the mod if it does go wrong to test things.
+
+## Why is adding mods such a PITA
+Sorry, it just is you need a lot of stuff to spawn a DCS unit, we know loads of you love 1000s of mods, again this is a call to arms to mod pack makers or helpful people to create and share those mod .json file entries and have the community help each other out because we’d rather work on other ideas we have we think you’ll actually prefer.
+
+Remember you can just put mods in the mission itself and then copy / paste them, for a lazy way to achieve exactly the same effect.
+
+If i disconnect or logout do I lose all my settings as with earlier Olympus versions
+
+NOPE, cool eh!
+
+## Shortcut keys
+You can now set these per user and setup Olympus however you want to control it, also cool eh.
+
+## Troubleshooting / FAQ topics
+
+This section is a work in progress, right now we didn’t actually have many issues during beta testing. More will come out when this is live I am sure, if you want to report an issue please provide us with logs.
+
+**Why can’t I hear sounds from the loudspeaker unit** - you may not have an intercom in that plane, the volume turned up enough (on the intercom and on the input, or within SRS itself), check you are transmitting and have connected up all the appropriate lines and the unit might be too far away and naturally check you are on the correct SRS server, and other things work (like the radios).
+
+**When in game master slot, or logging in to the game, I hear all the loudspeakers everywhere on the map** - Yeah that really sucks, sorry I have no idea why the game master slot location isn’t tied to whatever unit you are in e.g. the carrier or appropriate tank and it’s just how SRS works we’re operating within the limitations of existing systems (which lets face it for free mods are amazing). 
+
+**Why use SRS and not in the game voice / radio stuff** - because the in game radios don’t allow you to connect and transmit to them from outside of DCS yet, we also use SRS in our group not the in game radios (which for us seem to lag the server too much to warrant them being useful)
+
+**I didn’t get the update option when running the Olympus manager ** - You're either on the correct version already, check if it's up to date against the latest release, or we’d recommend uninstalling and totally reinstalling Olympus from scratch. 
+
+It might also be a transient problem, like your internet is unable to check against Github, or possibly too many people trying to update / check at once. Wait a bit, restart, and try later.
+
+## Uninstalling Olympus
+
+To uninstall Olympus, simply start the Olympus Manager and uninstall all installed OIympus instances. Then, delete the folder where Olympus was initially extracted, remove any remaining shortcuts and that’s it.
+If you created any backups for your databases and mods files, they will be preserved in a separate folder named “DCS Olympus backups” and located in the same folder where you extracted Olympus. You can archive or delete these as appropriate.
