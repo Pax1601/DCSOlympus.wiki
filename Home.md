@@ -4,8 +4,8 @@
 
 1. Downloading and installing the manager
 2. Updating the manager
-3. Updating or creating your autoexec.cfg file
-4. Adding Olympus to your DCS instance
+3. Adding Olympus to your DCS instance
+4. Updating or creating your autoexec.cfg file
 5. Setting up optional feature plugins, like the map or SRS integration.
 
 ## To install Olympus.
