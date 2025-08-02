@@ -75,7 +75,7 @@ To update Olympus:
 There are several new aspects of Olympus, which are great features like the SRS radio integration, but do not make sense for local installs or people without specific server setups (such as ones not setup for https). Please read the other sections of the guide for more information on these topics.
 
 ## Updating your autoexec.cfg file
-DCS update (DCS 2.9.18.12722) introduced a new ‘permission’ system for mods and mission scripts. You can find more info here: https://forum.dcs.world/topic/376636-changes-to-the-behaviour-of-netdostring_in/
+DCS update (DCS 2.9.18.12722) introduced a new ‘permission’ system for mods and mission scripts. You can find more info here: https://forum.dcs.world/topic/376636-changes-to-the-behaviour-of-netdostring_in/ in theory this has been reverted but a lot of people still appear to need to do this so we've left the step in.
 
 This will improve security and modularity but by default blocks Olympus and many other similar mods.
 
@@ -144,8 +144,6 @@ However, that said, if you do have a dedicated server, some prior technical expe
 It can be done for free (if you have a server) just as well as if you pay so don’t buy or pay for anything here. But again we’re not going to help you as we need to spend our free time with our families (we really mean creating more features), at least not unless you offer us a ride in your Spitfire, fighter jet or something equally as cool.
 
 ## Setting up users and groups
-To set users, setup your admin password from the manager, then go in the settings page, enter the admin mode, and create the user on the right side by setting username and password.
-
 The main use for users and groups right now is to ensure people have their own set of user keybinds per person (or user account).
 
 The other reason is to set specific groups with a certain permission level, if you are using some form of alternate login or SSO style solution with Olympus and only want .
@@ -448,16 +446,23 @@ Be careful though, if you reinstalled Olympus twice than yes your changes are lo
 
 ## Do you have lists of mod json files we can use for certain mod packs?
 
-No, we’ve done this new format partially in the hope others who actually use mods will do this for us and can share different ‘mod packs’ with their appropriate olympus jason file to add them. We honestly barely ever use any mods in our missions and we have little desire to sit down and create 1000s of entries over the course of a month for something we’ll never use. 
+No sorry, we honestly barely ever use any mods in our missions and we have little desire to sit down and create 1000s of entries over the course of a month for something we’ll never use.
+
+We do use the A-4 Skyhawk and there is a short guide on how to add this to Olympus below, you can use this as a template to see how you actually go about adding your own mods if you want to customise them. Unfortunately it's very easy to mess up adding mods as a single mis placed , " - / { } can totally break everything but if you are struggling check there are no errors here. Because most troubleshooting for mods involves looking for a single mis placed , in a 10000 lines of text we're not going to help you to do this if you can't get it to work. 
+
+That said one of the reasons for this change to the way we do mods is that in the future it may let us make this a lot easier, or even have a repo of mods you can add from users.
 
 The other reason is that naturally people who don’t have the mods, or ability to amend them, might get really confused when instead of a Sopwith Camel a default Su-27 flanker spawns as the mods not present on the server, or worse the server crashes and they then blame Olympus unfairly. If you mod your Olympus at least by doing it yourself you do so at your own knowing risk and can remove the mod if it does go wrong to test things.
 
 ## Why is adding mods such a PITA
-Sorry, it just is you need a lot of stuff to spawn a DCS unit, we know loads of you love 1000s of mods, again this is a call to arms to mod pack makers or helpful people to create and share those mod .json file entries and have the community help each other out because we’d rather work on other ideas we have we think you’ll actually prefer.
+Sorry, it just is you need a lot of stuff to spawn a DCS unit, we know loads of you love 1000s of mods, again this is a call to arms to mod pack makers or helpful people to create and share those mod .json file entries. At least this time should be the last time you need to add them, future Olympus updates will keep your mods. 
+ 
+Remember you can just put mods in the mission itself and then copy / paste them, for a lazy way to achieve exactly the same effect, this is 99% what we do.
 
-Remember you can just put mods in the mission itself and then copy / paste them, for a lazy way to achieve exactly the same effect.
+## Adding the A-4 Skyhawk mod
 
-If i disconnect or logout do I lose all my settings as with earlier Olympus versions
+
+## If I disconnect or logout do I lose all my settings as with earlier Olympus versions
 
 NOPE, cool eh!
 
@@ -480,5 +485,5 @@ It might also be a transient problem, like your internet is unable to check agai
 
 ## Uninstalling Olympus
 
-To uninstall Olympus, simply start the Olympus Manager and uninstall all installed OIympus instances. Then, delete the folder where Olympus was initially extracted, remove any remaining shortcuts and that’s it.
+To uninstall Olympus, simply start the Olympus Manager and uninstall all installed Olympus instances. Then, delete the folder where Olympus was initially extracted, remove any remaining shortcuts and that’s it.
 If you created any backups for your databases and mods files, they will be preserved in a separate folder named “DCS Olympus backups” and located in the same folder where you extracted Olympus. You can archive or delete these as appropriate.
