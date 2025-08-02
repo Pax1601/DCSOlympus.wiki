@@ -419,7 +419,7 @@ You can also easily add ATIS to a radio for an airfield by playing an mp3 or TTS
 ## Enabling Text To Speech
 
 Olympus uses Google's Text to Speech service to generate speech from text. To make this work, you will need to setup a Google Cloud project. 
-**Google Cloud projects are not free, you will get billed depending on how many requests you make!** Having said that, however, at this time (August 2025) Google has set some thresholds of usage and if you stay below them the serice is completely **free of charge**. From our experience, normal DCS Olympus usage will stay well below such thresholds and you should not be billed. To avoid surprises, we suggest you enable a Budget in your Google Could project and set it to whatever amount you are willing to pay, even if this is 0.
+**Google Cloud projects are not free, you will get billed depending on how many requests you make!** Having said that, however, at this time (August 2025) Google has set some thresholds of usage and if you stay below them the service is completely **free of charge**. From our experience, normal DCS Olympus usage will stay well below such thresholds and you should not be billed. To avoid surprises, we suggest you enable a Budget in your Google Could project and set it to whatever amount you are willing to pay, even if this is 0.
 
 Setting up the Google Cloud is relatively easy:
 1. Select or create a Google Cloud project [here](https://console.cloud.google.com/project)
