@@ -416,6 +416,19 @@ ATC is pretty obvious, tell people to land and takeoff without needing another t
 
 You can also easily add ATIS to a radio for an airfield by playing an mp3 or TTS on loop, AI can make great ATIS clips maybe this is something we can automate in the future too.
 
+## Enabling Text To Speech
+
+Olympus uses Google's Text to Speech service to generate speech from text. To make this work, you will need to setup a Google Cloud project. 
+**Google Cloud projects are not free, you will get billed depending on how many requests you make!** Having said that, however, at this time (August 2025) Google has set some thresholds of usage and if you stay below them the serice is completely **free of charge**. From our experience, normal DCS Olympus usage will stay well below such thresholds and you should not be billed. To avoid surprises, we suggest you enable a Budget in your Google Could project and set it to whatever amount you are willing to pay, even if this is 0.
+
+Setting up the Google Cloud is relatively easy:
+1. Select or create a Google Cloud project [here](https://console.cloud.google.com/project)
+2. [Enable billing on your project](https://support.google.com/cloud/answer/6293499#enable-billing)
+3. [Enable the Google Text to Speech service](https://console.cloud.google.com/flows/enableapi?apiid=texttospeech.googleapis.com)
+4. [Setup authentication on the machine where Olympus is running](https://cloud.google.com/docs/authentication/external/set-up-adc-local)
+
+The end result will be that you will have downloaded your Google Cloud credentials .json file on your machine and you will have set the GOOGLE_APPLICATION_CREDENTIALS environment variable that points to it. Restart Olympus and you should be good to go!
+
 ## UI change
 The UI change is a big one, change is scary and most people don’t like it at first. We were the same,but now we’re used to it we can’t go back. The real reason for the changes though are deep down, we fixed loads of technical debt and issues with the first implementation that were stopping us doing cool stuff and that’s the real secret reason it all changed. It was long term planned to be more like this rather than our initial quick bodge first go. The fact it works for tablets and similar is also mostly a happy accident but partly a driving factor behind it too.
 
