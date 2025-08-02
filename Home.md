@@ -10,7 +10,7 @@
 
 ## To install Olympus.
 1. Close DCS if it is already running.
-2. Download the Olympus manager from here.
+2. Download the Olympus manager from https://github.com/Pax1601/DCSOlympus/releases
 3. Extract the downloaded file somewhere on your computer, we recommend extracting this into your Documents folder. The folder can be anywhere except for your DCS or DCS - Saved Games folders.
 4. Open the folder and run the installer.bat file.
 5. If prompted for a ‘Windows protected your PC’ prompt, click ‘More info’ and ‘Run anyway’.
