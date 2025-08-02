@@ -176,9 +176,9 @@ Login by name lets people login as their own user account, setup in the users ta
 
 Olympus now has inbuilt quick guides for how to use it, for example to learn how to move, spawn units, move the map around or use the audio backend:
 
-Login to Olympus
-Click the ‘?’ symbol in the bottom left corner
-Click on the relevant topic you want to learn more about
+1. Login to Olympus
+2. Click the ‘?’ symbol in the bottom left corner
+3. Click on the relevant topic you want to learn more about
 
 Each panel that you expand in Olympus also often has a dedicated ? symbol on it (normally at the top) that you can click on to learn more about that function.
 
@@ -333,6 +333,34 @@ Scenic AAA mode is as it says, it just shoots into the sky, it looks cool and lo
 Miss on purpose mode has been heavily changed in how it aims, it works way better, looks way cooler and we’ve fixed most of the small errors that stopped it being quite as cool and dramatic as it should have been. We hope you like it, also on minimum scatter it will very likely hit you now especially if you fly straight and level so we can’t really call it miss on purpose mode anymore, hence the name change. It’s a nice balance between accuracy and not being an instant shot to the face first time everytime, great for really dramatic WW2, Korea or Vietnam style missions with non radar guided AAA and especially fantastic for helicopter missions.
 
 ## Radios and sounds
+To use the audio backend in DCS Olympus, first make sure you did the following:
+
+1) **Your Olympus page MUST be served through https**
+2) In your olympus.json file, set a unique WSPort for each Olympus instance you have installed, e.g. 4000, 4001, 4002 and so on
+3) If you use a reverse proxy like nginx, setup a ws location that points to the audio backend
+
+So if your olympus.json audio section looks like this:
+```
+"audio": {
+    "SRSPort": 5002,
+    "WSPort": 4000,
+    "WSEndpoint": "audio"
+}
+```
+
+Then in ngnix add a location like this:
+```
+location /audio {
+    proxy_pass http://127.0.0.1:4000;
+    
+    # WebSocket support
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+}
+```
+
+### How does it work
 This is probably the coolest new Olympus feature by miles, and though talking over the radios is cool and obviously very useful, you might have been able to predict that one was doable. What I hope is that nobody will have guessed that an in-game unit PA or carrier 5MC, blasting out your favourite war movie song from low flying Huey, was on the cards.
 
 If you read the earlier requirements for this and have it setup and working with your server we hope you enjoy this, sorry to everyone else that can’t use it on simpler server setups it’s just not possible to make it work without https (with what we know).
