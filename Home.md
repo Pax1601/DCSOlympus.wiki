@@ -468,12 +468,9 @@ We have an example Olympus mods.json and mods.lua file edited to include the A-4
 If you don't have any mods added yourself you can just replace the files with these new files from the Olympus repo docs filder, that include the Skyhawk mod, you can download and save them to your machine from these links below and then selecting in the top right corner click 'Download content'. 
 
 **mods.lua**
-https://github.com/Pax1601/DCSOlympus/blob/release-candidate/docs/mods.lua
-
-***
-
+https://github.com/Pax1601/DCSOlympus/blob/release-candidate/docs/mods.lua  
 **mods.json**
-https://github.com/Pax1601/DCSOlympus/blob/release-candidate/docs/mods.json
+https://github.com/Pax1601/DCSOlympus/blob/release-candidate/docs/mods.json  
 
 Once you have these we'll replace your Olympus instance with these files, after backing up the original files naturally in case it goes wrong.
 
