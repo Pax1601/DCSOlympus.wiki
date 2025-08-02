@@ -463,6 +463,27 @@ Remember you can just put mods in the mission itself and then copy / paste them,
 
 ## Adding the A-4 Skyhawk mod
 
+We have an example Olympus mods.json and mods.lua file edited to include the A-4 Skyhawk mod, you can use this as a template to see how you can edit the files yourself to add other mods. 
+
+If you don't have any mods added yourself you can just replace the files with these new files from the Olympus repo docs filder, that include the Skyhawk mod, you can download and save them to your machine from these links below and then selecting in the top right corner click 'Download content'. 
+
+**mods.lua**
+https://github.com/Pax1601/DCSOlympus/blob/release-candidate/docs/mods.lua
+**mods.json**
+https://github.com/Pax1601/DCSOlympus/blob/release-candidate/docs/mods.json
+
+Once you have these we'll replace your Olympus instance with these files, after backing up the original files naturally in case it goes wrong.
+
+1. Navigate to your \Saved Games\DCS\Mods\Services\Olympus\scripts folder.
+2. Make a backup copy of the mods.lua file, in case this goes wrong.
+3. Replace the original file with your mods.lua file you downloaded from our Olympus docs repo.
+
+4. Navigate to your \Saved Games\DCS\Mods\Services\Olympus\databases\units folder.
+5. Replace the original file with your mods.json file you downloaded from our Olympus docs repo.
+6. Open the mods.json file with a text editor like Notepad.
+7. Refresh Olympus and you should see the A-4 Skyhawk avaliable as a new plane, you shouldn't need to restart Olympus and DCS but if it doesn't work do this too.
+
+If the install goes wrong it's as easy as putting the backups back in place.
 
 ## If I disconnect or logout do I lose all my settings as with earlier Olympus versions
 
