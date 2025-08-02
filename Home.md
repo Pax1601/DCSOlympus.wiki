@@ -152,7 +152,9 @@ There is no reason to use ‘users and groups’ for a local install of Olympus,
 
 Groups are for people using custom SSO style login implementations, you can pass in the http header for login which groups they are part of and they’ll get that groups permissions. Given the permission set within Olympus is very limited currently this is more like ground work for possible cool features we might do in the future. If I had to guess less than 1% of servers will need to use this feature as it currently stands so if you are confused just ignore this.
 
-Users are a tiny bit more useful for people on a shared server, you can set someones permissions here but the main use case is having a user profile on the server that remembers their custom favourites and keybinds without messing up someone else’s preferences. You don’t assign users to groups which is maybe a tad confusing but you’ve now been told.
+Users are a tiny bit more useful for people on a shared server, you can set someone's permissions here but the main use case is having a user profile on the server that remembers their custom favourites and keybinds without messing up someone else’s preferences. You don’t assign users to groups which is maybe a tad confusing but you’ve now been told.
+
+**You need to restart Olympus before new users and groups will take effect.**
 
 We envisage most people will be happy with the custom keybinds and trust people to only use the role they should use appropriately and so don’t need to worry about this page. Again this does nothing of use in a local install.
 
