@@ -469,6 +469,9 @@ If you don't have any mods added yourself you can just replace the files with th
 
 **mods.lua**
 https://github.com/Pax1601/DCSOlympus/blob/release-candidate/docs/mods.lua
+
+***
+
 **mods.json**
 https://github.com/Pax1601/DCSOlympus/blob/release-candidate/docs/mods.json
 
