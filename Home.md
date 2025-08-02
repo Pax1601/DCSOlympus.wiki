@@ -131,7 +131,7 @@ The second requirement will likely prevent smaller setups and servers from using
 
 ## Can you help me install or troubleshoot my server setup for https so I can use it?
 
-No, sorry, we’re at best going to link you to this post saying we won’t help.
+No, sorry, we’re at best going to link you to this post saying we won’t help. There is a channel in discord called #audio-backend-support where other Olympus users may help / provide advice if you ask nicely. Long term trawling this channel may also help you find others with the same issues.
 
 In simple terms this is nothing to do with Olympus, highly dependent on your setup and if you need to ask for help in how to do this, or will need help troubleshooting it you’re honestly not going to be knowledgeable enough to set it up even with help. People pay good money for people with these types of skills and one of those skills is also sheer bloody mindedness and determination to figure stuff out for yourself.
 
@@ -259,7 +259,7 @@ You then click on the map where you want it to spawn, if you want more than one 
 
 The rest of this spawn menu is to make it finding a specific unit easier.
 
-The search box is a pretty obvious useful tool, if you are looking for an aircraft, click on the aircraft menu and then type some parts of that aircraft's name and you’ll see the options reduce in real time. You don’t need to hit enter to search, it will refresh the web page. It’s also only a simple search, you can’t use more advanced search tricks like “Su-27 Flanker” | “Mig-28” to only find that unit, just type flan or su-2 and you’ll find it works well enough. 
+The search box is a pretty obvious useful tool, if you are looking```` for an aircraft, click on the aircraft menu and then type some parts of that aircraft's name and you’ll see the options reduce in real time. You don’t need to hit enter to search, it will refresh the web page. It’s also only a simple search, you can’t use more advanced search tricks like “Su-27 Flanker” | “Mig-28” to only find that unit, just type flan or su-2 and you’ll find it works well enough. 
 
 The second cool feature, which is arguably more useful than the search is to click the little tags at the top to show only that type of ‘thing’ for example to see all AWACS type aircraft, click Aircraft and then tap AWACS. If you can’t find what you want, use the mouse wheel to scroll.
 
