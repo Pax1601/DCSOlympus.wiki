@@ -547,6 +547,27 @@ This section is a work in progress, right now we didn’t actually have many iss
 
 It might also be a transient problem, like your internet is unable to check against Github, or possibly too many people trying to update / check at once. Wait a bit, restart, and try later.
 
+**The Olympus manager can't detect my DCS install - (Steam edition possible error)**  
+If you open the older where the Olympus manager is you will see an options.json file.  
+
+You can add to the following additionalDCSInstances section where your DCS Saved Games folder is
+
+`{
+  "mode": "basic",
+  "additionalDCSInstances": []
+}`  
+
+this will end up looking something like
+
+`{
+  "mode": "basic",
+additionalDCSInstances": ["C:\\user\\name\\saved games\\DCS"]
+}`  
+
+Note the double slashes \\ are note an error or typo, you need to put them like that for your equivalent file path and each \ you'd normally have.
+
+Re run the manager after saving this change and it should detect the instances.
+ 
 ## Uninstalling Olympus
 
 To uninstall Olympus, simply start the Olympus Manager and uninstall all installed Olympus instances. Then, delete the folder where Olympus was initially extracted, remove any remaining shortcuts and that’s it.
