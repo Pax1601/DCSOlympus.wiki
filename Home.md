@@ -426,7 +426,7 @@ One of the coolest ones is to hook up your Microphone to the loudspeaker an airc
 
 Really the world's your oyster.
 
-###Adding an intercom to the F-18 in SRS
+### Adding an intercom to the F-18 in SRS
 
 By default the F-18 doesn't have an intercom so things like 5MC calls on an aircraft carrier will only be heard by things with one, like the Tomcat.
 
