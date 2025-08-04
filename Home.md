@@ -426,6 +426,39 @@ One of the coolest ones is to hook up your Microphone to the loudspeaker an airc
 
 Really the world's your oyster.
 
+###Adding an intercom to the F-18 in SRS
+
+By default the F-18 doesn't have an intercom so things like 5MC calls on an aircraft carrier will only be heard by things with one, like the Tomcat.
+
+You can add an intercom to any plane in SRS by editing your SRS lua file.
+
+1. Find your DCS-SimpleRadioStandalone.lua file, this is likely within Saved Games\DCS\Mods\Services\DCS-SRS\Scripts
+2. Navigate down to the appropriate part of the file you can do this by searching for the function SR.exportRadioFA18C(_data) to get in the correct space
+3. Go down til you see the -- AN/ARC-210 -1 radio, around line 4414 in SRS version 2.2.0.5, and insert the following code above this.  
+
+```    -- Intercom Function
+    _data.radios[1].name = "Intercom"
+    _data.radios[1].volume = SR.getRadioVolume(0, 358, { 0.0, 1.0 }, false)
+    _data.radios[1].freq = 100.0
+    _data.radios[1].modulation = 2
+```    
+4. Save the file and restart DCS and SRS, you'll now have an intercom in the F-18 that works with Olympus, you can adjust the ICS switch in the cockpit as well to make it louder or quieter as desired.
+
+If you want to add an intercom to another plane you do almost the exact same thing for that plane, however if the plane doesn't have a volume controlled ICS switch to adjust the volume you must instead use the following code.  
+
+```    _data.radios[1].name = "Intercom"
+    _data.radios[1].freq = 100.0
+    _data.radios[1].modulation = 2 --Special intercom modulation
+    _data.radios[1].volume = 1.0
+    _data.radios[1].volMode = 1
+```
+
+If you want to setup an intercom tied to a volume switch you need to find the correct button for that type of plane and amend this part to have the correct button number instead of 358.
+
+`SR.getRadioVolume(0, 358, { 0.0, 1.0 }, false`  
+
+I am afraid I can't help working out what the button numbers are for other modules you'll need to look them up or work them out yourself.
+
 ### AWACS (AIC / GCI)
 
 This one should be really obvious, you’ve got a nice map, the position of planes, and a thing that tells you where the bullseye is of stuff and / or headings to aircraft. You can even set a plane to be a bullseye reference to make it really easy. 
@@ -529,6 +562,8 @@ If the install goes wrong it's as easy as putting the backups back in place.
 ## If I disconnect or logout do I lose all my settings as with earlier Olympus versions
 
 NOPE, cool eh!
+
+Do remember though if multiple people are sharing the game master role, it may confuse matters if they change things and you weren't expecting them. This may be a possible issue with detecting Microphone audio input / output. 
 
 ## Shortcut keys
 You can now set these per user and setup Olympus however you want to control it, also cool eh.
