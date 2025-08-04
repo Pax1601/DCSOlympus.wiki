@@ -457,7 +457,7 @@ If you want to setup an intercom tied to a volume switch you need to find the co
 
 `SR.getRadioVolume(0, 358, { 0.0, 1.0 }, false`  
 
-I am afraid I can't help working out what the button numbers are for other modules you'll need to look them up or work them out yourself.
+I am afraid I can't help working out what the button numbers are for other modules you'll need to look them up or work them out yourself. You'll also need to make this change everytime you update SRS unless you can convince the owner of SRS to change it.
 
 ### AWACS (AIC / GCI)
 
