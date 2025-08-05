@@ -144,6 +144,10 @@ However, that said, if you do have a dedicated server, some prior technical expe
 It can be done for free (if you have a server) just as well as if you pay so don’t buy or pay for anything here. But again we’re not going to help you as we need to spend our free time with our families (we really mean creating more features), at least not unless you offer us a ride in your Spitfire, fighter jet or something equally as cool.
 
 ## Setting up users and groups
+To create users or groups, setup your admin password from the manager, then in Olympus go in the settings page, enter the admin mode, and create:
+1. users on the right side by setting username and password;
+2. groups on the left side by setting group name and permissions.
+
 The main use for users and groups right now is to ensure people have their own set of user keybinds per person (or user account).
 
 The other reason is to set specific groups with a certain permission level, if you are using some form of alternate login or SSO style solution with Olympus and only want .
